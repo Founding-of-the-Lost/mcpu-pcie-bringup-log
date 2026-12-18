@@ -189,4 +189,4 @@ and expect build outputs that are not included. Read them; don't expect them to 
 
 ## License
 
-Not yet chosen. Some generator scripts adapt LiteX/LitePCIe code (BSD-2-Clause); those notices are kept where present.
+Text, figures and reports: CC BY 4.0, see `LICENSE` (reuse freely, with credit to Founding-of-the-Lost). Code and scripts: MIT, see `LICENSE-CODE`. Third-party parts keep their own licenses: files adapted from LiteX/LitePCIe/LiteDRAM keep their BSD-2-Clause notices, and anything derived from the UCI handwritten-digits dataset stays under CC BY 4.0 with its attribution. No AMD/Xilinx files are included.

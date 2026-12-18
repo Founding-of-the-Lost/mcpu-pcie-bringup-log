@@ -1,0 +1,42 @@
+{
+  "scope": "Reuse documented prior project workaround: omit unselected dedicated zero ties on powered-down COMMON QPLLs; not analog equivalence proof",
+  "changes": [
+    {
+      "cell": "common",
+      "port": "GTNORTHREFCLK0"
+    },
+    {
+      "cell": "common",
+      "port": "GTNORTHREFCLK1"
+    },
+    {
+      "cell": "common",
+      "port": "GTSOUTHREFCLK0"
+    },
+    {
+      "cell": "common",
+      "port": "GTSOUTHREFCLK1"
+    },
+    {
+      "cell": "pcie_quad_common",
+      "port": "GTNORTHREFCLK0"
+    },
+    {
+      "cell": "pcie_quad_common",
+      "port": "GTNORTHREFCLK1"
+    },
+    {
+      "cell": "pcie_quad_common",
+      "port": "GTSOUTHREFCLK0"
+    },
+    {
+      "cell": "pcie_quad_common",
+      "port": "GTSOUTHREFCLK1"
+    }
+  ],
+  "exact_inverse_matches_source": true,
+  "qplls_powered_down": true,
+  "static_qpll_selection_gtrefclk0": true,
+  "source_sha256": "e6a1231f8902548597a14ba5e29ae0baccd925058d749f8c4ae43461d3e853d6",
+  "output_sha256": "4d247676f3c6a1870aa6676f9781cfce2b87718f8097dbbb0f368b6a9e2d5bb8"
+}

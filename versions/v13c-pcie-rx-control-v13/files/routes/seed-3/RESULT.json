@@ -1,0 +1,9 @@
+{
+  "scope": "Offline minimal link endpoint with receive-path observer. No automatic hardware load.",
+  "stages": {
+    "place": {
+      "returncode": 255,
+      "seconds": 2.023579931000029
+    }
+  }
+}

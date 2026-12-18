@@ -1,0 +1,195 @@
+# Local BSD-2-Clause derivative of pinned LitePCIe wishbone.py.
+# Retain write byte enables and propagate read errors.
+#
+# This file is part of LitePCIe.
+#
+# Copyright (c) 2015-2026 Florent Kermarrec <florent@enjoy-digital.fr>
+# SPDX-License-Identifier: BSD-2-Clause
+
+from migen import *
+
+from litex.gen import *
+from litex.gen.genlib.misc import WaitTimer
+
+from litex.soc.interconnect import wishbone
+
+from litepcie.common import *
+
+# Helpers ------------------------------------------------------------------------------------------
+
+def map_wishbone_dat(address, data, wishbone_dat, qword_aligned=False):
+    # Exit early if data width is 32 bits to avoid a zero-width slice.
+    if len(data) == 32:
+        return [wishbone_dat.eq(data)]
+
+    return [
+        If(qword_aligned,
+            If(address[2],
+                wishbone_dat.eq(data[:32])
+            ).Else(
+                wishbone_dat.eq(data[32:])
+            )
+        ).Else(
+            wishbone_dat.eq(data[:32])
+        )
+    ]
+
+# LitePCIeWishboneMaster ---------------------------------------------------------------------------
+
+class MCPUWishboneMaster(LiteXModule):
+    def __init__(self, endpoint,
+        address_decoder = lambda a: 1,
+        base_address    = 0x00000000,
+        qword_aligned   = False):
+        self.bus = self.wishbone = wishbone.Interface()
+
+        # # #
+
+        # Get Slave port from Crossbar.
+        port = endpoint.crossbar.get_slave_port(address_decoder)
+
+        # Read Request State.
+        request_adr       = Signal(32)
+        dwords_remaining  = Signal(10)
+        read_word_adr     = Signal.like(self.bus.adr)
+        request_last_be   = Signal(4)
+        request_req_id    = Signal(16)
+        request_tc        = Signal(3)
+        request_attr      = Signal(2)
+        request_tag       = Signal(8)
+        dword_index       = Signal(10)
+        byte_count        = Signal(12)
+        read_dat          = Signal(32)
+        read_error        = Signal()
+
+        first_byte_count = Signal(3)
+        last_byte_count  = Signal(3)
+        request_byte_count = Signal(12)
+        self.comb += [
+            first_byte_count.eq(sum(port.sink.first_be[n] for n in range(4))),
+            last_byte_count.eq(sum(port.sink.last_be[n] for n in range(4))),
+            If(port.sink.len == 1,
+                # PCIe encodes a zero-length Memory Read as a one-Dword request with all First
+                # Byte Enables cleared. Its successful Completion still carries one Dword and a
+                # Byte Count of one.
+                request_byte_count.eq(Mux(first_byte_count == 0, 1, first_byte_count)),
+            ).Else(
+                request_byte_count.eq(first_byte_count + last_byte_count + 4*(port.sink.len - 2)),
+            ),
+        ]
+
+        # Register the active read address and byte enables before driving
+        # Wishbone. Burst-length/index arithmetic must not sit on the path
+        # through the bus decoder to every CSR write enable.
+        current_be = Signal(4)
+
+        current_byte_count = Signal(3)
+        current_lower_offset = Signal(2)
+        self.comb += [
+            current_byte_count.eq(sum(current_be[n] for n in range(4))),
+            If(current_be == 0,
+                current_lower_offset.eq(0),
+            ).Elif(current_be[0],
+                current_lower_offset.eq(0),
+            ).Elif(current_be[1],
+                current_lower_offset.eq(1),
+            ).Elif(current_be[2],
+                current_lower_offset.eq(2),
+            ).Else(
+                current_lower_offset.eq(3),
+            ),
+        ]
+
+        # Wishbone Master FSM.
+        self.fsm = fsm = FSM(reset_state="IDLE")
+        fsm.act("IDLE",
+            If(port.sink.valid & port.sink.first,
+                If(port.sink.we,
+                    If((port.sink.len == 1) & port.sink.last, NextState("DO-WRITE")).Else(NextState("DROP-WRITE"))
+                ).Else(
+                    NextValue(request_adr,      port.sink.adr),
+                    NextValue(dwords_remaining, 1),
+                    NextValue(read_word_adr,    port.sink.adr[2:32] + (base_address >> 2)),
+                    NextValue(current_be,       port.sink.first_be),
+                    NextValue(request_last_be,  port.sink.last_be),
+                    NextValue(request_req_id,   port.sink.req_id),
+                    NextValue(request_tc,       port.sink.tc),
+                    NextValue(request_attr,     port.sink.attr),
+                    NextValue(request_tag,      port.sink.tag),
+                    NextValue(dword_index,      0),
+                    NextValue(byte_count,       request_byte_count),
+                    If(port.sink.len == 1, NextState("DO-READ")).Else(NextValue(read_error, 1), NextState("ISSUE-READ-COMPLETION"))
+                )
+            ).Else(
+                port.sink.ready.eq(1)
+            )
+        )
+        self.comb += [
+            self.bus.sel.eq(Mux(fsm.ongoing("DO-READ"), current_be, port.sink.first_be)),
+            If(fsm.ongoing("DO-READ"),
+                self.bus.adr.eq(read_word_adr),
+            ).Else(
+                self.bus.adr.eq(port.sink.adr[2:] + (base_address >> 2)),
+            ),
+        ]
+        self.sync += [
+            map_wishbone_dat(
+                address       = port.sink.adr,
+                data          = port.sink.dat,
+                wishbone_dat  = self.bus.dat_w,
+                qword_aligned = qword_aligned,
+            ),
+        ]
+        fsm.act("DROP-WRITE", port.sink.ready.eq(1), If(port.sink.valid & port.sink.last, NextState("IDLE")))
+        fsm.act("DO-WRITE",
+            self.bus.stb.eq(1),
+            self.bus.we.eq(1),
+            self.bus.cyc.eq(1),
+            If(self.bus.ack | self.bus.err,
+                port.sink.ready.eq(1),
+                NextState("IDLE")
+            )
+        )
+        fsm.act("DO-READ",
+            self.bus.stb.eq(1),
+            self.bus.we.eq(0),
+            self.bus.cyc.eq(1),
+            If(self.bus.ack | self.bus.err,
+                NextValue(read_dat, self.bus.dat_r),
+                NextValue(read_error, self.bus.err),
+                NextState("ISSUE-READ-COMPLETION")
+            )
+        )
+        self.comb += [
+            port.source.first.eq(1),
+            port.source.last.eq(1),
+            port.source.len.eq(1),
+            port.source.byte_count.eq(byte_count),
+            port.source.err.eq(read_error),
+            port.source.tag.eq(request_tag),
+            port.source.adr.eq(request_adr + 4*dword_index + current_lower_offset),
+            port.source.cmp_id.eq(endpoint.phy.id),
+            port.source.req_id.eq(request_req_id),
+            port.source.tc.eq(request_tc),
+            port.source.attr.eq(request_attr),
+            port.source.dat.eq(read_dat),
+        ]
+        fsm.act("ISSUE-READ-COMPLETION",
+            port.source.valid.eq(1),
+            If(port.source.ready,
+                If(dwords_remaining == 1,
+                    port.sink.ready.eq(1),
+                    NextState("IDLE"),
+                ).Else(
+                    # Zero is the PCIe encoding of 1024 DWORDs; decrementing
+                    # the 10-bit count naturally preserves that encoding.
+                    NextValue(dwords_remaining, dwords_remaining - 1),
+                    NextValue(dword_index, dword_index + 1),
+                    NextValue(read_word_adr, read_word_adr + 1),
+                    NextValue(current_be, Mux(dwords_remaining == 2, request_last_be, 0xf)),
+                    NextValue(byte_count, byte_count - current_byte_count),
+                    NextState("DO-READ"),
+                )
+            )
+        )
+

@@ -1,0 +1,7 @@
+[package]
+name = "mcpu-linux-bar"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+mcpu-pcie-control = { path = "../pcie-bringup-v1/host" }

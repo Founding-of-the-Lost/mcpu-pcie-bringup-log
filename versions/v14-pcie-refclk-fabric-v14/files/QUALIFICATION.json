@@ -1,0 +1,8 @@
+{
+  "scope": "Offlineonefeatureassembly; existingroutes/timingretained; nohardwareload",
+  "check-timing.py": 0,
+  "assemble.py": 0,
+  "audit-receiver-serialized.py": 0,
+  "pass": true,
+  "candidate_sha256": "071c1f56f98f5eac97bac8406d97e50f91bd2f4d4462893d491a0720a13fbf15"
+}

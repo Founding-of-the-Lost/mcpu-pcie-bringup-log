@@ -1,0 +1,16 @@
+{
+  "scope": "Compare omitted mapped GTX attributes against installed vendor simulation defaults and parsed serializer defaults; no copied vendor implementation, no hardware changes",
+  "vendor_library_sha256": "c5e4c1f66ce66a0203e25f4187b8a192b2488c43263f2837d54c4dbfc83c9f2f",
+  "serializer_sha256": "caa626dd2a8d45151cf18325b8206f48c7cb9cb74b55b9c198734496f32680d6",
+  "library_parameters_parsed": 178,
+  "mapped_parameters": 207,
+  "omitted_parameters": [
+    {
+      "parameter": "LOC",
+      "library_default": "\"UNPLACED\"",
+      "serializer_kind": "unparsed",
+      "serializer_default": "",
+      "defaults_differ": null
+    }
+  ]
+}

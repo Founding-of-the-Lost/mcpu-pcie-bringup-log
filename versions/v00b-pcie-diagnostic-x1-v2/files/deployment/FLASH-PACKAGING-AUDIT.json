@@ -1,0 +1,18 @@
+{
+  "scope": "Offline SPIx1 packaging only; no flash programmed",
+  "verified": true,
+  "bit_header_part": "xc7k325tffg676-2",
+  "payload_bytes": 11443612,
+  "bin_bytes": 11443612,
+  "intel_hex_records_checked": 715402,
+  "intel_hex_checksums_pass": true,
+  "mcs_and_bin_match_bitstream_payload": true,
+  "bit_order_conversion": "identity",
+  "write_cfgmem_interface": "SPIx1",
+  "capacity_bytes": 33554432,
+  "files": {
+    "pcie-diagnostic-x1.bit": "e23016c534cb3d03117701af18c4b0464e6238764c33a33bbcf1ac7127e56bdb",
+    "pcie-diagnostic-x1-spi1.bin": "d1a0cfd351d6664c716c0c3695aa9abe6cbd4b38fc2e22c3d34ff89e443711f0",
+    "pcie-diagnostic-x1-spi1-ihex.mcs": "777d4b3f984c4b6811b142d34fc2390920a4526bff9520d6dd80b80588ba46a6"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "pass": true,
+  "scope": "Known buffered50MHz counter positive control only; no PCIe/application source changed",
+  "diagnostic_only_change": "Remove the extra diagnostic BUFG and clock its counter directly from existing buffered50MHz; avoids legacy tool buffer allocation conflict",
+  "clock_sinks_and_aliases_changed": 50,
+  "exact_inverse_restores_entire_actual_v13": true,
+  "packet_source_identity": "File hash/load log distinguish control from actual; config bit0 still loss-clock enabled."
+}

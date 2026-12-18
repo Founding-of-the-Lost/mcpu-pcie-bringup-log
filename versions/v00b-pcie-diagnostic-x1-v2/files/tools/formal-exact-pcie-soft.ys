@@ -1,0 +1,25 @@
+read_json /opt/mcpu-pcie-diagnostic-x1-v1/artifacts/private-pcie-soft-abstract.json
+prep -top pcie_s7
+memory_map
+opt_clean
+write_rtlil /opt/mcpu-pcie-diagnostic-x1-v1/artifacts/private-pcie-soft-gold.il
+design -stash gold
+read_rtlil /opt/mcpu-pcie-diagnostic-x1-v1/artifacts/private-pcie-soft-gold.il
+select -assert-count 1 w:*pipe_rate_i.fsm
+setattr -set fsm_encoding "one-hot" w:*pipe_rate_i.fsm
+select *
+fsm -norecode -nomap
+fsm_recode -encoding one-hot -encfile /opt/mcpu-pcie-diagnostic-x1-v1/artifacts/private-pcie-soft-fsm.map
+fsm_map
+opt_clean
+write_rtlil /opt/mcpu-pcie-diagnostic-x1-v1/artifacts/private-pcie-soft-onehot.il
+design -stash gate
+design -copy-from gold -as gold pcie_s7
+design -copy-from gate -as gate pcie_s7
+equiv_make -encfile /opt/mcpu-pcie-diagnostic-x1-v1/artifacts/private-pcie-soft-fsm.map gold gate equiv
+hierarchy -top equiv
+clk2fflogic
+opt_clean
+equiv_simple
+equiv_induct -undef -seq 8
+equiv_status -assert

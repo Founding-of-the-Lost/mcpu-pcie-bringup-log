@@ -1,0 +1,20 @@
+note: BAR words are byte-reversed on this image; client swaps every 32-bit word
+BAR0 phys=0x830ff000 len=4096  magic=0x3150434d(MCP1) abi=1 state=0x4
+info_exit=0
+note: BAR words are byte-reversed on this image; client swaps every 32-bit word
+BAR0 phys=0x830ff000 len=4096  magic=0x3150434d(MCP1) abi=1 state=0x4
+query OK x1000: mean 125.8 us, best 120.9 us per full command+158-byte reply
+snapshot: 4d434e380000000a000000000000000000000000000000000000000000000000...
+query_exit=0
+note: BAR words are byte-reversed on this image; client swaps every 32-bit word
+BAR0 phys=0x830ff000 len=4096  magic=0x3150434d(MCP1) abi=1 state=0x4
+cannot open counter\restored-c11-counter-raw.jsonl
+replay_counter_exit=1
+note: BAR words are byte-reversed on this image; client swaps every 32-bit word
+BAR0 phys=0x830ff000 len=4096  magic=0x3150434d(MCP1) abi=1 state=0x4
+cannot open primary\restored-c11-primary-raw.jsonl
+replay_primary_exit=1
+note: BAR words are byte-reversed on this image; client swaps every 32-bit word
+BAR0 phys=0x830ff000 len=4096  magic=0x3150434d(MCP1) abi=1 state=0x4
+cannot open context\restored-c11-context-raw.jsonl
+replay_context_exit=1

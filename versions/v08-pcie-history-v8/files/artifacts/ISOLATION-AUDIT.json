@@ -1,0 +1,6 @@
+{
+  "pass": true,
+  "probe_outputs_do_not_drive_original_bits": true,
+  "exact_inverse_restores_original": true,
+  "scope": "Digital netlist isolation and explicit change audit; added clock/net fanout and new placement/routing still require timing/physical checks"
+}

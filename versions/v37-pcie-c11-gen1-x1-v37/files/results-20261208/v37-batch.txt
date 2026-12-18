@@ -1,0 +1,181 @@
+v37 batch start 2026-12-08T00:55:20.1528685-06:00
+=== device  2026-12-08T00:55:20.1640620-06:00
+
+
+FriendlyName : MCPU FPGA PCIe mailbox
+Status       : OK
+Problem      : CM_PROB_NONE
+
+
+
+
+=== exit 
+=== info  2026-12-08T00:55:21.3417949-06:00
+note: BAR words are byte-reversed on this image; client swaps every 32-bit word
+BAR0 phys=0x830ff000 len=4096  magic=0x3150434d(MCP1) abi=1 state=0x4
+=== exit 0
+=== replay counter  2026-12-08T00:55:21.4628409-06:00
+note: BAR words are byte-reversed on this image; client swaps every 32-bit word
+BAR0 phys=0x830ff000 len=4096  magic=0x3150434d(MCP1) abi=1 state=0x4
+C:\Users\<user>\MCPU-driver\campaigns\restored-c11-counter-raw.jsonl
+  commands 1281  byte-identical 1281  mismatched 0  skipped(UART-framing) 0
+  PCIe: total 0.175 s, mean 136.8 us, best 123.4 us, worst 360.6 us per command
+  UART (recorded): total 20.716 s, mean 16171.9 us  ->  118x faster end to end
+=== exit 0
+=== replay primary  2026-12-08T00:55:21.7640311-06:00
+note: BAR words are byte-reversed on this image; client swaps every 32-bit word
+BAR0 phys=0x830ff000 len=4096  magic=0x3150434d(MCP1) abi=1 state=0x4
+line 1596: UART framing-layer test (status 1) - not applicable to mailbox, skipped
+line 1597: UART framing-layer test (status 2) - not applicable to mailbox, skipped
+C:\Users\<user>\MCPU-driver\campaigns\restored-c11-primary-raw.jsonl
+  commands 1599  byte-identical 1597  mismatched 0  skipped(UART-framing) 2
+  PCIe: total 0.212 s, mean 133.0 us, best 123.7 us, worst 543.9 us per command
+  UART (recorded): total 25.826 s, mean 16171.3 us  ->  122x faster end to end
+=== exit 0
+=== replay context  2026-12-08T00:55:22.1072998-06:00
+note: BAR words are byte-reversed on this image; client swaps every 32-bit word
+BAR0 phys=0x830ff000 len=4096  magic=0x3150434d(MCP1) abi=1 state=0x4
+C:\Users\<user>\MCPU-driver\campaigns\restored-c11-context-raw.jsonl
+  commands 1089  byte-identical 1089  mismatched 0  skipped(UART-framing) 0
+  PCIe: total 0.149 s, mean 136.8 us, best 123.6 us, worst 341.0 us per command
+  UART (recorded): total 17.600 s, mean 16161.2 us  ->  118x faster end to end
+=== exit 0
+=== test  2026-12-08T00:55:22.3803672-06:00
+ok   1 zero + full readback (lines 0)
+ok   2 frame k=1 mask=0xffffffff -> MCPU sync (lines 1)
+ok   3 frame k=1 mask=0xffffffff -> full scan (lines 1)
+ok   4 frame k=7 mask=0xffffffff -> MCPU sync (lines 7)
+ok   5 frame k=7 mask=0xffffffff -> full scan (lines 7)
+ok   6 frame k=100 mask=0xffffffff -> MCPU sync (lines 99)
+ok   7 frame k=100 mask=0xffffffff -> full scan (lines 99)
+ok   8 frame k=3000 mask=0xffffffff -> MCPU sync (lines 2127)
+ok   9 frame k=3000 mask=0xffffffff -> full scan (lines 2126)
+ok  10 frame k=5000 mask=0x0 -> MCPU sync (lines 0)
+ok  11 frame k=5000 mask=0x0 -> full scan (lines 0)
+ok  12 frame k=50 mask=0x100 -> MCPU sync (lines 31)
+ok  13 frame k=50 mask=0x100 -> full scan (lines 25)
+ok  14 frame k=200000 mask=0xffffffff -> MCPU sync (lines 4096)
+ok  15 frame k=200000 mask=0xffffffff -> full scan (lines 4096)
+ok  16 frame k=64 mask=0x1 -> MCPU sync (lines 34)
+ok  17 frame k=64 mask=0x1 -> full scan (lines 29)
+ok  18 300 host writes (100 same-value) -> MCPU sync (lines 197)
+ok  19 zero again + full readback (lines 0)
+SCAN_TEST_PASS checks=19
+=== exit 0
+=== widetest  2026-12-08T00:55:24.7711825-06:00
+WIDE_READ_TEST_PASS checks=63
+full 256 KB scan,  4-byte loads:  170.68 ms  (1.5 MB/s)
+full 256 KB scan,  8-byte loads:   91.78 ms  (2.9 MB/s)
+full 256 KB scan, 16-byte loads:   48.69 ms  (5.4 MB/s)
+full 256 KB scan, 32-byte loads:   28.10 ms  (9.3 MB/s)
+=== exit 0
+=== bench mmio w32  2026-12-08T00:55:26.5500296-06:00
+case                writes |   lines   words |    read ON   read OFF |   wall ON  wall OFF |  speedup |    cpu ON   cpu OFF
+writes_no_change      5000 |       0       0 |          0      65536 |      10us   29325us |  3086.8x |       0us   31250us
+k0                       0 |       0       0 |          0      65536 |       9us   28990us |  3185.7x |       0us   31250us
+k1                       1 |       1       1 |         16      65536 |      35us   29405us |   835.4x |       0us   31250us
+k4                       4 |       4       4 |         64      65536 |      78us   29526us |   379.0x |       0us   31250us
+k16                     16 |      16      16 |        256      65536 |     258us   29834us |   115.5x |       0us   31250us
+k64                     64 |      64      64 |       1008      65536 |     925us   28815us |    31.2x |       0us   31250us
+k256                   256 |     252     256 |       4048      65536 |    3413us   28229us |     8.3x |       0us   31250us
+k1024                 1024 |     900    1012 |      14288      65536 |   11726us   29164us |     2.5x |   15625us   31250us
+k4096                 4096 |    2600    3960 |      41424      65536 |   25939us   28981us |     1.1x |   31250us   31250us
+k16384               16384 |    4020   14490 |      64640      65536 |   31833us   29378us |     0.9x |   31250us   31250us
+k65536               65536 |    4096   41224 |      65536      65536 |   32283us   29222us |     0.9x |   31250us   31250us
+k262144             262144 |    4096   64277 |      65536      65536 |   31398us   28960us |     0.9x |   31250us   31250us
+SCAN_BENCH_DONE all mirrors matched the model; rows in C:\Users\<user>\MCPU-bench\results\v37\v37-bench-mmio-w32.jsonl
+=== exit 0
+=== dma dmaprobe  2026-12-08T00:55:29.2571225-06:00
+DMA_INFO: armed true, buffer 0x7183f000/0x45000, card status 0x6 (bit2 = bus master on), setup 0x0, PCI interface query 0xc00000bb
+DMA armed: buffer bus 0x7183f000, 0x45000 bytes, card ops 0, dropped bursts 0
+step  1 start: empty dirty sync #0 (sequence word only): card status 0x6, ops 0
+step  2 start: empty dirty sync #1 (sequence word only): card status 0x6, ops 1
+step  3 start: empty dirty sync #2 (sequence word only): card status 0x6, ops 2
+step  4 start: frame k=1 -> DMA dirty sync of 1 lines: card status 0x6, ops 3
+        ok k=1 (1 lines)
+step  5 start: frame k=2 -> DMA dirty sync of 2 lines: card status 0x6, ops 4
+        ok k=2 (2 lines)
+step  6 start: frame k=3 -> DMA dirty sync of 3 lines: card status 0x6, ops 5
+        ok k=3 (3 lines)
+step  7 start: frame k=4 -> DMA dirty sync of 4 lines: card status 0x6, ops 6
+        ok k=4 (4 lines)
+step  8 start: frame k=5 -> DMA dirty sync of 5 lines: card status 0x6, ops 7
+        ok k=5 (5 lines)
+step  9 start: frame k=6 -> DMA dirty sync of 6 lines: card status 0x6, ops 8
+        ok k=6 (6 lines)
+step 10 start: frame k=7 -> DMA dirty sync of 7 lines: card status 0x6, ops 9
+        ok k=7 (7 lines)
+step 11 start: frame k=8 -> DMA dirty sync of 8 lines: card status 0x6, ops 10
+        ok k=8 (8 lines)
+step 12 start: frame k=9 -> DMA dirty sync of 9 lines: card status 0x6, ops 11
+        ok k=9 (9 lines)
+step 13 start: frame k=15 -> DMA dirty sync of 15 lines: card status 0x6, ops 12
+        ok k=15 (15 lines)
+step 14 start: frame k=16 -> DMA dirty sync of 16 lines: card status 0x6, ops 13
+        ok k=16 (16 lines)
+step 15 start: frame k=17 -> DMA dirty sync of 17 lines: card status 0x6, ops 14
+        ok k=17 (17 lines)
+step 16 start: frame k=31 -> DMA dirty sync of 31 lines: card status 0x6, ops 15
+        ok k=31 (31 lines)
+step 17 start: frame k=32 -> DMA dirty sync of 32 lines: card status 0x6, ops 16
+        ok k=32 (32 lines)
+step 18 start: frame k=33 -> DMA dirty sync of 33 lines: card status 0x6, ops 17
+        ok k=33 (33 lines)
+step 19 start: frame k=64 -> DMA dirty sync of 62 lines: card status 0x6, ops 18
+        ok k=64 (62 lines)
+step 20 start: frame k=100 -> DMA dirty sync of 99 lines: card status 0x6, ops 19
+        ok k=100 (99 lines)
+step 21 start: frame k=300 -> DMA dirty sync of 288 lines: card status 0x6, ops 20
+        ok k=300 (288 lines)
+step 22 start: frame k=1000 -> DMA dirty sync of 882 lines: card status 0x6, ops 21
+        ok k=1000 (882 lines)
+step 23 start: frame k=3000 -> DMA dirty sync of 2142 lines: card status 0x6, ops 22
+        ok k=3000 (2142 lines)
+step 24 start: one DMA full readback: card status 0x6, ops 23
+step 25 end: card status 0x6, ops 24
+DMA_PROBE_PASS dropped bursts 0
+=== exit 0
+=== dma test  2026-12-08T00:55:29.2948508-06:00
+DMA_INFO: armed true, buffer 0x7183f000/0x45000, card status 0x6 (bit2 = bus master on), setup 0x0, PCI interface query 0xc00000bb
+DMA armed: buffer bus 0x7183f000, 0x45000 bytes, card ops 24, dropped bursts 0
+ok   1 zero + full readback (lines 0)
+ok   2 frame k=1 mask=0xffffffff -> MCPU sync (lines 1)
+ok   3 frame k=1 mask=0xffffffff -> full scan (lines 1)
+ok   4 frame k=7 mask=0xffffffff -> MCPU sync (lines 7)
+ok   5 frame k=7 mask=0xffffffff -> full scan (lines 7)
+ok   6 frame k=100 mask=0xffffffff -> MCPU sync (lines 99)
+ok   7 frame k=100 mask=0xffffffff -> full scan (lines 99)
+ok   8 frame k=3000 mask=0xffffffff -> MCPU sync (lines 2127)
+ok   9 frame k=3000 mask=0xffffffff -> full scan (lines 2126)
+ok  10 frame k=5000 mask=0x0 -> MCPU sync (lines 0)
+ok  11 frame k=5000 mask=0x0 -> full scan (lines 0)
+ok  12 frame k=50 mask=0x100 -> MCPU sync (lines 31)
+ok  13 frame k=50 mask=0x100 -> full scan (lines 25)
+ok  14 frame k=200000 mask=0xffffffff -> MCPU sync (lines 4096)
+ok  15 frame k=200000 mask=0xffffffff -> full scan (lines 4096)
+ok  16 frame k=64 mask=0x1 -> MCPU sync (lines 34)
+ok  17 frame k=64 mask=0x1 -> full scan (lines 29)
+ok  18 300 host writes (100 same-value) -> MCPU sync (lines 197)
+ok  19 zero again + full readback (lines 0)
+DMA: no bursts dropped at the fence
+SCAN_TEST_PASS checks=19 (DMA)
+=== exit 0
+=== dma bench  2026-12-08T00:55:29.4226122-06:00
+DMA_INFO: armed true, buffer 0x7183f000/0x45000, card status 0x6 (bit2 = bus master on), setup 0x0, PCI interface query 0xc00000bb
+DMA armed: buffer bus 0x7183f000, 0x45000 bytes, card ops 43, dropped bursts 0
+case                writes |   lines   words |    read ON   read OFF |   wall ON  wall OFF |  speedup |    cpu ON   cpu OFF
+writes_no_change      5000 |       0       0 |          0      65536 |      14us    3081us |   220.0x |       0us       0us
+k0                       0 |       0       0 |          0      65536 |      13us    2719us |   202.9x |       0us       0us
+k1                       1 |       1       1 |         17      65536 |      17us    2755us |   162.1x |       0us       0us
+k4                       4 |       4       4 |         68      65536 |      19us    2745us |   146.0x |       0us       0us
+k16                     16 |      16      16 |        272      65536 |      29us    2782us |    96.9x |       0us       0us
+k64                     64 |      62      64 |       1071      65536 |      72us    2976us |    41.4x |       0us       0us
+k256                   256 |     242     255 |       4233      65536 |    1133us    3167us |     2.8x |       0us       0us
+k1024                 1024 |     901    1021 |      15113      65536 |    1212us    3625us |     3.0x |       0us       0us
+k4096                 4096 |    2605    3974 |      43690      65536 |    3163us    3018us |     1.0x |       0us       0us
+k16384               16384 |    4024   14549 |      68493      65536 |    4871us    3333us |     0.7x |       0us       0us
+k65536               65536 |    4096   41371 |      69632      65536 |    4950us    3475us |     0.7x |       0us       0us
+k262144             262144 |    4096   64340 |      69632      65536 |    4249us    2842us |     0.7x |       0us       0us
+SCAN_BENCH_DONE all mirrors matched the model; rows in C:\Users\<user>\MCPU-bench\results\v37\v37-bench-dma.jsonl
+=== exit 0
+v37 batch done 2026-12-08T00:55:29.9487213-06:00

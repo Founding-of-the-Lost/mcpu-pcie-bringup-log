@@ -1,0 +1,33 @@
+{
+    "started_utc":  "2026-11-08T07:50:52.5147048Z",
+    "candidate_sha256":  "4999a21446dfd2661f85795e775de318f462ff4f3e23b5992da06a485156eb73",
+    "loaded":  true,
+    "collection_valid":  true,
+    "ready_for_user_restart":  true,
+    "restored_v24":  false,
+    "flash_written":  false,
+    "host_restarted":  false,
+    "scope":  "V25 local host-reference internal PCS PRBS diagnostic, not PCIe endpoint",
+    "initial_collection":  "20261108-015202",
+    "last_frame":  {
+                       "raw_hex":  "000000000000000000000000000000000000000000010000188701194d435042",
+                       "system_ms":  6279,
+                       "mmcm_lock":  true,
+                       "cpll_lock":  false,
+                       "tx_reset_done":  false,
+                       "rx_reset_done":  false,
+                       "finished":  false,
+                       "ready":  false,
+                       "forcing_error":  false,
+                       "prbs_error_current":  false,
+                       "lock_lost_during_test":  false,
+                       "clean_cycles":  0,
+                       "clean_errors":  0,
+                       "injected_errors":  0,
+                       "final_clean_errors":  0,
+                       "total_test_cycles":  0,
+                       "completed_window_pass":  false,
+                       "internal_prbs_pass":  false
+                   },
+    "finished_utc":  "2026-11-08T07:52:07.4778444Z"
+}

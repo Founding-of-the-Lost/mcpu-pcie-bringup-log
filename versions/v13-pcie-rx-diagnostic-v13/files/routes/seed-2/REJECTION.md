@@ -1,0 +1,1 @@
+Rejected before assembly or hardware load: PIPE achieved121.97MHz against125MHz. Critical path is the retained v12 history.core.user_count24bit increment path spread over26Yrows. Allotherrequiredclocks pass. No frequency target relaxation. A different seededplacement is being tested without logic changes.

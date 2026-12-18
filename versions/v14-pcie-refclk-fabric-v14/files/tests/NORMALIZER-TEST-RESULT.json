@@ -1,0 +1,7 @@
+{
+  "pass": true,
+  "tests_run": 19,
+  "failures": 0,
+  "errors": 0,
+  "scope": "Guard/unit tests plus exact v13-to-v14 built-artifact replay; no hardware."
+}

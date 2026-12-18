@@ -1,0 +1,102 @@
+{
+  "pass": true,
+  "scope": "Reverse decode serialized candidate bits using installed XRay database; not SRAM readback, independent vendor-bit-map validation or PCB continuity proof",
+  "checks": {
+    "PCS_RSVD_ATTR": {
+      "expected_encoding": "0x1cf",
+      "decoded_encoding": "0x1cf",
+      "pass": true
+    },
+    "RXOOB_CFG": {
+      "expected_encoding": "0x6",
+      "decoded_encoding": "0x6",
+      "pass": true
+    },
+    "RX_BIAS_CFG": {
+      "expected_encoding": "0x4",
+      "decoded_encoding": "0x4",
+      "pass": true
+    },
+    "RX_CM_SEL": {
+      "expected_encoding": "0x3",
+      "decoded_encoding": "0x3",
+      "pass": true
+    },
+    "RX_CM_TRIM": {
+      "expected_encoding": "0x2",
+      "decoded_encoding": "0x2",
+      "pass": true
+    },
+    "RXCDR_CFG": {
+      "expected_encoding": "0x3000023ff10200020",
+      "decoded_encoding": "0x3000023ff10200020",
+      "pass": true
+    },
+    "RX_CLK25_DIV": {
+      "expected_encoding": "0x3",
+      "decoded_encoding": "0x3",
+      "pass": true
+    },
+    "TX_RXDETECT_CFG": {
+      "expected_encoding": "0x64",
+      "decoded_encoding": "0x64",
+      "pass": true
+    },
+    "TX_RXDETECT_REF": {
+      "expected_encoding": "0x3",
+      "decoded_encoding": "0x3",
+      "pass": true
+    },
+    "RXOUT_DIV": {
+      "expected_encoding": "0x1",
+      "decoded_encoding": "0x1",
+      "pass": true
+    },
+    "PCS_PCIE_EN": {
+      "expected": true,
+      "decoded": true,
+      "pass": true
+    },
+    "RXBUF_EN": {
+      "expected": true,
+      "decoded": true,
+      "pass": true
+    },
+    "RXBUF_RESET_ON_EIDLE": {
+      "expected": true,
+      "decoded": true,
+      "pass": true
+    }
+  },
+  "oob_power_enabled": true,
+  "deliberate_serialized_oob_bit_flip_detected": true,
+  "serial_pad_chain": {
+    "pcie_rx_n": {
+      "package_pin": "J3",
+      "site": "IPAD_X1Y30",
+      "native_pin_function": "MGTXRXN3_115",
+      "prepack_only_iomap_buffer": "$iopadmap$mcpu_pcie_endpoint.pcie_rx_n"
+    },
+    "pcie_rx_p": {
+      "package_pin": "J4",
+      "site": "IPAD_X1Y31",
+      "native_pin_function": "MGTXRXP3_115",
+      "prepack_only_iomap_buffer": "$iopadmap$mcpu_pcie_endpoint.pcie_rx_p"
+    },
+    "pcie_tx_n": {
+      "package_pin": "H1",
+      "site": "OPAD_X0Y6",
+      "native_pin_function": "MGTXTXN3_115",
+      "prepack_only_iomap_buffer": "$iopadmap$mcpu_pcie_endpoint.pcie_tx_n"
+    },
+    "pcie_tx_p": {
+      "package_pin": "H2",
+      "site": "OPAD_X0Y7",
+      "native_pin_function": "MGTXTXP3_115",
+      "prepack_only_iomap_buffer": "$iopadmap$mcpu_pcie_endpoint.pcie_tx_p"
+    }
+  },
+  "gt_site": "GTXE2_CHANNEL_X0Y3/GTXE2_CHANNEL",
+  "bit_sha256": "b1699ac77ccb2aa3a4077ae21c15a8f2068f01b20f2093252d28bad5acb23059",
+  "db_segbits_sha256": "a68cd9654b21f929415d01c8aa00536df87f645bc2d6763f0ee493cfde35376e"
+}

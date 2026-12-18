@@ -1,0 +1,28 @@
+{
+  "pass_readout": true,
+  "valid_frames": 12,
+  "invalid": 0,
+  "current_flags": {
+    "perst_n": true,
+    "mmcm_locked": false,
+    "cpll_locked": false,
+    "link_up": false,
+    "mmcm_reset": false,
+    "gt_tx_reset": false,
+    "txpd0": false,
+    "txpd1": true,
+    "tx_user_ready": false,
+    "tx_reset_done": false,
+    "rx_idle": true,
+    "cpll_power_down": false,
+    "cpll_reset": false,
+    "user_reset": true,
+    "reserved_zero": false,
+    "rx_reset_done": false
+  },
+  "mmcm_ever_locked": false,
+  "cpll_ever_locked": false,
+  "clock_progress_ever": false,
+  "ltssm": 0,
+  "scope": "Post-program baseline, not a post-v9b-warm-restart result"
+}

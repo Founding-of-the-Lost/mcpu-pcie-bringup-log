@@ -1,0 +1,65 @@
+{
+  "scope": "Synthesis structure/configuration/driver audit only; not equivalence, routing or hardware acceptance",
+  "verified": true,
+  "counts": {
+    "CARRY4": 56,
+    "$print": 2,
+    "LUT5": 231,
+    "LUT2": 356,
+    "LUT3": 159,
+    "LUT6": 279,
+    "MUXF7": 30,
+    "LUT4": 108,
+    "LUT1": 4,
+    "MUXF8": 1,
+    "INV": 223,
+    "BUFG": 7,
+    "FDRE": 1451,
+    "FDSE": 45,
+    "FDPE": 2,
+    "FDCE": 9,
+    "SRLC32E": 7,
+    "SRL16E": 1,
+    "GTXE2_CHANNEL": 4,
+    "GTXE2_COMMON": 1,
+    "PCIE_2_1": 1,
+    "RAMB36E1": 8
+  },
+  "config": {
+    "BAR0": 4294963200,
+    "LINK_CAP_MAX_LINK_SPEED": 2,
+    "LINK_CAP_MAX_LINK_WIDTH": 4,
+    "LINK_CTRL2_TARGET_LINK_SPEED": 2
+  },
+  "undriven_consumed_bits": 0,
+  "undriven_top_output_bits": 0,
+  "preoptimization_warning_scope": "256 DIA/DIB_PATTERN warnings, final two checks clean and mapped consumers/output drivers independently verified",
+  "diagnostic_cells_removed": [
+    {
+      "cell": "$690",
+      "parameters": {
+        "ARGS_WIDTH": "00000000000000000000000001000000",
+        "FORMAT": "[{0:> 20t}] \\mcpu_pcie_gen2x4 ROWS_TX {32:=0d-s} COLS_TX {32:=0d-s}\n",
+        "PRIORITY": "11111111111111111111111111111111",
+        "TRG_ENABLE": "00000000000000000000000000000001",
+        "TRG_POLARITY": "",
+        "TRG_WIDTH": "00000000000000000000000000000000"
+      },
+      "reason": "Diagnostic-only cell with no hardware outputs"
+    },
+    {
+      "cell": "$691",
+      "parameters": {
+        "ARGS_WIDTH": "00000000000000000000000001000000",
+        "FORMAT": "[{0:> 20t}] \\mcpu_pcie_gen2x4 ROWS_RX {32:=0d-s} COLS_RX {32:=0d-s}\n",
+        "PRIORITY": "11111111111111111111111111111110",
+        "TRG_ENABLE": "00000000000000000000000000000001",
+        "TRG_POLARITY": "",
+        "TRG_WIDTH": "00000000000000000000000000000000"
+      },
+      "reason": "Diagnostic-only cell with no hardware outputs"
+    }
+  ],
+  "input_sha256": "f94cfd247e3adc6e8657e8c02abee1a59097afa7047b616f369231713ff4010f",
+  "pack_input_sha256": "f663aaeacbd169213482b5d32a7a37998c526de7bfa99001af957dae5956aabf"
+}

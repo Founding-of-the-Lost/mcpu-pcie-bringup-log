@@ -1,0 +1,31 @@
+{
+  "scope": "Diagnostic counter positive control only",
+  "returncode": 0,
+  "seconds": 630.794022695,
+  "fmax": {
+    "clk125_clk": {
+      "achieved": 218.53,
+      "constraint": 125.0
+    },
+    "from179_clk": {
+      "achieved": 57.65,
+      "constraint": 50.0
+    },
+    "from558_clk": {
+      "achieved": 173.82,
+      "constraint": 125.0
+    },
+    "jtag_status.tck_clk": {
+      "achieved": 295.42,
+      "constraint": 50.0
+    },
+    "pclk_clk": {
+      "achieved": 204.46,
+      "constraint": 125.0
+    },
+    "s7pciephy_clkin_signal": {
+      "achieved": 1428.57,
+      "constraint": 100.0
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "pass": true,
+  "regclkb_fixed_brams": [
+    "pcie_s7.inst.inst.pcie_top_i.pcie_7x_i.pcie_bram_top.pcie_brams_rx.brams[0].ram.use_tdp.ramb36.genblk5.bram36_tdp_bl.bram36_tdp_bl",
+    "pcie_s7.inst.inst.pcie_top_i.pcie_7x_i.pcie_bram_top.pcie_brams_rx.brams[1].ram.use_tdp.ramb36.genblk5.bram36_tdp_bl.bram36_tdp_bl",
+    "pcie_s7.inst.inst.pcie_top_i.pcie_7x_i.pcie_bram_top.pcie_brams_rx.brams[2].ram.use_tdp.ramb36.genblk5.bram36_tdp_bl.bram36_tdp_bl",
+    "pcie_s7.inst.inst.pcie_top_i.pcie_7x_i.pcie_bram_top.pcie_brams_rx.brams[3].ram.use_tdp.ramb36.genblk5.bram36_tdp_bl.bram36_tdp_bl",
+    "pcie_s7.inst.inst.pcie_top_i.pcie_7x_i.pcie_bram_top.pcie_brams_tx.brams[0].ram.use_tdp.ramb36.genblk5.bram36_tdp_bl.bram36_tdp_bl",
+    "pcie_s7.inst.inst.pcie_top_i.pcie_7x_i.pcie_bram_top.pcie_brams_tx.brams[1].ram.use_tdp.ramb36.genblk5.bram36_tdp_bl.bram36_tdp_bl",
+    "pcie_s7.inst.inst.pcie_top_i.pcie_7x_i.pcie_bram_top.pcie_brams_tx.brams[2].ram.use_tdp.ramb36.genblk5.bram36_tdp_bl.bram36_tdp_bl",
+    "pcie_s7.inst.inst.pcie_top_i.pcie_7x_i.pcie_bram_top.pcie_brams_tx.brams[3].ram.use_tdp.ramb36.genblk5.bram36_tdp_bl.bram36_tdp_bl"
+  ],
+  "kept_on_50mhz": 3390,
+  "mcpu_clock_mhz": 40,
+  "scope": "V36 = V35 + SCN1 fenced DMA engine on a write-only LitePCIe master port; V35 = V34 + multi-DWORD MMIO read completions and SCN1 capability bit; V34 = V33 + SCN1 change-scan block in the mailbox (0x400-0xFFF); V33 = V32 with PCIe-side clocks (GTX OOB/lock-detect, start-up, observers) back on raw 50 MHz; V32 = V30 + MCPU-side clock 40 MHz from dedicated MMCM (V30 = V29 + PCIe buffer RAM REGCLKB source correction): C11 Gen1 x1 netlist + V15/V24 PCIe start-up plumbing + JTAG observers; not timing/physical qualification",
+  "source_sha256": "3a247498c46d4ac6bbb76c719fdd657cdec5cbd0f60d525b51d0bbd7d03d9edf",
+  "startup_flops_moved": 9,
+  "startup_cells": [
+    "$auto$ff.cc:337:slice$545462.genblk2.genblk1.genblk1.genblk1.genblk1.genblk1.fpga_srl_0",
+    "$auto$ff.cc:337:slice$545462.genblk2.genblk1.genblk1.genblk1.genblk1.genblk1.fpga_srl_1",
+    "$auto$ff.cc:337:slice$545462.genblk2.genblk1.genblk1.genblk1.genblk1.genblk1.fpga_srl_2",
+    "$auto$ff.cc:337:slice$545462.genblk2.genblk1.genblk1.genblk1.genblk1.genblk1.fpga_srl_3",
+    "$auto$ff.cc:337:slice$545582",
+    "$auto$ff.cc:337:slice$545583",
+    "$auto$ff.cc:337:slice$545590.genblk2.genblk1.genblk1.genblk1.genblk1.fpga_srl_0",
+    "$auto$ff.cc:337:slice$545590.genblk2.genblk1.genblk1.genblk1.genblk1.fpga_srl_1",
+    "$auto$ff.cc:337:slice$545590.genblk2.genblk1.genblk1.genblk1.genblk1.fpga_srl_2"
+  ],
+  "reference_bufg_removed": [
+    "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.cpllpd_refclk_inst"
+  ],
+  "touched_cells": [
+    "$auto$ff.cc:337:slice$545462.genblk2.genblk1.genblk1.genblk1.genblk1.genblk1.fpga_srl_0",
+    "$auto$ff.cc:337:slice$545462.genblk2.genblk1.genblk1.genblk1.genblk1.genblk1.fpga_srl_1",
+    "$auto$ff.cc:337:slice$545462.genblk2.genblk1.genblk1.genblk1.genblk1.genblk1.fpga_srl_2",
+    "$auto$ff.cc:337:slice$545462.genblk2.genblk1.genblk1.genblk1.genblk1.genblk1.fpga_srl_3",
+    "$auto$ff.cc:337:slice$545582",
+    "$auto$ff.cc:337:slice$545583",
+    "$auto$ff.cc:337:slice$545590.genblk2.genblk1.genblk1.genblk1.genblk1.fpga_srl_0",
+    "$auto$ff.cc:337:slice$545590.genblk2.genblk1.genblk1.genblk1.genblk1.fpga_srl_1",
+    "$auto$ff.cc:337:slice$545590.genblk2.genblk1.genblk1.genblk1.genblk1.fpga_srl_2",
+    "BUFG_1",
+    "BUFG_3",
+    "BUFG_4",
+    "BUFG_5",
+    "MMCME2_ADV",
+    "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].gt_wrapper_i.gtx_channel.gtxe2_channel_i",
+    "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].pipe_quad.gt_common_enabled.gt_common_int.gt_common_i.qpll_wrapper_i.gtx_common.gtxe2_common_i",
+    "pcie_s7.inst.inst.pcie_top_i.pcie_7x_i.pcie_block_i"
+  ],
+  "observer_bindings": 36,
+  "bscan_chains": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "copied_observer_cells": 8208,
+  "cell_count": 93700,
+  "prints_removed": 2
+}

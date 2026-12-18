@@ -1,0 +1,35 @@
+{
+  "native_max_speed": 1,
+  "native_width": 1,
+  "fixed_pipe_buffer_input": "clk125_clk",
+  "fixed_pipe_buffer_output": "pclk_clk",
+  "dynamic_bufgctrl_absent": true,
+  "nonhardware_cells_removed": [
+    {
+      "cell": "$flatten\\pcie_s7.$690",
+      "type": "$print"
+    },
+    {
+      "cell": "$flatten\\pcie_s7.$691",
+      "type": "$print"
+    },
+    {
+      "cell": "fabric_engine",
+      "type": "$scopeinfo"
+    },
+    {
+      "cell": "mcpu_axil_mailbox",
+      "type": "$scopeinfo"
+    },
+    {
+      "cell": "mcpu_reset_sync",
+      "type": "$scopeinfo"
+    },
+    {
+      "cell": "pcie_s7",
+      "type": "$scopeinfo"
+    }
+  ],
+  "input_sha256": "1da091373d93549debd9d8f524dd9a6b59fa9c2eb2bc036248aec0110f5cad15",
+  "scope": "Structural audit, not physical or functional acceptance"
+}

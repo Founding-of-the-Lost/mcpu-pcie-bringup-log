@@ -1,0 +1,12 @@
+{
+  "scope": "Offline frequency diagnostic qualification only; no hardware load",
+  "run-implementation.py": 0,
+  "check-timing.py": 0,
+  "assemble.py": 0,
+  "audit-receiver-serialized.py": 0,
+  "pass": true,
+  "candidate_sha256": "cae70cf99e24530073eb30baeb6ab9aef19b9e15bd91fd36a97225b5b88225a7",
+  "digital_history_frequency_and_boundary_simulations": "pass",
+  "snapshot_512bit_handshake": "pass",
+  "decoder_tests": 4
+}

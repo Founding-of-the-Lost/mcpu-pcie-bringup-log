@@ -1,0 +1,170 @@
+{
+  "scope": "Read-only status samples; asynchronous LTSSM can show mixed transitional values; no PCIe performance/energy proof",
+  "jtag_hz": 3000000,
+  "frames": [
+    {
+      "raw_hex": "93e210314d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "rx_electrical_idle": true,
+      "user_reset": true,
+      "ltssm_raw": 0,
+      "system_progress_byte": 226,
+      "reference_gray_progress_byte": 147
+    },
+    {
+      "raw_hex": "1b1210314d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "rx_electrical_idle": true,
+      "user_reset": true,
+      "ltssm_raw": 0,
+      "system_progress_byte": 18,
+      "reference_gray_progress_byte": 27
+    },
+    {
+      "raw_hex": "624310314d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "rx_electrical_idle": true,
+      "user_reset": true,
+      "ltssm_raw": 0,
+      "system_progress_byte": 67,
+      "reference_gray_progress_byte": 98
+    },
+    {
+      "raw_hex": "4a7310314d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "rx_electrical_idle": true,
+      "user_reset": true,
+      "ltssm_raw": 0,
+      "system_progress_byte": 115,
+      "reference_gray_progress_byte": 74
+    },
+    {
+      "raw_hex": "f3a210314d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "rx_electrical_idle": true,
+      "user_reset": true,
+      "ltssm_raw": 0,
+      "system_progress_byte": 162,
+      "reference_gray_progress_byte": 243
+    },
+    {
+      "raw_hex": "bad310314d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "rx_electrical_idle": true,
+      "user_reset": true,
+      "ltssm_raw": 0,
+      "system_progress_byte": 211,
+      "reference_gray_progress_byte": 186
+    },
+    {
+      "raw_hex": "030210314d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "rx_electrical_idle": true,
+      "user_reset": true,
+      "ltssm_raw": 0,
+      "system_progress_byte": 2,
+      "reference_gray_progress_byte": 3
+    },
+    {
+      "raw_hex": "2b3210314d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "rx_electrical_idle": true,
+      "user_reset": true,
+      "ltssm_raw": 0,
+      "system_progress_byte": 50,
+      "reference_gray_progress_byte": 43
+    },
+    {
+      "raw_hex": "536210314d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "rx_electrical_idle": true,
+      "user_reset": true,
+      "ltssm_raw": 0,
+      "system_progress_byte": 98,
+      "reference_gray_progress_byte": 83
+    },
+    {
+      "raw_hex": "db9210314d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "rx_electrical_idle": true,
+      "user_reset": true,
+      "ltssm_raw": 0,
+      "system_progress_byte": 146,
+      "reference_gray_progress_byte": 219
+    },
+    {
+      "raw_hex": "a1c110314d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "rx_electrical_idle": true,
+      "user_reset": true,
+      "ltssm_raw": 0,
+      "system_progress_byte": 193,
+      "reference_gray_progress_byte": 161
+    },
+    {
+      "raw_hex": "89f110314d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "rx_electrical_idle": true,
+      "user_reset": true,
+      "ltssm_raw": 0,
+      "system_progress_byte": 241,
+      "reference_gray_progress_byte": 137
+    }
+  ],
+  "invalid_frames": [],
+  "system_progress_observed": true,
+  "reference_progress_observed": true,
+  "ltssm_raw_observed": [
+    0
+  ],
+  "positive_control_gray_matches_system_byte": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}

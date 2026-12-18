@@ -1,0 +1,15 @@
+{
+  "scope": "Offline packaging consistency only; no flash erase/program performed",
+  "part": "xc7k325tffg676-2",
+  "payload_bytes": 11443612,
+  "flash_capacity_bytes": 33554432,
+  "ihex_records_checked": 715402,
+  "bin_matches_bit_payload": true,
+  "mcs_matches_bin": true,
+  "remaining_flash_erased_padding": true,
+  "files": {
+    "mcpu-gen1-x1.bit": "a70318f018a1e7e068dd362eac5a46bb159d38cb3a64e8ae1128535669541176",
+    "mcpu-gen1-x1-spi1.bin": "46e7509ccdade76e139dc8a89a1a4b1e55a1fdc517922f9e6fb2b362a3ae5cb4",
+    "mcpu-gen1-x1-spi1-ihex.mcs": "d6941470c4a6723ba8e36da8d4b9460529a1130ad454e375d22504f7f4cecf3e"
+  }
+}

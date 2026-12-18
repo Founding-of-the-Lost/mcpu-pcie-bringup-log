@@ -1,0 +1,28 @@
+{
+  "recorded_utc": "2026-11-06T10:34:45.103860+00:00",
+  "image": "v16 RXOOB_CFG2; diagnostic packet format15",
+  "collection": "20261106-043034",
+  "valid_records": 48,
+  "invalid_records": 0,
+  "pcie_link_up": false,
+  "present_host_endpoints": [],
+  "all_four_receiver_present": true,
+  "rxvalid_ever_by_lane": [
+    false,
+    false,
+    false,
+    false
+  ],
+  "rxactive_ever_by_lane": [
+    false,
+    false,
+    false,
+    false
+  ],
+  "mmcm_locked_seconds_nominal": 4.6033478,
+  "ltssm_raw": 8,
+  "previous_sampled_ltssm_raw": 4,
+  "hypothesis_outcome": "RXOOB_CFG6-to-2 did not restore training in the tested slot/image; root cause remains unresolved",
+  "programmed_after_restart": false,
+  "flash_written": false
+}

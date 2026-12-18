@@ -1,0 +1,16 @@
+{
+  "pass": true,
+  "scope": "AMD documentedOOBmode2-equivalent native input override; not a demonstrated link fix",
+  "one_native_port_bit_changed": {
+    "cell": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].gt_wrapper_i.gtx_channel.gtxe2_channel_i",
+    "port": "CLKRSVD[0]",
+    "old": 980,
+    "new": 784,
+    "new_source": "existing bufferedG22 50MHz"
+  },
+  "observer_measures_new_native_input": true,
+  "inverse_restores_qualified_control_image": true,
+  "all_parameters_unchanged": true,
+  "oob_power_and_external_mux_enabled": true,
+  "pcie_reference_cpll_mmcm_rx_tuning_unchanged": true
+}

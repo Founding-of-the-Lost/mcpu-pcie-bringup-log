@@ -1,0 +1,11 @@
+{
+    "started_utc":  "2026-11-05T21:02:09.0904499Z",
+    "scope":  "Volatile Gen1x4 connection diagnostic and packet validation, not assumed link success",
+    "pass":  false,
+    "running_image":  "v14-restored",
+    "candidate_sha256":  "c5a7145dcafee872c7f913fcbc69019c45f96cf5a9dcfd049ef39f9a2ad49ad0",
+    "flash_written":  false,
+    "host_restarted":  false,
+    "error":  "Decode failed for frequency",
+    "finished_utc":  "2026-11-05T21:04:25.5928566Z"
+}

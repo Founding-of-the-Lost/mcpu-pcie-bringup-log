@@ -1,0 +1,28 @@
+{
+  "scope": "Internal-test reference with exact physical LOC constraints; no hardware acceptance",
+  "input_sha256": "e6a1231f8902548597a14ba5e29ae0baccd925058d749f8c4ae43461d3e853d6",
+  "tool_sha256": "8574964bb8ea18489b9b6f414704cdcad6c6763de6b57cd304dd59408289865b",
+  "command": [
+    "/opt/mcpu-gtgref-tool-fix/build/nextpnr-himbaechel",
+    "--device",
+    "xc7k325tffg676-1",
+    "--json",
+    "/opt/mcpu-gtx-selftest-v19/artifacts/input-himbaechel.json",
+    "-o",
+    "xdc=/opt/mcpu-gtx-selftest-v19/tests/board.xdc",
+    "--seed",
+    "3",
+    "--freq",
+    "125",
+    "--threads",
+    "4",
+    "--write",
+    "/opt/mcpu-gtx-selftest-v19/build-patched-tool/routed.json",
+    "--report",
+    "/opt/mcpu-gtx-selftest-v19/build-patched-tool/timing.json",
+    "-o",
+    "fasm=/opt/mcpu-gtx-selftest-v19/build-patched-tool/candidate.fasm"
+  ],
+  "returncode": 125,
+  "seconds": 131.60884961
+}

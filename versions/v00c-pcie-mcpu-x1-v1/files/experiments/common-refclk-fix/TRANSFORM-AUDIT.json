@@ -1,0 +1,37 @@
+{
+  "scope": "Guarded omission of four unselected dedicated COMMON reference-clock zero ties; not silicon equivalence proof",
+  "source_sha256": "4df1c1f19d7d0cb5386bf980e41f00ba2049e605b9fbd676b36a82e350506040",
+  "output_sha256": "43dec9e3817b5458f604d714786631b2db4212d2b13b3bf273093e01b1d96191",
+  "changes": [
+    {
+      "module": "mcpu_pcie_endpoint",
+      "cell": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].pipe_quad.gt_common_enabled.gt_common_int.gt_common_i.qpll_wrapper_i.gtx_common.gtxe2_common_i",
+      "pin": "GTNORTHREFCLK0"
+    },
+    {
+      "module": "mcpu_pcie_endpoint",
+      "cell": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].pipe_quad.gt_common_enabled.gt_common_int.gt_common_i.qpll_wrapper_i.gtx_common.gtxe2_common_i",
+      "pin": "GTNORTHREFCLK1"
+    },
+    {
+      "module": "mcpu_pcie_endpoint",
+      "cell": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].pipe_quad.gt_common_enabled.gt_common_int.gt_common_i.qpll_wrapper_i.gtx_common.gtxe2_common_i",
+      "pin": "GTSOUTHREFCLK0"
+    },
+    {
+      "module": "mcpu_pcie_endpoint",
+      "cell": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].pipe_quad.gt_common_enabled.gt_common_int.gt_common_i.qpll_wrapper_i.gtx_common.gtxe2_common_i",
+      "pin": "GTSOUTHREFCLK1"
+    }
+  ],
+  "restoring_exact_changes_matches_original": true,
+  "negative_controls_detected": [
+    "selected-south",
+    "dynamic-selector",
+    "nonzero-tie",
+    "missing-active-clock",
+    "simulation-mismatch"
+  ],
+  "reference_mux_model_patterns_checked": 128,
+  "source": "AMD UG476 Table 2-6: QPLLREFCLKSEL 001 selects GTREFCLK0"
+}

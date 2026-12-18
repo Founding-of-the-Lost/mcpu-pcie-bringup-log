@@ -1,0 +1,3 @@
+from pathlib import Path
+import json,copy
+r=Path('/opt/mcpu-pcie-oob-free50-v12');source=Path('/opt/mcpu-pcie-oob-control-v11/artifacts/endpoint-input.json');j=json.load(open(source));m=j['modules']['mcpu_pcie_endpoint'];before=copy.deepcopy(m);gt=next(c for c in m['cells'].values()if c['type']=='GTXE2_CHANNEL');assert gt['connections']['CLKRSVD']==[980,'0','0','0'];clock=m['netnames']['from179_clk']['bits'][0];assert clock==784;gt['connections']['CLKRSVD'][0]=clock;assert m['cells']['oob_probe.source_buf']['connections']['I']==[clock];(r/'artifacts/endpoint-input.json').write_text(json.dumps(j))

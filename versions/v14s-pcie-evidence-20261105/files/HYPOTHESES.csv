@@ -1,0 +1,9 @@
+hypothesis,current_evidence,status,discriminating_data
+Reference never reaches FPGA,Corrected direct monitor records4580expected windows,Contradicted for measured startup interval,Continue recording reference relative to reset and receive events
+MCPU application workload is required for this failure,Minimal endpoint reproduces failure without application engine,Failure does not require that workload,Known-good minimal endpoint control
+Windows endpoint function driver is the immediate failure,No endpoint enumeration and recorded pre-link state,No evidence supporting this explanation,First establish physical link/enumeration
+Receiver detect definitely succeeded,One raw011PHYSTATUS cycle without concurrent P1/control record,Not fully qualified,Capture PHYSTATUS/RXSTATUS/TXPD/TXDETECTRX together
+Host sends no training data,FPGA reports no receive activity,Unresolved versus RX-side configuration/physical issue,Internal RX self-test plus external/root-side evidence
+Clock stopping causes failure,Clock activity ends after roughly4.58nominal seconds,Causal direction unresolved,Time-ordered clock/reset/training trace
+Empty root port identifies FPGA slot,One bridge without enumerated children; generic SMBIOS labels,Unproven,Exact physical slot identification or verified board/firmware mapping
+Hardware itself is defective,No independent known-good endpoint or external signal measurement,Unproven,Known-good image and controlled hardware comparison

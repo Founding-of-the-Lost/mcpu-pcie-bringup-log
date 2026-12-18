@@ -1,0 +1,65 @@
+{
+  "scope": "Placement completeness/unique-BEL/native-resource audit only; no routing, clock timing, functional or board-revision acceptance",
+  "passed": true,
+  "placed_cells": 92243,
+  "all_cells_have_bel": true,
+  "duplicate_bels": {},
+  "native": {
+    "PCIE_2_1_PCIE_2_1": [
+      {
+        "cell": "pcie_s7.inst.inst.pcie_top_i.pcie_7x_i.pcie_block_i",
+        "bel": "PCIE_X0Y0/PCIE_2_1"
+      }
+    ],
+    "GTXE2_CHANNEL": [
+      {
+        "cell": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[2].gt_wrapper_i.gtx_channel.gtxe2_channel_i",
+        "bel": "GTXE2_CHANNEL_X0Y1/GTXE2_CHANNEL"
+      },
+      {
+        "cell": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[1].gt_wrapper_i.gtx_channel.gtxe2_channel_i",
+        "bel": "GTXE2_CHANNEL_X0Y2/GTXE2_CHANNEL"
+      },
+      {
+        "cell": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].gt_wrapper_i.gtx_channel.gtxe2_channel_i",
+        "bel": "GTXE2_CHANNEL_X0Y3/GTXE2_CHANNEL"
+      },
+      {
+        "cell": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[3].gt_wrapper_i.gtx_channel.gtxe2_channel_i",
+        "bel": "GTXE2_CHANNEL_X0Y0/GTXE2_CHANNEL"
+      }
+    ],
+    "GTXE2_COMMON": [
+      {
+        "cell": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].pipe_quad.gt_common_enabled.gt_common_int.gt_common_i.qpll_wrapper_i.gtx_common.gtxe2_common_i",
+        "bel": "GTXE2_COMMON_X0Y0/GTXE2_COMMON"
+      }
+    ],
+    "IBUFDS_GTE2": [
+      {
+        "cell": "IBUFDS_GTE2",
+        "bel": "IBUFDS_GTE2_X0Y1/IBUFDS_GTE2"
+      }
+    ],
+    "MMCME2_ADV_MMCME2_ADV": [
+      {
+        "cell": "MMCME2_ADV",
+        "bel": "MMCME2_ADV_X0Y4/MMCME2_ADV"
+      }
+    ]
+  },
+  "placed_design_sha256": "793e801c5db3d706a1bfce0f8dffb6acce96d46aff6dc4990f95effd3fe2ecad",
+  "placement_receipt": {
+    "scope": "Offline device placement with public board-family reference pins; no routing, timing acceptance, bitstream or hardware programming",
+    "returncode": 0,
+    "seconds": 269.70145139199997,
+    "reference_revision": "JN513/Grande-Risco-5@81a6084117741fd99558be7c4d5be4d24692194d",
+    "xdc_sha256": "f181e4f360943fdd15ebb30340c682b15abfda0abe1b5a2ed7c12ff914cb3ee2",
+    "input_sha256": "5b57cbc03fd7831c9ddb2ec8ab0237bfa2f670b98a756012f364b81c833a3fa1",
+    "user_board_revision_verified": false,
+    "ready_for_slot": false
+  },
+  "audit_correction": "Initial check expected pre-pack MMCME2_ADV type; inspected packed design identifies MMCME2_ADV_MMCME2_ADV at MMCME2_ADV_X0Y4/MMCME2_ADV. Required count remains1.",
+  "tool_post_placement_repair": "15447 stranded clusters/cells relocated per tool log; routing and detailed implementation legality remain to be tested",
+  "ready_for_slot": false
+}

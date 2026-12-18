@@ -1,0 +1,27 @@
+{
+  "pass": true,
+  "scope": "Source transaction/native-isolation contract against generated v8 input; no physical protocol proof",
+  "all_original_constant_TRN_inputs_preserved": [
+    "TRNFCSEL",
+    "TRNRFCPRET",
+    "TRNRNPOK",
+    "TRNRNPREQ",
+    "TRNTDLLPDATA",
+    "TRNTDLLPSRCRDY",
+    "TRNTERRFWD",
+    "TRNTSRCDSC",
+    "TRNTSTR"
+  ],
+  "changed_dynamic_ports": [
+    "TRNRDSTRDY",
+    "TRNTCFGGNT",
+    "TRNTD",
+    "TRNTECRCGEN",
+    "TRNTEOF",
+    "TRNTREM",
+    "TRNTSOF",
+    "TRNTSRCRDY"
+  ],
+  "posted_credit_return_and_nonposted_request_enabled": true,
+  "exact_inverse_restores_v8": true
+}

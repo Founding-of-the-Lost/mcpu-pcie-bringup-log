@@ -1,0 +1,458 @@
+{
+  "scope": "Temporary input-only clock scan; does not prove board trace source or PCIe link",
+  "jtag_hz": 3000000,
+  "frames": [
+    {
+      "raw_hex": "000001bf000000004d435243",
+      "reference_gray_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_binary_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "system_byte": 191
+    },
+    {
+      "raw_hex": "000001ef000000004d435243",
+      "reference_gray_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_binary_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "system_byte": 239
+    },
+    {
+      "raw_hex": "0000011e000000004d435243",
+      "reference_gray_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_binary_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "system_byte": 30
+    },
+    {
+      "raw_hex": "0000014e000000004d435243",
+      "reference_gray_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_binary_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "system_byte": 78
+    },
+    {
+      "raw_hex": "0000017e000000004d435243",
+      "reference_gray_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_binary_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "system_byte": 126
+    },
+    {
+      "raw_hex": "000001ae000000004d435243",
+      "reference_gray_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_binary_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "system_byte": 174
+    },
+    {
+      "raw_hex": "000001dd000000004d435243",
+      "reference_gray_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_binary_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "system_byte": 221
+    },
+    {
+      "raw_hex": "0000010e000000004d435243",
+      "reference_gray_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_binary_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "system_byte": 14
+    },
+    {
+      "raw_hex": "0000013d000000004d435243",
+      "reference_gray_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_binary_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "system_byte": 61
+    },
+    {
+      "raw_hex": "0000016d000000004d435243",
+      "reference_gray_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_binary_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "system_byte": 109
+    },
+    {
+      "raw_hex": "0000019c000000004d435243",
+      "reference_gray_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_binary_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "system_byte": 156
+    },
+    {
+      "raw_hex": "000001cc000000004d435243",
+      "reference_gray_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_binary_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "system_byte": 204
+    },
+    {
+      "raw_hex": "000001fc000000004d435243",
+      "reference_gray_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_binary_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "system_byte": 252
+    },
+    {
+      "raw_hex": "0000012b000000004d435243",
+      "reference_gray_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_binary_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "system_byte": 43
+    },
+    {
+      "raw_hex": "0000015b000000004d435243",
+      "reference_gray_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_binary_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "system_byte": 91
+    },
+    {
+      "raw_hex": "0000018b000000004d435243",
+      "reference_gray_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_binary_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "system_byte": 139
+    },
+    {
+      "raw_hex": "000001bb000000004d435243",
+      "reference_gray_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_binary_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "system_byte": 187
+    },
+    {
+      "raw_hex": "000001e9000000004d435243",
+      "reference_gray_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_binary_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "system_byte": 233
+    },
+    {
+      "raw_hex": "00000119000000004d435243",
+      "reference_gray_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_binary_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "system_byte": 25
+    },
+    {
+      "raw_hex": "00000149000000004d435243",
+      "reference_gray_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_binary_bytes": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "system_byte": 73
+    }
+  ],
+  "invalid_frames": [],
+  "system_progress_steps": 906,
+  "channels": [
+    {
+      "index": 0,
+      "pins": [
+        "H6",
+        "H5"
+      ],
+      "progress_observed": false,
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nominal_mhz_estimate_from_progress": 0.0,
+      "estimate_limit": "Coarse heartbeat ratio only; assumes no whole counter-byte wraps between samples and nominal50MHz system clock; not precision frequency measurement"
+    },
+    {
+      "index": 1,
+      "pins": [
+        "K6",
+        "K5"
+      ],
+      "progress_observed": false,
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nominal_mhz_estimate_from_progress": 0.0,
+      "estimate_limit": "Coarse heartbeat ratio only; assumes no whole counter-byte wraps between samples and nominal50MHz system clock; not precision frequency measurement"
+    },
+    {
+      "index": 2,
+      "pins": [
+        "D6",
+        "D5"
+      ],
+      "progress_observed": false,
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nominal_mhz_estimate_from_progress": 0.0,
+      "estimate_limit": "Coarse heartbeat ratio only; assumes no whole counter-byte wraps between samples and nominal50MHz system clock; not precision frequency measurement"
+    },
+    {
+      "index": 3,
+      "pins": [
+        "F6",
+        "F5"
+      ],
+      "progress_observed": false,
+      "values": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nominal_mhz_estimate_from_progress": 0.0,
+      "estimate_limit": "Coarse heartbeat ratio only; assumes no whole counter-byte wraps between samples and nominal50MHz system clock; not precision frequency measurement"
+    }
+  ]
+}

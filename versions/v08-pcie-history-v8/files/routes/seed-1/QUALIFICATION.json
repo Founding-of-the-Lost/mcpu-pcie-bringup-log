@@ -1,0 +1,5 @@
+{
+  "scope": "Offline qualification only; never programs hardware",
+  "pass": false,
+  "error": "AssertionError('Reported setup clock failure')"
+}

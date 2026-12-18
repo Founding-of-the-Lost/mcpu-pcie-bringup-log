@@ -1,0 +1,1274 @@
+{
+  "scope": "Preliminary lane0 exact-name boolean/direct-value serialization audit; exclusions need semantic review, not full GTX acceptance",
+  "checks": [
+    {
+      "parameter": "ALIGN_COMMA_DOUBLE",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "parameter": "ALIGN_COMMA_ENABLE",
+      "source_value": 1023,
+      "serialized_value": 1023,
+      "width": 10,
+      "match": true
+    },
+    {
+      "parameter": "ALIGN_COMMA_WORD",
+      "source_value": 1,
+      "serialized_value": 1,
+      "width": 3,
+      "match": true
+    },
+    {
+      "parameter": "ALIGN_MCOMMA_DET",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "parameter": "ALIGN_MCOMMA_VALUE",
+      "source_value": 643,
+      "serialized_value": 643,
+      "width": 10,
+      "match": true
+    },
+    {
+      "parameter": "ALIGN_PCOMMA_DET",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "parameter": "ALIGN_PCOMMA_VALUE",
+      "source_value": 380,
+      "serialized_value": 380,
+      "width": 10,
+      "match": true
+    },
+    {
+      "parameter": "CHAN_BOND_KEEP_ALIGN",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "parameter": "CHAN_BOND_MAX_SKEW",
+      "source_value": 7,
+      "serialized_value": 7,
+      "width": 4,
+      "match": true
+    },
+    {
+      "parameter": "CHAN_BOND_SEQ_1_1",
+      "source_value": 74,
+      "serialized_value": 74,
+      "width": 10,
+      "match": true
+    },
+    {
+      "parameter": "CHAN_BOND_SEQ_1_2",
+      "source_value": 74,
+      "serialized_value": 74,
+      "width": 10,
+      "match": true
+    },
+    {
+      "parameter": "CHAN_BOND_SEQ_1_3",
+      "source_value": 74,
+      "serialized_value": 74,
+      "width": 10,
+      "match": true
+    },
+    {
+      "parameter": "CHAN_BOND_SEQ_1_4",
+      "source_value": 444,
+      "serialized_value": 444,
+      "width": 10,
+      "match": true
+    },
+    {
+      "parameter": "CHAN_BOND_SEQ_1_ENABLE",
+      "source_value": 15,
+      "serialized_value": 15,
+      "width": 4,
+      "match": true
+    },
+    {
+      "parameter": "CHAN_BOND_SEQ_2_1",
+      "source_value": 69,
+      "serialized_value": 69,
+      "width": 10,
+      "match": true
+    },
+    {
+      "parameter": "CHAN_BOND_SEQ_2_2",
+      "source_value": 69,
+      "serialized_value": 69,
+      "width": 10,
+      "match": true
+    },
+    {
+      "parameter": "CHAN_BOND_SEQ_2_3",
+      "source_value": 69,
+      "serialized_value": 69,
+      "width": 10,
+      "match": true
+    },
+    {
+      "parameter": "CHAN_BOND_SEQ_2_4",
+      "source_value": 444,
+      "serialized_value": 444,
+      "width": 10,
+      "match": true
+    },
+    {
+      "parameter": "CHAN_BOND_SEQ_2_ENABLE",
+      "source_value": 15,
+      "serialized_value": 15,
+      "width": 4,
+      "match": true
+    },
+    {
+      "parameter": "CHAN_BOND_SEQ_2_USE",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "parameter": "CLK_CORRECT_USE",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "parameter": "CLK_COR_KEEP_IDLE",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "parameter": "CLK_COR_MAX_LAT",
+      "source_value": 20,
+      "serialized_value": 20,
+      "width": 6,
+      "match": true
+    },
+    {
+      "parameter": "CLK_COR_MIN_LAT",
+      "source_value": 18,
+      "serialized_value": 18,
+      "width": 6,
+      "match": true
+    },
+    {
+      "parameter": "CLK_COR_PRECEDENCE",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "parameter": "CLK_COR_REPEAT_WAIT",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 5,
+      "match": true
+    },
+    {
+      "parameter": "CLK_COR_SEQ_1_1",
+      "source_value": 284,
+      "serialized_value": 284,
+      "width": 10,
+      "match": true
+    },
+    {
+      "parameter": "CLK_COR_SEQ_1_2",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 10,
+      "match": true
+    },
+    {
+      "parameter": "CLK_COR_SEQ_1_3",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 10,
+      "match": true
+    },
+    {
+      "parameter": "CLK_COR_SEQ_1_4",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 10,
+      "match": true
+    },
+    {
+      "parameter": "CLK_COR_SEQ_1_ENABLE",
+      "source_value": 15,
+      "serialized_value": 15,
+      "width": 4,
+      "match": true
+    },
+    {
+      "parameter": "CLK_COR_SEQ_2_1",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 10,
+      "match": true
+    },
+    {
+      "parameter": "CLK_COR_SEQ_2_2",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 10,
+      "match": true
+    },
+    {
+      "parameter": "CLK_COR_SEQ_2_3",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 10,
+      "match": true
+    },
+    {
+      "parameter": "CLK_COR_SEQ_2_4",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 10,
+      "match": true
+    },
+    {
+      "parameter": "CLK_COR_SEQ_2_ENABLE",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 4,
+      "match": true
+    },
+    {
+      "parameter": "CLK_COR_SEQ_2_USE",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "parameter": "CLK_COR_SEQ_LEN",
+      "source_value": 1,
+      "serialized_value": 0,
+      "width": 2,
+      "match": false
+    },
+    {
+      "parameter": "CPLL_CFG",
+      "source_value": 10749900,
+      "serialized_value": 10749900,
+      "width": 24,
+      "match": true
+    },
+    {
+      "parameter": "CPLL_INIT_CFG",
+      "source_value": 30,
+      "serialized_value": 30,
+      "width": 24,
+      "match": true
+    },
+    {
+      "parameter": "CPLL_LOCK_CFG",
+      "source_value": 488,
+      "serialized_value": 488,
+      "width": 16,
+      "match": true
+    },
+    {
+      "parameter": "DEC_MCOMMA_DETECT",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "parameter": "DEC_PCOMMA_DETECT",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "parameter": "DEC_VALID_COMMA_ONLY",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "parameter": "DMONITOR_CFG",
+      "source_value": 2817,
+      "serialized_value": 2817,
+      "width": 24,
+      "match": true
+    },
+    {
+      "parameter": "ES_CONTROL",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 6,
+      "match": true
+    },
+    {
+      "parameter": "ES_ERRDET_EN",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "parameter": "ES_EYE_SCAN_EN",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "parameter": "ES_HORZ_OFFSET",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 12,
+      "match": true
+    },
+    {
+      "parameter": "ES_PMA_CFG",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 10,
+      "match": true
+    },
+    {
+      "parameter": "ES_PRESCALE",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 5,
+      "match": true
+    },
+    {
+      "parameter": "ES_QUALIFIER",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 80,
+      "match": true
+    },
+    {
+      "parameter": "ES_QUAL_MASK",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 80,
+      "match": true
+    },
+    {
+      "parameter": "ES_SDATA_MASK",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 80,
+      "match": true
+    },
+    {
+      "parameter": "ES_VERT_OFFSET",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 9,
+      "match": true
+    },
+    {
+      "parameter": "FTS_DESKEW_SEQ_ENABLE",
+      "source_value": 15,
+      "serialized_value": 15,
+      "width": 4,
+      "match": true
+    },
+    {
+      "parameter": "FTS_LANE_DESKEW_CFG",
+      "source_value": 15,
+      "serialized_value": 15,
+      "width": 4,
+      "match": true
+    },
+    {
+      "parameter": "FTS_LANE_DESKEW_EN",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "parameter": "GEARBOX_MODE",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 3,
+      "match": true
+    },
+    {
+      "parameter": "OUTREFCLK_SEL_INV",
+      "source_value": 3,
+      "serialized_value": 3,
+      "width": 2,
+      "match": true
+    },
+    {
+      "parameter": "PCS_PCIE_EN",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "parameter": "PCS_RSVD_ATTR",
+      "source_value": 463,
+      "serialized_value": 463,
+      "width": 48,
+      "match": true
+    },
+    {
+      "parameter": "PD_TRANS_TIME_FROM_P2",
+      "source_value": 60,
+      "serialized_value": 60,
+      "width": 12,
+      "match": true
+    },
+    {
+      "parameter": "PD_TRANS_TIME_NONE_P2",
+      "source_value": 9,
+      "serialized_value": 9,
+      "width": 8,
+      "match": true
+    },
+    {
+      "parameter": "PD_TRANS_TIME_TO_P2",
+      "source_value": 100,
+      "serialized_value": 100,
+      "width": 8,
+      "match": true
+    },
+    {
+      "parameter": "PMA_RSV",
+      "source_value": 99456,
+      "serialized_value": 99456,
+      "width": 32,
+      "match": true
+    },
+    {
+      "parameter": "PMA_RSV2",
+      "source_value": 8272,
+      "serialized_value": 8272,
+      "width": 15,
+      "match": true
+    },
+    {
+      "parameter": "PMA_RSV3",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 2,
+      "match": true
+    },
+    {
+      "parameter": "PMA_RSV4",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 32,
+      "match": true
+    },
+    {
+      "parameter": "RXBUFRESET_TIME",
+      "source_value": 1,
+      "serialized_value": 1,
+      "width": 5,
+      "match": true
+    },
+    {
+      "parameter": "RXBUF_EIDLE_HI_CNT",
+      "source_value": 4,
+      "serialized_value": 4,
+      "width": 4,
+      "match": true
+    },
+    {
+      "parameter": "RXBUF_EIDLE_LO_CNT",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 4,
+      "match": true
+    },
+    {
+      "parameter": "RXBUF_EN",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "parameter": "RXBUF_RESET_ON_CB_CHANGE",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "parameter": "RXBUF_RESET_ON_COMMAALIGN",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "parameter": "RXBUF_RESET_ON_EIDLE",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "parameter": "RXBUF_RESET_ON_RATE_CHANGE",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "parameter": "RXBUF_THRESH_OVFLW",
+      "source_value": 61,
+      "serialized_value": 61,
+      "width": 6,
+      "match": true
+    },
+    {
+      "parameter": "RXBUF_THRESH_OVRD",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "parameter": "RXBUF_THRESH_UNDFLW",
+      "source_value": 4,
+      "serialized_value": 4,
+      "width": 6,
+      "match": true
+    },
+    {
+      "parameter": "RXCDRFREQRESET_TIME",
+      "source_value": 1,
+      "serialized_value": 1,
+      "width": 5,
+      "match": true
+    },
+    {
+      "parameter": "RXCDRPHRESET_TIME",
+      "source_value": 1,
+      "serialized_value": 1,
+      "width": 5,
+      "match": true
+    },
+    {
+      "parameter": "RXCDR_CFG",
+      "source_value": 55340271799522820128,
+      "serialized_value": 55340271799522820128,
+      "width": 72,
+      "match": true
+    },
+    {
+      "parameter": "RXCDR_FR_RESET_ON_EIDLE",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 1,
+      "match": true
+    },
+    {
+      "parameter": "RXCDR_HOLD_DURING_EIDLE",
+      "source_value": 1,
+      "serialized_value": 1,
+      "width": 1,
+      "match": true
+    },
+    {
+      "parameter": "RXCDR_LOCK_CFG",
+      "source_value": 21,
+      "serialized_value": 21,
+      "width": 6,
+      "match": true
+    },
+    {
+      "parameter": "RXCDR_PH_RESET_ON_EIDLE",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 1,
+      "match": true
+    },
+    {
+      "parameter": "RXDFELPMRESET_TIME",
+      "source_value": 15,
+      "serialized_value": 15,
+      "width": 7,
+      "match": true
+    },
+    {
+      "parameter": "RXDLY_CFG",
+      "source_value": 31,
+      "serialized_value": 31,
+      "width": 16,
+      "match": true
+    },
+    {
+      "parameter": "RXDLY_LCFG",
+      "source_value": 48,
+      "serialized_value": 48,
+      "width": 9,
+      "match": true
+    },
+    {
+      "parameter": "RXDLY_TAP_CFG",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 16,
+      "match": true
+    },
+    {
+      "parameter": "RXGEARBOX_EN",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "parameter": "RXISCANRESET_TIME",
+      "source_value": 1,
+      "serialized_value": 1,
+      "width": 5,
+      "match": true
+    },
+    {
+      "parameter": "RXLPM_HF_CFG",
+      "source_value": 240,
+      "serialized_value": 240,
+      "width": 14,
+      "match": true
+    },
+    {
+      "parameter": "RXLPM_LF_CFG",
+      "source_value": 240,
+      "serialized_value": 240,
+      "width": 14,
+      "match": true
+    },
+    {
+      "parameter": "RXOOB_CFG",
+      "source_value": 6,
+      "serialized_value": 6,
+      "width": 7,
+      "match": true
+    },
+    {
+      "parameter": "RXPCSRESET_TIME",
+      "source_value": 1,
+      "serialized_value": 1,
+      "width": 5,
+      "match": true
+    },
+    {
+      "parameter": "RXPHDLY_CFG",
+      "source_value": 16416,
+      "serialized_value": 16416,
+      "width": 24,
+      "match": true
+    },
+    {
+      "parameter": "RXPH_CFG",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 24,
+      "match": true
+    },
+    {
+      "parameter": "RXPH_MONITOR_SEL",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 5,
+      "match": true
+    },
+    {
+      "parameter": "RXPMARESET_TIME",
+      "source_value": 3,
+      "serialized_value": 3,
+      "width": 5,
+      "match": true
+    },
+    {
+      "parameter": "RXPRBS_ERR_LOOPBACK",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 1,
+      "match": true
+    },
+    {
+      "parameter": "RXSLIDE_AUTO_WAIT",
+      "source_value": 7,
+      "serialized_value": 7,
+      "width": 4,
+      "match": true
+    },
+    {
+      "parameter": "RX_BIAS_CFG",
+      "source_value": 4,
+      "serialized_value": 4,
+      "width": 12,
+      "match": true
+    },
+    {
+      "parameter": "RX_BUFFER_CFG",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 6,
+      "match": true
+    },
+    {
+      "parameter": "RX_CLKMUX_PD",
+      "source_value": 1,
+      "serialized_value": 1,
+      "width": 1,
+      "match": true
+    },
+    {
+      "parameter": "RX_CM_SEL",
+      "source_value": 3,
+      "serialized_value": 3,
+      "width": 2,
+      "match": true
+    },
+    {
+      "parameter": "RX_CM_TRIM",
+      "source_value": 2,
+      "serialized_value": 2,
+      "width": 3,
+      "match": true
+    },
+    {
+      "parameter": "RX_DDI_SEL",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 6,
+      "match": true
+    },
+    {
+      "parameter": "RX_DEBUG_CFG",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 11,
+      "match": true
+    },
+    {
+      "parameter": "RX_DEFER_RESET_BUF_EN",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "parameter": "RX_DFE_GAIN_CFG",
+      "source_value": 135146,
+      "serialized_value": 135146,
+      "width": 23,
+      "match": true
+    },
+    {
+      "parameter": "RX_DFE_H2_CFG",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 12,
+      "match": true
+    },
+    {
+      "parameter": "RX_DFE_H3_CFG",
+      "source_value": 64,
+      "serialized_value": 64,
+      "width": 12,
+      "match": true
+    },
+    {
+      "parameter": "RX_DFE_H4_CFG",
+      "source_value": 240,
+      "serialized_value": 240,
+      "width": 11,
+      "match": true
+    },
+    {
+      "parameter": "RX_DFE_H5_CFG",
+      "source_value": 224,
+      "serialized_value": 224,
+      "width": 11,
+      "match": true
+    },
+    {
+      "parameter": "RX_DFE_KL_CFG",
+      "source_value": 254,
+      "serialized_value": 254,
+      "width": 13,
+      "match": true
+    },
+    {
+      "parameter": "RX_DFE_KL_CFG2",
+      "source_value": 848353388,
+      "serialized_value": 848353388,
+      "width": 31,
+      "match": true
+    },
+    {
+      "parameter": "RX_DFE_LPM_CFG",
+      "source_value": 2388,
+      "serialized_value": 2388,
+      "width": 16,
+      "match": true
+    },
+    {
+      "parameter": "RX_DFE_LPM_HOLD_DURING_EIDLE",
+      "source_value": 1,
+      "serialized_value": 1,
+      "width": 1,
+      "match": true
+    },
+    {
+      "parameter": "RX_DFE_UT_CFG",
+      "source_value": 73216,
+      "serialized_value": 73216,
+      "width": 17,
+      "match": true
+    },
+    {
+      "parameter": "RX_DFE_VP_CFG",
+      "source_value": 16131,
+      "serialized_value": 16131,
+      "width": 17,
+      "match": true
+    },
+    {
+      "parameter": "RX_DFE_XYD_CFG",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 13,
+      "match": true
+    },
+    {
+      "parameter": "RX_DISPERR_SEQ_MATCH",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "parameter": "RX_INT_DATAWIDTH",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 1,
+      "match": true
+    },
+    {
+      "parameter": "RX_OS_CFG",
+      "source_value": 128,
+      "serialized_value": 128,
+      "width": 13,
+      "match": true
+    },
+    {
+      "parameter": "SAS_MAX_COM",
+      "source_value": 64,
+      "serialized_value": 64,
+      "width": 7,
+      "match": true
+    },
+    {
+      "parameter": "SAS_MIN_COM",
+      "source_value": 36,
+      "serialized_value": 36,
+      "width": 6,
+      "match": true
+    },
+    {
+      "parameter": "SATA_BURST_SEQ_LEN",
+      "source_value": 15,
+      "serialized_value": 15,
+      "width": 4,
+      "match": true
+    },
+    {
+      "parameter": "SATA_BURST_VAL",
+      "source_value": 4,
+      "serialized_value": 4,
+      "width": 3,
+      "match": true
+    },
+    {
+      "parameter": "SATA_EIDLE_VAL",
+      "source_value": 4,
+      "serialized_value": 4,
+      "width": 3,
+      "match": true
+    },
+    {
+      "parameter": "SHOW_REALIGN_COMMA",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "parameter": "TERM_RCAL_CFG",
+      "source_value": 16,
+      "serialized_value": 16,
+      "width": 5,
+      "match": true
+    },
+    {
+      "parameter": "TERM_RCAL_OVRD",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 1,
+      "match": true
+    },
+    {
+      "parameter": "TRANS_TIME_RATE",
+      "source_value": 14,
+      "serialized_value": 14,
+      "width": 8,
+      "match": true
+    },
+    {
+      "parameter": "TST_RSV",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 32,
+      "match": true
+    },
+    {
+      "parameter": "TXBUF_EN",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "parameter": "TXBUF_RESET_ON_RATE_CHANGE",
+      "expected": true,
+      "actual": true,
+      "match": true
+    },
+    {
+      "parameter": "TXDLY_CFG",
+      "source_value": 31,
+      "serialized_value": 31,
+      "width": 16,
+      "match": true
+    },
+    {
+      "parameter": "TXDLY_LCFG",
+      "source_value": 48,
+      "serialized_value": 48,
+      "width": 9,
+      "match": true
+    },
+    {
+      "parameter": "TXDLY_TAP_CFG",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 16,
+      "match": true
+    },
+    {
+      "parameter": "TXGEARBOX_EN",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "parameter": "TXPCSRESET_TIME",
+      "source_value": 1,
+      "serialized_value": 1,
+      "width": 5,
+      "match": true
+    },
+    {
+      "parameter": "TXPHDLY_CFG",
+      "source_value": 540704,
+      "serialized_value": 540704,
+      "width": 24,
+      "match": true
+    },
+    {
+      "parameter": "TXPH_CFG",
+      "source_value": 1920,
+      "serialized_value": 1920,
+      "width": 16,
+      "match": true
+    },
+    {
+      "parameter": "TXPH_MONITOR_SEL",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 5,
+      "match": true
+    },
+    {
+      "parameter": "TXPMARESET_TIME",
+      "source_value": 3,
+      "serialized_value": 3,
+      "width": 5,
+      "match": true
+    },
+    {
+      "parameter": "TX_CLKMUX_PD",
+      "source_value": 1,
+      "serialized_value": 1,
+      "width": 1,
+      "match": true
+    },
+    {
+      "parameter": "TX_DEEMPH0",
+      "source_value": 20,
+      "serialized_value": 20,
+      "width": 5,
+      "match": true
+    },
+    {
+      "parameter": "TX_DEEMPH1",
+      "source_value": 11,
+      "serialized_value": 11,
+      "width": 5,
+      "match": true
+    },
+    {
+      "parameter": "TX_EIDLE_ASSERT_DELAY",
+      "source_value": 2,
+      "serialized_value": 2,
+      "width": 3,
+      "match": true
+    },
+    {
+      "parameter": "TX_EIDLE_DEASSERT_DELAY",
+      "source_value": 4,
+      "serialized_value": 4,
+      "width": 3,
+      "match": true
+    },
+    {
+      "parameter": "TX_INT_DATAWIDTH",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 1,
+      "match": true
+    },
+    {
+      "parameter": "TX_LOOPBACK_DRIVE_HIZ",
+      "expected": false,
+      "actual": false,
+      "match": true
+    },
+    {
+      "parameter": "TX_MAINCURSOR_SEL",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 1,
+      "match": true
+    },
+    {
+      "parameter": "TX_MARGIN_FULL_0",
+      "source_value": 79,
+      "serialized_value": 79,
+      "width": 7,
+      "match": true
+    },
+    {
+      "parameter": "TX_MARGIN_FULL_1",
+      "source_value": 78,
+      "serialized_value": 78,
+      "width": 7,
+      "match": true
+    },
+    {
+      "parameter": "TX_MARGIN_FULL_2",
+      "source_value": 77,
+      "serialized_value": 77,
+      "width": 7,
+      "match": true
+    },
+    {
+      "parameter": "TX_MARGIN_FULL_3",
+      "source_value": 76,
+      "serialized_value": 76,
+      "width": 7,
+      "match": true
+    },
+    {
+      "parameter": "TX_MARGIN_FULL_4",
+      "source_value": 67,
+      "serialized_value": 67,
+      "width": 7,
+      "match": true
+    },
+    {
+      "parameter": "TX_MARGIN_LOW_0",
+      "source_value": 69,
+      "serialized_value": 69,
+      "width": 7,
+      "match": true
+    },
+    {
+      "parameter": "TX_MARGIN_LOW_1",
+      "source_value": 70,
+      "serialized_value": 70,
+      "width": 7,
+      "match": true
+    },
+    {
+      "parameter": "TX_MARGIN_LOW_2",
+      "source_value": 67,
+      "serialized_value": 67,
+      "width": 7,
+      "match": true
+    },
+    {
+      "parameter": "TX_MARGIN_LOW_3",
+      "source_value": 66,
+      "serialized_value": 66,
+      "width": 7,
+      "match": true
+    },
+    {
+      "parameter": "TX_MARGIN_LOW_4",
+      "source_value": 64,
+      "serialized_value": 64,
+      "width": 7,
+      "match": true
+    },
+    {
+      "parameter": "TX_PREDRIVER_MODE",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 1,
+      "match": true
+    },
+    {
+      "parameter": "TX_QPI_STATUS_EN",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 1,
+      "match": true
+    },
+    {
+      "parameter": "TX_RXDETECT_CFG",
+      "source_value": 100,
+      "serialized_value": 100,
+      "width": 14,
+      "match": true
+    },
+    {
+      "parameter": "TX_RXDETECT_REF",
+      "source_value": 3,
+      "serialized_value": 3,
+      "width": 3,
+      "match": true
+    },
+    {
+      "parameter": "UCODEER_CLR",
+      "source_value": 0,
+      "serialized_value": 0,
+      "width": 1,
+      "match": true
+    }
+  ],
+  "unresolved_encoding": [
+    {
+      "parameter": "CHAN_BOND_SEQ_LEN",
+      "source_value": 4,
+      "serialized_value": 3,
+      "width": 2,
+      "match": false
+    }
+  ],
+  "control_drivers": {
+    "TXSWING": [
+      {
+        "cell": "$PACKER_GND_DRV",
+        "type": "PSEUDO_GND",
+        "port": "Y"
+      }
+    ],
+    "TXMARGIN2": [
+      {
+        "cell": "pcie_s7.inst.inst.pcie_top_i.pcie_7x_i.pcie_block_i",
+        "type": "PCIE_2_1_PCIE_2_1",
+        "port": "PIPETXMARGIN2"
+      }
+    ],
+    "TXMARGIN1": [
+      {
+        "cell": "pcie_s7.inst.inst.pcie_top_i.pcie_7x_i.pcie_block_i",
+        "type": "PCIE_2_1_PCIE_2_1",
+        "port": "PIPETXMARGIN1"
+      }
+    ],
+    "TXMARGIN0": [
+      {
+        "cell": "pcie_s7.inst.inst.pcie_top_i.pcie_7x_i.pcie_block_i",
+        "type": "PCIE_2_1_PCIE_2_1",
+        "port": "PIPETXMARGIN0"
+      }
+    ],
+    "TXINHIBIT": [
+      {
+        "cell": "$PACKER_GND_DRV",
+        "type": "PSEUDO_GND",
+        "port": "Y"
+      }
+    ],
+    "TXELECIDLE": [
+      {
+        "cell": "pcie_s7.inst.inst.pcie_top_i.pcie_7x_i.pcie_block_i",
+        "type": "PCIE_2_1_PCIE_2_1",
+        "port": "PIPETX0ELECIDLE"
+      }
+    ],
+    "TXDIFFCTRL3": [
+      {
+        "cell": "$PACKER_VCC_DRV",
+        "type": "PSEUDO_VCC",
+        "port": "Y"
+      }
+    ],
+    "TXDIFFCTRL2": [
+      {
+        "cell": "$PACKER_VCC_DRV",
+        "type": "PSEUDO_VCC",
+        "port": "Y"
+      }
+    ],
+    "TXDIFFCTRL1": [
+      {
+        "cell": "$PACKER_GND_DRV",
+        "type": "PSEUDO_GND",
+        "port": "Y"
+      }
+    ],
+    "TXDEEMPH": [
+      {
+        "cell": "pcie_s7.inst.inst.pcie_top_i.pcie_7x_i.pcie_block_i",
+        "type": "PCIE_2_1_PCIE_2_1",
+        "port": "PIPETXDEEMPH"
+      }
+    ],
+    "TXDIFFCTRL0": [
+      {
+        "cell": "$PACKER_GND_DRV",
+        "type": "PSEUDO_GND",
+        "port": "Y"
+      }
+    ],
+    "LOOPBACK2": [
+      {
+        "cell": "$PACKER_GND_DRV",
+        "type": "PSEUDO_GND",
+        "port": "Y"
+      }
+    ],
+    "LOOPBACK1": [
+      {
+        "cell": "$PACKER_GND_DRV",
+        "type": "PSEUDO_GND",
+        "port": "Y"
+      }
+    ],
+    "LOOPBACK0": [
+      {
+        "cell": "$PACKER_GND_DRV",
+        "type": "PSEUDO_GND",
+        "port": "Y"
+      }
+    ]
+  }
+}

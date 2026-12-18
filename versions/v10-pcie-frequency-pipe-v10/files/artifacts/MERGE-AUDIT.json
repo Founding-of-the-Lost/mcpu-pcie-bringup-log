@@ -1,0 +1,48 @@
+{
+  "pass": true,
+  "scope": "Probe replacement only; all non-probe cells and aliases exactly retained",
+  "removed_old_probe_cells": 1266,
+  "added_probe_cells": 3260,
+  "functional_original_exactly_preserved": true,
+  "new_probe_cannot_drive_original_bits": true,
+  "bindings": {
+    "sys_clk": [
+      784
+    ],
+    "txout_clk": [
+      1067
+    ],
+    "flags": [
+      382,
+      601,
+      801,
+      971,
+      1079,
+      1005,
+      2305,
+      2306,
+      1004,
+      968,
+      252,
+      1022,
+      578,
+      381,
+      "0",
+      967
+    ],
+    "ltssm": [
+      1027,
+      1028,
+      1029,
+      1030,
+      1031,
+      1032
+    ],
+    "user_clk": [
+      785
+    ]
+  },
+  "measured_output_branch": "pclk_clk: GTX TXUSRCLK/RXUSRCLK and PIPE_OOBCLK_IN; not separately generated native CLKRSVD0",
+  "observer_counter_clock_inputs_rebound": 47,
+  "rebinding_inverse_exact": true
+}

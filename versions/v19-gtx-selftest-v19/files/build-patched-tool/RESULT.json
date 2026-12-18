@@ -1,0 +1,44 @@
+{
+  "scope": "Internal test reference; known-good MMCM site, router1; no hardware acceptance",
+  "input_sha256": "6f5bbc2a075f38a465fe2488d1cd718a59f6db1a54067e142e04f2bb9baa1528",
+  "tool_sha256": "8574964bb8ea18489b9b6f414704cdcad6c6763de6b57cd304dd59408289865b",
+  "command": [
+    "/opt/mcpu-gtgref-tool-fix/build/nextpnr-himbaechel",
+    "--device",
+    "xc7k325tffg676-1",
+    "--json",
+    "/opt/mcpu-gtx-selftest-v19/artifacts/input-himbaechel-fixed-mmcm.json",
+    "-o",
+    "xdc=/opt/mcpu-gtx-selftest-v19/tests/board.xdc",
+    "--seed",
+    "3",
+    "--freq",
+    "125",
+    "--threads",
+    "4",
+    "--router",
+    "router1",
+    "--write",
+    "/opt/mcpu-gtx-selftest-v19/build-patched-tool/routed.json",
+    "--report",
+    "/opt/mcpu-gtx-selftest-v19/build-patched-tool/timing.json",
+    "-o",
+    "fasm=/opt/mcpu-gtx-selftest-v19/build-patched-tool/candidate.fasm"
+  ],
+  "returncode": -15,
+  "seconds": 43.19503821400008,
+  "fmax": {
+    "sys": {
+      "achieved": 372.71710205078125,
+      "constraint": 50
+    },
+    "tck": {
+      "achieved": 496.77099609375,
+      "constraint": 125
+    },
+    "user_clk": {
+      "achieved": 372.71710205078125,
+      "constraint": 125
+    }
+  }
+}

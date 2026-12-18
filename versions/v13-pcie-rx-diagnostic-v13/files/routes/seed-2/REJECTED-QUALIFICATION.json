@@ -1,0 +1,7 @@
+{
+  "scope": "Offline frequency diagnostic qualification only; no hardware load",
+  "run-implementation.py": 0,
+  "check-timing.py": 1,
+  "pass": false,
+  "error": "RuntimeError('check-timing.py failed')"
+}

@@ -1,0 +1,43 @@
+{
+  "seed": 3,
+  "scope": "Placement/routing timing search, not silicon acceptance",
+  "stages": {
+    "place": {
+      "returncode": 0,
+      "seconds": 213.368111994
+    },
+    "clock_half": {
+      "returncode": 0,
+      "seconds": 6.13280365
+    },
+    "route": {
+      "returncode": 0,
+      "seconds": 652.668799486
+    }
+  },
+  "fmax": {
+    "clk125_clk": {
+      "achieved": 213.68,
+      "constraint": 125.0
+    },
+    "from179_clk": {
+      "achieved": 60.09,
+      "constraint": 50.0
+    },
+    "from558_clk": {
+      "achieved": 153.33,
+      "constraint": 125.0
+    },
+    "pclk_clk": {
+      "achieved": 217.86,
+      "constraint": 250.0
+    },
+    "s7pciephy_clkin_signal": {
+      "achieved": 1353.18,
+      "constraint": 100.0
+    }
+  },
+  "all_reported_clocks_pass": false,
+  "seconds": 872.170407452,
+  "input_sha256": "4df1c1f19d7d0cb5386bf980e41f00ba2049e605b9fbd676b36a82e350506040"
+}

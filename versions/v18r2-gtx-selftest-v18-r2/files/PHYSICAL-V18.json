@@ -1,0 +1,31 @@
+{
+    "started_utc":  "2026-11-06T18:06:29.9009236Z",
+    "candidate_sha256":  "f1c04f0e249bdbff4d6adef872c34a07c17932c97706fe6badd563b532ae43bf",
+    "scope":  "Independent internal PRBS test, not PCIe link",
+    "loaded":  true,
+    "collection_valid":  true,
+    "internal_prbs_pass":  false,
+    "restored_v16":  true,
+    "flash_written":  false,
+    "host_restarted":  false,
+    "last_frame":  {
+                       "raw_hex":  "000000000000000000000000000000000000000000010000131f01124d435042",
+                       "system_ms":  4895,
+                       "mmcm_lock":  true,
+                       "cpll_lock":  false,
+                       "tx_reset_done":  false,
+                       "rx_reset_done":  false,
+                       "finished":  false,
+                       "ready":  false,
+                       "forcing_error":  false,
+                       "prbs_error_current":  false,
+                       "lock_lost_during_test":  false,
+                       "clean_cycles":  0,
+                       "clean_errors":  0,
+                       "injected_errors":  0,
+                       "final_clean_errors":  0,
+                       "total_test_cycles":  0,
+                       "internal_prbs_pass":  false
+                   },
+    "finished_utc":  "2026-11-06T18:08:37.1845854Z"
+}

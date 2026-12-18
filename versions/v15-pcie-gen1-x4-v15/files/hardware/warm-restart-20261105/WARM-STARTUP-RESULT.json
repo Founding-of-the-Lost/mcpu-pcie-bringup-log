@@ -1,0 +1,21 @@
+{
+  "recorded_utc": "2026-11-05T21:34:55.961228+00:00",
+  "collection": "20261105-153023",
+  "valid_records": 48,
+  "invalid_records": 0,
+  "read_only": true,
+  "warm_startup_performed": true,
+  "pcie_link_up": false,
+  "host_vendor_10ee_present": false,
+  "all_four_qualified_receiver_present": true,
+  "all_four_rxvalid_ever": [
+    false,
+    false,
+    false,
+    false
+  ],
+  "clock_locked_seconds_nominal": 4.63154582,
+  "ltssm_raw": 8,
+  "previous_sampled_ltssm_raw": 6,
+  "interpretation": "Receiver detection succeeded on every lane; no valid receive data or link. Detection is local analog termination sensing, not proof of host receiving FPGA traffic. No cause or repair established."
+}

@@ -1,0 +1,26 @@
+{
+    "scope":  "Read-only V25 retained PRBS state; not PCIe link",
+    "stamp":  "20261108-015202",
+    "programmed":  false,
+    "collection_valid":  true,
+    "last_frame":  {
+                       "raw_hex":  "000000000000000000000000000000000000000000010000188701194d435042",
+                       "system_ms":  6279,
+                       "mmcm_lock":  true,
+                       "cpll_lock":  false,
+                       "tx_reset_done":  false,
+                       "rx_reset_done":  false,
+                       "finished":  false,
+                       "ready":  false,
+                       "forcing_error":  false,
+                       "prbs_error_current":  false,
+                       "lock_lost_during_test":  false,
+                       "clean_cycles":  0,
+                       "clean_errors":  0,
+                       "injected_errors":  0,
+                       "final_clean_errors":  0,
+                       "total_test_cycles":  0,
+                       "completed_window_pass":  false,
+                       "internal_prbs_pass":  false
+                   }
+}

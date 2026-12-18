@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-03",
+  "read_only": true,
+  "valid_frames": 24,
+  "first_mmcm_lock_ms": 133458020,
+  "first_cpll_lock_ms": 133458020,
+  "last_observed_clock_progress_ms": 133462632,
+  "last_progress_minus_first_lock_ms": 4612,
+  "clock_counter_now_static": true,
+  "all_frames_mmcm_currently_unlocked": true,
+  "cpll_currently_locked": true,
+  "tx_rx_reset_done": [
+    true,
+    true
+  ],
+  "tx_user_ready": true,
+  "rx_never_sampled_active": true,
+  "link_never_sampled_up": true,
+  "ltssm_raw": 8,
+  "previous_sampled_ltssm_raw": 6,
+  "limits": "History timestamps show first lock and last observed progress, not uninterrupted clock operation or exact final edge; no independent external-clock measurement. Flags can miss short pulses. No physical link/throughput/energy success."
+}

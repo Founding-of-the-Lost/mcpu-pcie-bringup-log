@@ -1,0 +1,14 @@
+# Corrected minimal link-only diagnostic v9b ? 2026-11-03
+
+Second look caught v9 unnecessarily clearing generated TRNRFCPRET/TRNRNPREQ constants. Restore both1 and preserve ALL original constant TRN inputs. Only eight explicitly identified dynamic application inputs are replaced: application valid/data/framing disabled, RX ready and native configuration grant enabled. BARs/ROM disabled. Exact preprune inverse and all retained input driver identities across pruning checked. MCPU removed; PHY and history retained. No claim that the receive-credit issue caused the earlier pre-link failure. V9b needs full offline qualification before replacing v9. No flash writes. Original v9 records preserved.
+
+
+## Independent second look and correction
+
+User requested another review before restarting. Independent read-only review found original v9 incorrectly cleared generated constant TRNRFCPRET and TRNRNPREQ, both originally1. These controls allow posted-credit returns and non-posted receive requests; AMD PG054 transaction-layer interface documents their behavior: https://docs.amd.com/r/en-US/pg054-7series-pcie/Transaction-Layer-Interface . Their disablement needlessly confounded the diagnostic; it does not prove the cause of prior pre-link Polling.Compliance. Restart was put on hold.
+
+Corrected v9b preserves all9 originally constant TRN input groups. Only8 explicitly enumerated dynamic application inputs are disconnected/tied; generated RX control constants remain intact. Exact preprune inverse restores v8; a driver-identity comparison across pruning verifies10781 retained input bits. The new audit passes v9b and deliberately rejects old v9 at TRNRFCPRET. Independent graph review of v9 found no other retained PHY/reset/history changes; it confirmed the only removed vendor-named cell was the now-unused cpllpd_refclk_inst BUFG, since startup uses50MHz.
+
+Fresh place5.93s and route38.47s pass the same6 setup targets as v9. Exact FASM delta from v9: only2 removed GFAN0 routes and2 added VCC_WIRE routes at INT_L_X80Y163.IMUX_L3 and INT_L_X80Y164.IMUX_L0. No other configuration feature line differs. Receiver serialized13-field/pad check and full frame roundtrip pass; this remains database-relative offline evidence, not full CDC/hold/analog proof. Corrected bit SHA2560aac3a25b2c4e658fede58c9255c8c9f22a964df52ed9e5dec3bba2607fe203f. History format remains HISTORY256_V8; image identity tracked through file hash and load log rather than a unique JTAG firmware-ID field.
+
+Corrected v9b temporary programming passes native DONE/CRC/IDCODE;32.4C,VCCINT0.998V.12 valid initial history packets, advancing independent time, no lock/clock progress since reload, no link. This is the post-program baseline, NOT a warm-restart test. No further concrete issue found in second-look review; user-timed Windows Restart can now test the corrected diagnostic. Flash unchanged, v8 rollback retained.

@@ -1,0 +1,16 @@
+{
+  "pass": true,
+  "scope": "Native integer divider and feature-locality check; no new routing/timing signoff or measured clock frequency",
+  "native_parameter_edits_only": [
+    "CLKFBOUT_MULT_F",
+    "CLKOUT0_DIVIDE_F",
+    "CLKOUT1_DIVIDE",
+    "CLKOUT2_DIVIDE",
+    "CLKOUT3_DIVIDE"
+  ],
+  "all_non_MMCM_features_preserved_in_order": true,
+  "fractional_counter_enables_absent": true,
+  "assumed_input_mhz": 100,
+  "encoded_vco_mhz": 1000,
+  "encoded_used_output_mhz": 125
+}

@@ -1,0 +1,46 @@
+{
+  "scope": "V21 native CPLL clock-loss observations plus activity monitor; no hardware acceptance",
+  "input_sha256": "952df916ebac8afe502c4ab86bcf07a11ad5b9a304cb4374e353b5bf1918008c",
+  "tool_sha256": "dbc4dd3fe42cbc230362be7f8b1d5f2c484e70f080d0ef148d3d30cd7779c342",
+  "command": [
+    "/opt/mcpu-gtgref-tool-fix/build/nextpnr-himbaechel",
+    "--device",
+    "xc7k325tffg676-1",
+    "--json",
+    "/opt/mcpu-gtx-selftest-v21/artifacts/input-himbaechel.json",
+    "-o",
+    "xdc=/opt/mcpu-gtx-selftest-v21/tests/board.xdc",
+    "--seed",
+    "3",
+    "--freq",
+    "125",
+    "--threads",
+    "4",
+    "--write",
+    "/opt/mcpu-gtx-selftest-v21/build/routed.json",
+    "--report",
+    "/opt/mcpu-gtx-selftest-v21/build/timing.json",
+    "-o",
+    "fasm=/opt/mcpu-gtx-selftest-v21/build/candidate.fasm"
+  ],
+  "returncode": 0,
+  "seconds": 91.74502884199998,
+  "fmax": {
+    "sys": {
+      "achieved": 100.9999008178711,
+      "constraint": 50
+    },
+    "tck": {
+      "achieved": 479.1567077636719,
+      "constraint": 125
+    },
+    "test_ref": {
+      "achieved": 292.39764404296875,
+      "constraint": 100
+    },
+    "user_clk": {
+      "achieved": 287.604248046875,
+      "constraint": 125
+    }
+  }
+}

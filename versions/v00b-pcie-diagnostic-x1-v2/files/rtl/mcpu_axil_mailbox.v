@@ -1,0 +1,66 @@
+// New AXI-Lite control adapter. One command/result, engine-clock domain only.
+module mcpu_axil_mailbox(
+ input clk,input reset,
+ input [11:0] s_awaddr,input s_awvalid,output s_awready,
+ input [31:0] s_wdata,input [3:0] s_wstrb,input s_wvalid,output s_wready,
+ output reg [1:0] s_bresp=0,output reg s_bvalid=0,input s_bready,
+ input [11:0] s_araddr,input s_arvalid,output s_arready,
+ output reg [31:0] s_rdata=0,output reg [1:0] s_rresp=0,output reg s_rvalid=0,input s_rready,
+ output reg cmd_valid=0,input cmd_ready,output [7:0] cmd_op,cmd_flags,
+ output [127:0] cmd_args,input engine_done,input [7:0] engine_status,input [1263:0] engine_snapshot,
+ output attention);
+ reg aw_full=0,w_full=0;reg [11:0] aw=0;reg [31:0] wd=0;reg [3:0] ws=0;
+ reg [31:0] control=0;reg [127:0] arguments=0;
+ reg busy=0,pending=0,discard=0;reg [31:0] seq=0;reg [7:0] result_status=0;reg [1279:0] result=0;
+ assign s_awready=!reset&&!aw_full&&!s_bvalid;
+ assign s_wready=!reset&&!w_full&&!s_bvalid;
+ assign s_arready=!reset&&!s_rvalid;
+ assign cmd_op=control[7:0];assign cmd_flags=control[15:8];assign cmd_args=arguments;
+ assign attention=pending;
+ function [31:0] merge(input [31:0] old_value,input [31:0] data,input [3:0] strobe);
+ integer k;begin merge=old_value;for(k=0;k<4;k=k+1)if(strobe[k])merge[k*8+:8]=data[k*8+:8];end endfunction
+ always @(posedge clk)begin
+  cmd_valid<=0;
+  if(reset)begin
+   aw_full<=0;w_full<=0;s_bvalid<=0;s_rvalid<=0;pending<=0;
+   // Transport reset cannot cancel a command already accepted by the engine.
+   // Quarantine its completion before allowing another submission.
+   busy<=busy&&!engine_done;discard<=busy&&!engine_done;
+  end else begin
+   if(engine_done&&busy)begin
+    busy<=0;discard<=0;
+    if(!discard)begin pending<=1;result_status<=engine_status;result<={16'd0,engine_snapshot};end
+   end
+   if(s_bvalid&&s_bready)s_bvalid<=0;
+   if(s_rvalid&&s_rready)s_rvalid<=0;
+   if(s_awvalid&&s_awready)begin aw<=s_awaddr;aw_full<=1;end
+   if(s_wvalid&&s_wready)begin wd<=s_wdata;ws<=s_wstrb;w_full<=1;end
+   if(aw_full&&w_full&&!s_bvalid)begin
+    aw_full<=0;w_full<=0;s_bvalid<=1;s_bresp<=0;
+    if(aw[1:0]!=0)s_bresp<=2;
+    else case(aw)
+     12'h020:if(!busy&&!pending)control<=merge(control,wd,ws);else s_bresp<=2;
+     12'h024,12'h028,12'h02c,12'h030:
+      if(!busy&&!pending)arguments[(aw-12'h024)*8+:32]<=merge(arguments[(aw-12'h024)*8+:32],wd,ws);else s_bresp<=2;
+     12'h034:if(!busy&&!pending&&cmd_ready&&ws==15)begin seq<=wd;cmd_valid<=1;busy<=1;end else s_bresp<=2;
+     12'h038:if(pending&&ws==15&&wd==seq)pending<=0;else s_bresp<=2;
+     default:s_bresp<=2;
+    endcase
+   end
+   if(s_arvalid&&s_arready)begin
+    s_rvalid<=1;s_rresp<=0;s_rdata<=0;
+    if(s_araddr[1:0]!=0)s_rresp<=2;
+    else case(s_araddr)
+     12'h000:s_rdata<=32'h31444350; // PCD1 diagnostic only; rejected by MCPU host
+     12'h004:s_rdata<=1;
+     12'h008:s_rdata<={29'd0,cmd_ready,pending,busy};
+     12'h00c:s_rdata<=seq;
+     12'h010:s_rdata<={24'd0,result_status};
+     12'h020:s_rdata<=control;
+     12'h024,12'h028,12'h02c,12'h030:s_rdata<=arguments[(s_araddr-12'h024)*8+:32];
+     default:if(s_araddr>=12'h100&&s_araddr<12'h1a0&&pending)s_rdata<=result[(s_araddr-12'h100)*8+:32];else s_rresp<=2;
+    endcase
+   end
+  end
+ end
+endmodule

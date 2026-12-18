@@ -1,0 +1,9 @@
+{
+  "scope": "Offline receive diagnostic qualification only; no hardware load",
+  "run-implementation.py": 0,
+  "check-timing.py": 0,
+  "assemble.py": 0,
+  "audit-receiver-serialized.py": 0,
+  "pass": true,
+  "candidate_sha256": "fed1ccfc3cb0ac25e7c4e98930f4a740bd9ecd097f802e6f3718598db41f7128"
+}

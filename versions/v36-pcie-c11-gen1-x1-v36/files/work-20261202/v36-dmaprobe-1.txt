@@ -1,0 +1,21 @@
+Microsoft PnP Utility
+
+Scanning for device hardware changes.
+Scan complete.
+
+Microsoft PnP Utility
+
+Restarting device:         PCI\VEN_10EE&DEV_7021&SUBSYS_000710EE&REV_00\4&3ac7e12e&0&00E4
+Device restarted successfully.
+
+--- test
+mcpu-scan-v36.exe : thread 'main' panicked at src\bin\mcpu-scan.rs:110:40:
+At line:1 char:372
++ ... obe-1.txt'; & .\mcpu-scan-v36.exe test *>> 'C:\Users\<user>\MCPU-bench ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (thread 'main' p...scan.rs:110:40::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+open \\.\McpuBar0 (run as Administrator; driver loaded?): Os { code: 2, kind: NotFound, message: "The system cannot 
+find the file specified." }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

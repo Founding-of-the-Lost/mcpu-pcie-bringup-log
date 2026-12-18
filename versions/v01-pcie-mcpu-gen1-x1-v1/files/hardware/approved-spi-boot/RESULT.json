@@ -1,0 +1,62 @@
+{
+  "scope": "Approved persistent flash programming/full readback and JTAG-triggered Master-SPI boot; no slot-power cold boot or PCIe link test",
+  "persistent_gen1_image_programmed": true,
+  "full_flash_readback_matches_expected": true,
+  "full_flash_sha256": "ce1ec1f548125b70cf6928680897b06a86d8da85b0d35084520df8ca718ae128",
+  "spi_boot_register_checks_pass": true,
+  "spi_boot_command_elapsed_ms": 36439,
+  "spi_boot_command_timing_is_not_exact_power_on_configuration_time": true,
+  "spi_status_and_monitor_values": {
+    "REGISTER.CONFIG_STATUS.BIT00_CRC_ERROR": "0",
+    "REGISTER.CONFIG_STATUS.BIT13_DONE_INTERNAL_SIGNAL_STATUS": "1",
+    "REGISTER.CONFIG_STATUS.BIT14_DONE_PIN": "1",
+    "REGISTER.CONFIG_STATUS.BIT15_IDCODE_ERROR": "0",
+    "REGISTER.CONFIG_STATUS.BIT17_SYSTEM_MONITOR_OVER-TEMP_ALARM_STATUS": "0",
+    "SYSMON.TEMPERATURE": "27.3",
+    "SYSMON.VCCINT": "0.998",
+    "SYSMON.VCCAUX": "1.805",
+    "SYSMON.VCCBRAM": "0.999",
+    "REGISTER.BOOT_STATUS": "00000000000000000000000000000001",
+    "REGISTER.BOOT_STATUS.BIT00_0_STATUS_VALID": "1",
+    "REGISTER.BOOT_STATUS.BIT01_0_FALLBACK": "0",
+    "REGISTER.BOOT_STATUS.BIT02_0_INTERNAL_PROG": "0",
+    "REGISTER.BOOT_STATUS.BIT03_0_WATCHDOG_TIMEOUT_ERROR": "0",
+    "REGISTER.BOOT_STATUS.BIT04_0_ID_ERROR": "0",
+    "REGISTER.BOOT_STATUS.BIT05_0_CRC_ERROR": "0",
+    "REGISTER.BOOT_STATUS.BIT06_0_WRAP_ERROR": "0",
+    "REGISTER.BOOT_STATUS.BIT07_0_SECURITY_ERROR": "0",
+    "REGISTER.BOOT_STATUS.BIT08_1_STATUS_VALID": "0",
+    "REGISTER.BOOT_STATUS.BIT09_1_FALLBACK": "0",
+    "REGISTER.BOOT_STATUS.BIT10_1_INTERNAL_PROG": "0",
+    "REGISTER.BOOT_STATUS.BIT11_1_WATCHDOG_TIMEOUT_ERROR": "0",
+    "REGISTER.BOOT_STATUS.BIT12_1_ID_ERROR": "0",
+    "REGISTER.BOOT_STATUS.BIT13_1_CRC_ERROR": "0",
+    "REGISTER.BOOT_STATUS.BIT14_1_WRAP_ERROR": "0",
+    "REGISTER.BOOT_STATUS.BIT15_1_SECURITY_ERROR": "0",
+    "REGISTER.BOOT_STATUS.BIT16_RESERVED": "0000000000000000"
+  },
+  "c11_restored_to_running_sram": true,
+  "factory_flash_backup_preserved": true,
+  "private_backup_folder": "\\\\<NAS>\\Home\\<share>\\FPGA\\backups\\approved-gen1-flash-20261030T071807Z",
+  "first_boot_test_oracle_error": "Vivado2025.2 boot_hw_device returned empty despite DONE HIGH; rejected numeric-return assertion, reran using actual device status registers",
+  "physical_pcie_link_tested": false,
+  "recovery_campaigns_pending": false,
+  "recovery_campaigns": {
+    "counter": {
+      "commands": 1281,
+      "passed": true,
+      "log_sha256": "eb5c7180f1777caeb43ef4a7c9496e21b0ea7019f79834bab6433885df299e7a"
+    },
+    "primary": {
+      "commands": 1599,
+      "passed": true,
+      "log_sha256": "382d467cbdebc17e34edb6ec5d814c9e445aaf7ac345b2db5463bac944de666b"
+    },
+    "context": {
+      "commands": 1089,
+      "passed": true,
+      "log_sha256": "98189f692c2a3764cfe606f95894b4a8825611a4093f343523a832bcd8072810"
+    }
+  },
+  "recovery_commands": 3969
+}

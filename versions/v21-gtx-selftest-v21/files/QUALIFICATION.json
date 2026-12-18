@@ -1,0 +1,41 @@
+{
+  "pass": true,
+  "scope": "Offline setup/routing/frame/selected serialization checks, not physical PRBS proof, full hold/CDC or PCIe link",
+  "candidate_sha256": "e4006954136cf0269775eab74096255b18204708f0b71e71805322c10a488bf7",
+  "frame_words_checked": 2812850,
+  "ecc_low13bits_excluded": true,
+  "gt_site": "GTXE2_CHANNEL_X0Y3",
+  "reference_site": "IBUFDS_GTE2_X0Y2",
+  "input_only_pads": [
+    "D5",
+    "D6",
+    "G22"
+  ],
+  "external_tx_inhibit_source": true,
+  "fmax": {
+    "sys": {
+      "achieved": 100.9999008178711,
+      "constraint": 50
+    },
+    "tck": {
+      "achieved": 479.1567077636719,
+      "constraint": 125
+    },
+    "test_ref": {
+      "achieved": 292.39764404296875,
+      "constraint": 100
+    },
+    "user_clk": {
+      "achieved": 287.604248046875,
+      "constraint": 125
+    }
+  },
+  "router_binary_sha256": "dbc4dd3fe42cbc230362be7f8b1d5f2c484e70f080d0ef148d3d30cd7779c342",
+  "gtgref_clock_chain_verified": true,
+  "dedicated_ref_negative_control_pass": true,
+  "reference_assumption": "Internal-testing GTGREFCLK100MHz from MMCM50MHz reference; not a production PCIe reference or jitter qualification",
+  "line_rate_nominal_bps": 2500000000,
+  "loopback": "Near-end PCS001",
+  "positive_control": "Deliberately forced PRBS errors must be observed between clean windows",
+  "hardware_tested": false
+}

@@ -1,0 +1,97 @@
+{
+  "pass": true,
+  "scope": "Exact one-feature/one-non-ECC-configuration-bit comparison of assembled artifacts; no FPGA SRAM readback or new place-and-route/timing claim.",
+  "created_utc": "2026-11-04T19:24:02.693486+00:00",
+  "baseline_root": "/opt/mcpu-pcie-rx-diagnostic-v13",
+  "candidate_root": "/opt/mcpu-pcie-refclk-fabric-v14",
+  "identical_files": [
+    {
+      "path": "artifacts/endpoint-input.json",
+      "sha256": "8347de6dce99f4446fda502383f3284941006a1900c9b87cdfee38218a88fecd",
+      "bytes": 15603611
+    },
+    {
+      "path": "routes/seed-3/routed.json",
+      "sha256": "50a307726bb5e261a3c173ad3ad64afc6f6109dc1c10ac909d7333a847239067",
+      "bytes": 27928337
+    }
+  ],
+  "identical_rtl_sha256": {
+    "rx-diagnostic.v": "e51bd481de073ec03bfd0ba850a925cc0374b811c073c398fb8d7799727f1ec5"
+  },
+  "fasm_removed": [
+    "GTX_COMMON_X219Y179.IBUFDS_GTE2_Y1.IN_USE"
+  ],
+  "fasm_added": [],
+  "feature_db_sha256": "755c7fa349e766f5bcd7dbe381c62df387fe97bf53bf259f2a5370020eaee060",
+  "db_feature": "GTX_COMMON.IBUFDS_GTE2_Y1.IN_USE",
+  "db_coordinate": "31_1481",
+  "physical_non_ecc_difference": {
+    "far": "0x00002c9f",
+    "word": 46,
+    "bit": 9,
+    "old": 1,
+    "new": 0
+  },
+  "serialized_non_ecc_changed_bits": 1,
+  "serialized_ecc_changed_bits": [
+    {
+      "far": "0x00002c9f",
+      "word": 50,
+      "bit": 0
+    },
+    {
+      "far": "0x00002c9f",
+      "word": 50,
+      "bit": 3
+    },
+    {
+      "far": "0x00002c9f",
+      "word": 50,
+      "bit": 5
+    },
+    {
+      "far": "0x00002c9f",
+      "word": 50,
+      "bit": 8
+    },
+    {
+      "far": "0x00002c9f",
+      "word": 50,
+      "bit": 11
+    }
+  ],
+  "serialized_total_changed_bits": 6,
+  "bitread_includes_checksum_ecc": true,
+  "bitread_checksum_option": "-C",
+  "checksum_inclusive_dump_files": {
+    "/opt/mcpu-pcie-refclk-fabric-v14/artifacts/v13-including-ecc.bits": "af22ca5a593fb0195550dcb0a089124d9ba4be8208e20356e78b9f2edc2da5c4",
+    "/opt/mcpu-pcie-refclk-fabric-v14/artifacts/v14-including-ecc.bits": "15949c7837098d826a33695fa5842ad7343db061c82c024b45bd652e53af4989"
+  },
+  "input_frame_count": 27850,
+  "input_frame_word_changes": [
+    {
+      "far": "0x00002c9f",
+      "word": 46,
+      "xor": "0x00000200"
+    }
+  ],
+  "negative_extra_non_ecc_bit_rejected": true,
+  "hashes": {
+    "/opt/mcpu-pcie-refclk-fabric-v14/routes/seed-3/assembly/mcpu-pcie-refclk-fabric-v14.bit": "071c1f56f98f5eac97bac8406d97e50f91bd2f4d4462893d491a0720a13fbf15",
+    "/opt/mcpu-pcie-rx-diagnostic-v13/routes/seed-3/assembly/mcpu-pcie-rx-diagnostic-v13.bit": "fed1ccfc3cb0ac25e7c4e98930f4a740bd9ecd097f802e6f3718598db41f7128",
+    "/opt/mcpu-pcie-refclk-fabric-v14/routes/seed-3/endpoint.fasm": "165daa723f6e0550e35ca317fbd5573b6287fa736d130a834b94c7e4506af187",
+    "/opt/mcpu-pcie-rx-diagnostic-v13/routes/seed-3/endpoint.fasm": "9789225dfd31c843333ff09b5f14c63db0cf24efc9f5f59e5fa6cea6eb7f19fe",
+    "/opt/mcpu-pcie-refclk-fabric-v14/routes/seed-3/assembly/endpoint.frames": "9f3ac7e73218b626ea620f343e455d176d064613b397f92b4348470baaad64dd",
+    "/opt/mcpu-pcie-rx-diagnostic-v13/routes/seed-3/assembly/endpoint.frames": "0ef2802210bb6b6a8075b6a8d6a6e5a53e9ba594912a3e68f3bda4a8e2de1fb5",
+    "/opt/mcpu-pcie-refclk-fabric-v14/routes/seed-3/assembly/endpoint.bits": "5341e799f2bc5090541950b3d6041e91928df54e74c75f0e5837b2a1e4a0c319",
+    "/opt/mcpu-pcie-rx-diagnostic-v13/routes/seed-3/assembly/endpoint.bits": "c50adc998cd81ba4e8c3768115af874980514e34ee63baa868f2d7af20cd1deb"
+  },
+  "preservation": "Whole routed JSON and input netlist byte identity preserve dedicated GT reference connections, native PCIe parameters, placements and routes. The only programmable change is the named IBUFDS IN_USE feature, plus generated ECC.",
+  "limitations": [
+    "Bitread files originate from built bitstreams, not running FPGA configuration readback.",
+    "The expected physical coordinate is derived from the installed XRay database; not an independent vendor bit-map validation.",
+    "Existing v13 timing applies to unchanged routes; no fresh implementation or timing analysis is claimed here.",
+    "Clearing this feature is an upstream-supported repair hypothesis until hardware measurements establish behavior."
+  ]
+}

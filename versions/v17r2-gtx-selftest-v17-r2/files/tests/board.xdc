@@ -1,0 +1,6 @@
+set_property PACKAGE_PIN G22 [get_ports {clk50}]
+set_property IOSTANDARD LVCMOS33 [get_ports {clk50}]
+set_property PACKAGE_PIN D6 [get_ports {ref_p}]
+set_property PACKAGE_PIN D5 [get_ports {ref_n}]
+create_clock -period 20 [get_ports {clk50}]
+create_clock -period 6.4 [get_ports {ref_p}]

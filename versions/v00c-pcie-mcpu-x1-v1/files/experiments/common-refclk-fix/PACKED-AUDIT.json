@@ -1,0 +1,7 @@
+{
+  "scope": "Comparison against same-tool unmodified-input pack; not physical signoff",
+  "native_common_parameters_identical": true,
+  "active_local_reference_usage_preserved": true,
+  "four_failed_unused_sinks_removed": true,
+  "note": "Packer maps logical local reference to physical buffer index; compare native parameters rather than assume index0."
+}

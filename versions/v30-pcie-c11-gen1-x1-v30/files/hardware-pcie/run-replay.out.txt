@@ -1,0 +1,63 @@
+note: BAR words are byte-reversed on this image; client swaps every 32-bit word
+BAR0 phys=0x830ff000 len=4096  magic=0x3150434d(MCP1) abi=1 state=0x4
+line 21 op 10: MISMATCH first byte 24 pcie 3c uart 40
+line 22 op 10: MISMATCH first byte 24 pcie 3c uart 40
+line 23 op 13: MISMATCH first byte 24 pcie 3c uart 40
+line 24 op 12: MISMATCH first byte 24 pcie 3c uart 40
+line 25 op 12: MISMATCH first byte 24 pcie 3c uart 40
+line 45 op 11: MISMATCH first byte 24 pcie 3c uart 40
+line 46 op 11: MISMATCH first byte 24 pcie 3c uart 40
+line 47 op 13: MISMATCH first byte 24 pcie 3c uart 40
+line 48 op 12: MISMATCH first byte 24 pcie 3c uart 40
+line 49 op 12: MISMATCH first byte 24 pcie 3c uart 40
+line 69 op 10: MISMATCH first byte 24 pcie 48 uart 50
+line 70 op 10: MISMATCH first byte 24 pcie c8 uart d0
+line 71 op 13: MISMATCH first byte 24 pcie c8 uart d0
+line 72 op 12: MISMATCH first byte 24 pcie c8 uart d0
+line 73 op 12: MISMATCH first byte 24 pcie c8 uart d0
+line 93 op 11: MISMATCH first byte 24 pcie 40 uart 50
+line 94 op 11: MISMATCH first byte 24 pcie c0 uart d0
+line 95 op 13: MISMATCH first byte 24 pcie c0 uart d0
+line 96 op 12: MISMATCH first byte 24 pcie c0 uart d0
+line 97 op 12: MISMATCH first byte 24 pcie c0 uart d0
+C:\Users\<user>\MCPU-driver\campaigns\restored-c11-counter-raw.jsonl
+  commands 1281  byte-identical 1161  mismatched 120  skipped(UART-framing) 0
+  PCIe: total 0.176 s, mean 137.3 us, best 121.2 us, worst 299.6 us per command
+  UART (recorded): total 20.716 s, mean 16171.9 us  ->  118x faster end to end
+replay_counter_exit=3
+note: BAR words are byte-reversed on this image; client swaps every 32-bit word
+BAR0 phys=0x830ff000 len=4096  magic=0x3150434d(MCP1) abi=1 state=0x4
+line 1596: UART framing-layer test (status 1) - not applicable to mailbox, skipped
+line 1597: UART framing-layer test (status 2) - not applicable to mailbox, skipped
+C:\Users\<user>\MCPU-driver\campaigns\restored-c11-primary-raw.jsonl
+  commands 1599  byte-identical 1597  mismatched 0  skipped(UART-framing) 2
+  PCIe: total 0.215 s, mean 134.5 us, best 120.9 us, worst 455.2 us per command
+  UART (recorded): total 25.826 s, mean 16171.3 us  ->  120x faster end to end
+replay_primary_exit=0
+note: BAR words are byte-reversed on this image; client swaps every 32-bit word
+BAR0 phys=0x830ff000 len=4096  magic=0x3150434d(MCP1) abi=1 state=0x4
+line 150 op 10: MISMATCH first byte 24 pcie fc uart 00
+line 151 op 13: MISMATCH first byte 24 pcie fc uart 00
+line 152 op 12: MISMATCH first byte 24 pcie fc uart 00
+line 153 op 12: MISMATCH first byte 24 pcie fc uart 00
+line 154 op 12: MISMATCH first byte 24 pcie fc uart 00
+line 155 op 12: MISMATCH first byte 24 pcie fc uart 00
+line 156 op 12: MISMATCH first byte 24 pcie fc uart 00
+line 157 op 12: MISMATCH first byte 24 pcie fc uart 00
+line 158 op 12: MISMATCH first byte 24 pcie fc uart 00
+line 159 op 12: MISMATCH first byte 24 pcie fc uart 00
+line 160 op 12: MISMATCH first byte 24 pcie fc uart 00
+line 161 op 12: MISMATCH first byte 24 pcie fc uart 00
+line 162 op 12: MISMATCH first byte 24 pcie fc uart 00
+line 163 op 12: MISMATCH first byte 24 pcie fc uart 00
+line 164 op 12: MISMATCH first byte 24 pcie fc uart 00
+line 165 op 12: MISMATCH first byte 24 pcie fc uart 00
+line 166 op 12: MISMATCH first byte 24 pcie fc uart 00
+line 167 op 12: MISMATCH first byte 24 pcie fc uart 00
+line 168 op 13: MISMATCH first byte 24 pcie fc uart 00
+line 169 op 12: MISMATCH first byte 24 pcie fc uart 00
+C:\Users\<user>\MCPU-driver\campaigns\restored-c11-context-raw.jsonl
+  commands 1089  byte-identical 149  mismatched 940  skipped(UART-framing) 0
+  PCIe: total 0.144 s, mean 132.3 us, best 121.4 us, worst 277.8 us per command
+  UART (recorded): total 17.600 s, mean 16161.2 us  ->  122x faster end to end
+replay_context_exit=3

@@ -1,0 +1,212 @@
+{
+  "scope": "Observer only. Native PIPE-domain retained events; independent fields are not an atomic PIPE snapshot. First-event times are sys-domain observation times, not exact event times. 16-bit counts saturate. Clock measurement needs physical input/BUFG route qualification. Lost-clock flags require qualified enabled stable CPLLLOCKDETCLK. No analog, full CDC/skew, link, enumeration or performance proof.",
+  "jtag_hz": 3000000,
+  "frames": [
+    {
+      "raw_hex": "00006400000006000000060000000600000006000500010d00010001ffff000100000661fd7f1600000014ffffffff0000640000643f00000014010d4d435052",
+      "version": 13,
+      "loss_detector_clock_enabled_config": true,
+      "loss_flags_qualified_by_config_only": true,
+      "system_ms": 20,
+      "cpll_lost_current": {
+        "refclk_lost": true,
+        "fbclk_lost": true
+      },
+      "cpll_lost_ever_high": {
+        "refclk_lost": true,
+        "fbclk_lost": true
+      },
+      "cpll_lost_ever_low": {
+        "refclk_lost": true,
+        "fbclk_lost": true
+      },
+      "direct_ref_last_nonzero_count_per_ms": 100,
+      "direct_ref_max_count_per_ms": 100,
+      "direct_ref_nonzero_windows": 65535,
+      "direct_ref_50mhz_windows": 65535,
+      "direct_ref_last_progress_ms": 20,
+      "pipe_current_sampled": {
+        "txdetectrx": false,
+        "txelecidle": true,
+        "phystatus": true,
+        "rxvalid": false,
+        "rxelecidle": true,
+        "rxstatus_raw": 0
+      },
+      "pipe_ever_high_bits": {
+        "txdetectrx": true,
+        "txelecidle": true,
+        "phystatus": true,
+        "rxvalid": true,
+        "rxelecidle": true,
+        "rxstatus_bitmask": 3
+      },
+      "pipe_ever_low_bits": {
+        "txdetectrx": true,
+        "txelecidle": false,
+        "phystatus": true,
+        "rxvalid": true,
+        "rxelecidle": true,
+        "rxstatus_bitmask": 7
+      },
+      "pipe_cycle_count_mod32": 1633,
+      "txdetectrx_rises": 1,
+      "phystatus_cycles": 65535,
+      "rxvalid_cycles": 1,
+      "rxelecidle_low_cycles": 1,
+      "phystatus_rxstatus_seen_mask": 13,
+      "phystatus_rxstatus_raw_values_seen": [
+        0,
+        2,
+        3
+      ],
+      "phystatus_with_raw_rxstatus_011_cycles": 1,
+      "phystatus_with_other_raw_rxstatus_cycles": 5,
+      "first_phystatus_observed_sys_ms": 6,
+      "first_txdetectrx_rise_observed_sys_ms": 6,
+      "first_rxvalid_observed_sys_ms": 6,
+      "first_rxelecidle_low_observed_sys_ms": 6,
+      "direct_ref_current_window_delta": 100
+    },
+    {
+      "raw_hex": "00006400000006000000060000000600000006000500010d00010001ffff000100000661fd7f1600000014ffffffff0000640000643f00000015010d4d435052",
+      "version": 13,
+      "loss_detector_clock_enabled_config": true,
+      "loss_flags_qualified_by_config_only": true,
+      "system_ms": 21,
+      "cpll_lost_current": {
+        "refclk_lost": true,
+        "fbclk_lost": true
+      },
+      "cpll_lost_ever_high": {
+        "refclk_lost": true,
+        "fbclk_lost": true
+      },
+      "cpll_lost_ever_low": {
+        "refclk_lost": true,
+        "fbclk_lost": true
+      },
+      "direct_ref_last_nonzero_count_per_ms": 100,
+      "direct_ref_max_count_per_ms": 100,
+      "direct_ref_nonzero_windows": 65535,
+      "direct_ref_50mhz_windows": 65535,
+      "direct_ref_last_progress_ms": 20,
+      "pipe_current_sampled": {
+        "txdetectrx": false,
+        "txelecidle": true,
+        "phystatus": true,
+        "rxvalid": false,
+        "rxelecidle": true,
+        "rxstatus_raw": 0
+      },
+      "pipe_ever_high_bits": {
+        "txdetectrx": true,
+        "txelecidle": true,
+        "phystatus": true,
+        "rxvalid": true,
+        "rxelecidle": true,
+        "rxstatus_bitmask": 3
+      },
+      "pipe_ever_low_bits": {
+        "txdetectrx": true,
+        "txelecidle": false,
+        "phystatus": true,
+        "rxvalid": true,
+        "rxelecidle": true,
+        "rxstatus_bitmask": 7
+      },
+      "pipe_cycle_count_mod32": 1633,
+      "txdetectrx_rises": 1,
+      "phystatus_cycles": 65535,
+      "rxvalid_cycles": 1,
+      "rxelecidle_low_cycles": 1,
+      "phystatus_rxstatus_seen_mask": 13,
+      "phystatus_rxstatus_raw_values_seen": [
+        0,
+        2,
+        3
+      ],
+      "phystatus_with_raw_rxstatus_011_cycles": 1,
+      "phystatus_with_other_raw_rxstatus_cycles": 5,
+      "first_phystatus_observed_sys_ms": 6,
+      "first_txdetectrx_rise_observed_sys_ms": 6,
+      "first_rxvalid_observed_sys_ms": 6,
+      "first_rxelecidle_low_observed_sys_ms": 6,
+      "direct_ref_current_window_delta": 100
+    },
+    {
+      "raw_hex": "00006400000006000000060000000600000006000500010d00010001ffff000100000661fd7f1600000014ffffffff0000640000643f00000016010d4d435052",
+      "version": 13,
+      "loss_detector_clock_enabled_config": true,
+      "loss_flags_qualified_by_config_only": true,
+      "system_ms": 22,
+      "cpll_lost_current": {
+        "refclk_lost": true,
+        "fbclk_lost": true
+      },
+      "cpll_lost_ever_high": {
+        "refclk_lost": true,
+        "fbclk_lost": true
+      },
+      "cpll_lost_ever_low": {
+        "refclk_lost": true,
+        "fbclk_lost": true
+      },
+      "direct_ref_last_nonzero_count_per_ms": 100,
+      "direct_ref_max_count_per_ms": 100,
+      "direct_ref_nonzero_windows": 65535,
+      "direct_ref_50mhz_windows": 65535,
+      "direct_ref_last_progress_ms": 20,
+      "pipe_current_sampled": {
+        "txdetectrx": false,
+        "txelecidle": true,
+        "phystatus": true,
+        "rxvalid": false,
+        "rxelecidle": true,
+        "rxstatus_raw": 0
+      },
+      "pipe_ever_high_bits": {
+        "txdetectrx": true,
+        "txelecidle": true,
+        "phystatus": true,
+        "rxvalid": true,
+        "rxelecidle": true,
+        "rxstatus_bitmask": 3
+      },
+      "pipe_ever_low_bits": {
+        "txdetectrx": true,
+        "txelecidle": false,
+        "phystatus": true,
+        "rxvalid": true,
+        "rxelecidle": true,
+        "rxstatus_bitmask": 7
+      },
+      "pipe_cycle_count_mod32": 1633,
+      "txdetectrx_rises": 1,
+      "phystatus_cycles": 65535,
+      "rxvalid_cycles": 1,
+      "rxelecidle_low_cycles": 1,
+      "phystatus_rxstatus_seen_mask": 13,
+      "phystatus_rxstatus_raw_values_seen": [
+        0,
+        2,
+        3
+      ],
+      "phystatus_with_raw_rxstatus_011_cycles": 1,
+      "phystatus_with_other_raw_rxstatus_cycles": 5,
+      "first_phystatus_observed_sys_ms": 6,
+      "first_txdetectrx_rise_observed_sys_ms": 6,
+      "first_rxvalid_observed_sys_ms": 6,
+      "first_rxelecidle_low_observed_sys_ms": 6,
+      "direct_ref_current_window_delta": 100
+    }
+  ],
+  "invalid_frames": [
+    {
+      "index": 0,
+      "reason": "Wrong USER4 receiver diagnostic identity"
+    }
+  ],
+  "system_progress_observed": true,
+  "pipe_progress_observed": false
+}

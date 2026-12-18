@@ -1,0 +1,8 @@
+{
+  "replay_valid": true,
+  "valid_records": 36,
+  "invalid_records": 0,
+  "buffer_observation_repair_confirmed": true,
+  "pcie_link_seen": false,
+  "fpga_or_host_changed": false
+}

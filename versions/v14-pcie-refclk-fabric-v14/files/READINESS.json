@@ -1,0 +1,30 @@
+{
+  "recorded_utc": "2026-11-05T17:52:17.602006+00:00",
+  "running_image": "v14",
+  "candidate_sha256": "071c1f56f98f5eac97bac8406d97e50f91bd2f4d4462893d491a0720a13fbf15",
+  "configuration_bit_changes_from_v13": 1,
+  "additional_ecc_bit_changes": 5,
+  "logic_and_routing_unchanged": true,
+  "buffer_mode_repair_demonstrated_on_board": true,
+  "paired_original_valid_packets": 20,
+  "paired_corrected_valid_packets": 20,
+  "paired_invalid_packets": 0,
+  "live_pair": [
+    "D6",
+    "D5"
+  ],
+  "observed_odiv2_mhz_coarse": 78.1150159744409,
+  "inferred_input_mhz_coarse": 156.2300319488818,
+  "measurement_scope": "Relative counter estimate using nominal50MHz system clock; not precision-calibrated frequency",
+  "same_windows_boot_for_comparison": true,
+  "v14_restoration_and_three_channel_read_pass": true,
+  "v14_warm_startup_capture_performed": true,
+  "pcie_link_verified": false,
+  "one_time_readonly_startup_collection_registered": false,
+  "host_restarted_by_agent_this_experiment": false,
+  "spi_flash_written": false,
+  "next_test": "Independent always-clocked internal GTX diagnostic feasibility and receive configuration audit; no identical restart recommended",
+  "one_time_readonly_startup_collection_completed": true,
+  "startup_result": "hardware/warm-restart-20261105/RESULT.json",
+  "user_restarted_for_v14": true
+}

@@ -1,0 +1,27 @@
+{
+  "pass": true,
+  "scope": "Real assembly normalization-stage replay; no frame/bit generation or hardware access",
+  "cases": [
+    {
+      "case": "legacy-v13",
+      "pass": true,
+      "features_removed": 1,
+      "exact_current_fasm_bytes": true,
+      "candidate_unchanged": true
+    },
+    {
+      "case": "already-correct-v14",
+      "pass": true,
+      "features_removed": 0,
+      "exact_current_fasm_bytes": true,
+      "candidate_unchanged": true
+    }
+  ],
+  "full_build_replay_override_rejected": true,
+  "qualified_candidate_sha256_before": "071c1f56f98f5eac97bac8406d97e50f91bd2f4d4462893d491a0720a13fbf15",
+  "qualified_candidate_sha256_after": "071c1f56f98f5eac97bac8406d97e50f91bd2f4d4462893d491a0720a13fbf15",
+  "qualified_candidate_fasm_sha256_unchanged": "165daa723f6e0550e35ca317fbd5573b6287fa736d130a834b94c7e4506af187",
+  "assembly_script_sha256": "ea84ad76004f46de9930ddee9b3d9de7cda17fc9a0933cbd545e8909742daf97",
+  "normalizer_script_sha256": "1d75ddf4c7d3fcf651fd69ec2d07cd8da00c27e4a5b68c7b43cd3488f39a152c",
+  "qualified_bit_backup_verified": true
+}

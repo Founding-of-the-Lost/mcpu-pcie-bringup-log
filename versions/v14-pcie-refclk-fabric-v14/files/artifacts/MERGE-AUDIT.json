@@ -1,0 +1,86 @@
+{
+  "pass": true,
+  "scope": "Exact inverse and original-parameter/pad preservation; not physical equivalence",
+  "source_sha256": "9cba91a8b047d2b531310e1bec8ba4153f75e782f10ad848d17bfffc2a101640",
+  "added_cells": 3613,
+  "added_net_aliases": 1280,
+  "native_changes": [
+    {
+      "cell": "IBUFDS_GTE2",
+      "port": "ODIV2",
+      "kind": "attach previously unused output",
+      "new": [
+        33363
+      ]
+    },
+    {
+      "cell": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].gt_wrapper_i.gtx_channel.gtxe2_channel_i",
+      "port": "CPLLREFCLKLOST",
+      "kind": "attach previously unused output",
+      "new": [
+        33364
+      ]
+    },
+    {
+      "cell": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].gt_wrapper_i.gtx_channel.gtxe2_channel_i",
+      "port": "CPLLFBCLKLOST",
+      "kind": "attach previously unused output",
+      "new": [
+        33365
+      ]
+    },
+    {
+      "cell": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].gt_wrapper_i.gtx_channel.gtxe2_channel_i",
+      "port": "CPLLLOCKDETCLK",
+      "kind": "independent diagnostic loss-detector clock",
+      "old": [
+        "0"
+      ],
+      "new": [
+        784
+      ]
+    }
+  ],
+  "bindings": {
+    "sys_clk": [
+      784
+    ],
+    "pipe_clk": [
+      785
+    ],
+    "ref_clk": [
+      33363
+    ],
+    "jtag_clk": [
+      31502
+    ],
+    "pipe_flags": [
+      2482,
+      991,
+      545,
+      256,
+      252,
+      282,
+      280,
+      593
+    ],
+    "cpll_lost": [
+      33364,
+      33365
+    ],
+    "config_flags": [
+      "1",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  "all_native_parameters_unchanged": true,
+  "negative_reference_mux_mutation_rejected": true,
+  "inverse_restores_entire_v12_json": true,
+  "new_bit_ids_unique_and_disjoint": true
+}

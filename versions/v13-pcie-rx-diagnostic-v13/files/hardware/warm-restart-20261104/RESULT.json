@@ -1,0 +1,30 @@
+{
+  "scope": "Retained v13 startup capture; PCIe remains down",
+  "valid_packets": 36,
+  "invalid_packets": 0,
+  "collection": "collection-20261104-124728",
+  "local_boot": "2026-11-04 12:21:56.500 America/Chicago",
+  "mmcm_locked_seconds_nominal": 4.6175662,
+  "qualified_ref100_pipe125_windows": 4616,
+  "txdetectrx_rises": 1,
+  "phystatus_cycles": 8290,
+  "phystatus_rxstatus3_cycles": 1,
+  "rxvalid_cycles": 0,
+  "rx_active_cycles": 0,
+  "direct_odiv2_count": 0,
+  "direct_odiv2_observation_qualified": false,
+  "reason": "DirectODIV2historyzero contradicts independent running100/125MHz counters; positivecontrolvalidatedcounter/transport but bypassed actualODIV2buffer. Do not inferphysicalrefneverran.",
+  "current_cpll_lost": {
+    "refclk_lost": true,
+    "fbclk_lost": true
+  },
+  "ever_low_cpll_lost": {
+    "refclk_lost": true,
+    "fbclk_lost": true
+  },
+  "link_ever_high": false,
+  "current_ltssm": 8,
+  "previous_ltssm": 4,
+  "pnp": [],
+  "interpretation": "SinglePHY/status011sample consistent with far-endtermination detection, but concurrentP1/TXDETECTRXnotretained. ManyPHYcyclesarenotmanydetections. StillnoRXactivity/link."
+}

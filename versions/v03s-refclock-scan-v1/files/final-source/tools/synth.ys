@@ -1,0 +1,5 @@
+read_verilog -lib ~/.apio/packages/oss-cad-suite/share/yosys/xilinx/cells_sim.v ~/.apio/packages/oss-cad-suite/share/yosys/xilinx/cells_xtra.v
+read_verilog -sv /opt/mcpu-refclock-scan-v1/rtl/mcpu_refclock_scan.v
+synth_xilinx -family xc7 -top mcpu_refclock_scan -flatten -noiopad -noclkbuf -nocarry
+check
+write_json /opt/mcpu-refclock-scan-v1/artifacts/mapped.json

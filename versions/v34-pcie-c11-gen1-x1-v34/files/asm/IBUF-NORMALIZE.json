@@ -1,0 +1,53 @@
+{
+  "scope": "Guarded clear-only GTE2 correction; qualified Kintex-7 continuously enabled source with proven dedicated and fabric clock consumers. Not hardware acceptance.",
+  "part": "xc7k325tffg676-1",
+  "sources": [
+    {
+      "source_cell": "IBUFDS_GTE2",
+      "placed_site": "IBUFDS_GTE2_X0Y1",
+      "tile": "GTX_COMMON_X219Y179",
+      "relative_site_index": 1,
+      "feature": "GTX_COMMON_X219Y179.IBUFDS_GTE2_Y1.IN_USE",
+      "dedicated_gt_consumers": [
+        {
+          "cell": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].gt_wrapper_i.gtx_channel.gtxe2_channel_i",
+          "type": "GTXE2_CHANNEL",
+          "port": "GTREFCLK1",
+          "source_output": "O"
+        },
+        {
+          "cell": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].pipe_quad.gt_common_enabled.gt_common_int.gt_common_i.qpll_wrapper_i.gtx_common.gtxe2_common_i",
+          "type": "GTXE2_COMMON",
+          "port": "GTREFCLK1",
+          "source_output": "O"
+        }
+      ],
+      "fabric_clock_consumers": [
+        {
+          "cell": "rx_probe.ref_buf",
+          "type": "BUFG",
+          "port": "I",
+          "source_output": "ODIV2",
+          "packed_type": "BUFGCTRL",
+          "packed_port": "I0"
+        }
+      ],
+      "upstream_expected_in_use": false,
+      "flag_was_present": true,
+      "removed": true
+    }
+  ],
+  "features_removed": [
+    "GTX_COMMON_X219Y179.IBUFDS_GTE2_Y1.IN_USE"
+  ],
+  "features_added": [],
+  "all_other_lines_preserved": true,
+  "upstream_behavior_reference": "openXC7/nextpnr f6504d2, IBUFDS GTE2 GT-reference/fabric-use condition; implementation here is original and no upstream source was copied.",
+  "input_sha256": {
+    "input.json": "debd0352e77b2cc99a7e60afb1a02804d030f89858961099d06f00edf9eac1db",
+    "routes/routed.json": "0e873e23f576dd96948fa5e6f8a73c226e18af0966c41e4025837532dd38c19d",
+    "asm/a.fasm": "2771ce72b96e7017cc9f96281b707588dc4d2ceb57f22605653939b926a62ecb",
+    "/opt/mcpu-toolchain-source/prjxray-db/kintex7/xc7k325t/tilegrid.json": "9597e6f28ee5de7ab8f07c8f81414e49dd63c6012b95c717384a0c4e34231268"
+  },
+  "output_sha256": "13ee8893583ecf49669e5045d713c96bf34cf6d36e8e5e20046aaeb8f3eeea36"
+}

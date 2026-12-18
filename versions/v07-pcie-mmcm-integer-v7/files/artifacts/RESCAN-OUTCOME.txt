@@ -1,0 +1,1 @@
+Windows elevation canceled; pnputil rescan was not executed. Parent wrapper completed=null is NOT a scan success. No retry/bypass performed.

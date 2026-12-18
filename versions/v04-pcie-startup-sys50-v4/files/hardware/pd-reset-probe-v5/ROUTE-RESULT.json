@@ -1,0 +1,34 @@
+{
+  "returncode": 0,
+  "seconds": 630.2555336930001,
+  "fmax": {
+    "clk125_clk": {
+      "achieved": 212.13,
+      "constraint": 125.0
+    },
+    "from179_clk": {
+      "achieved": 60.49,
+      "constraint": 50.0
+    },
+    "from558_clk": {
+      "achieved": 173.82,
+      "constraint": 125.0
+    },
+    "jtag_status.ref_clk": {
+      "achieved": 238.38,
+      "constraint": 100.0
+    },
+    "jtag_status.tck_clk": {
+      "achieved": 295.42,
+      "constraint": 50.0
+    },
+    "pclk_clk": {
+      "achieved": 204.46,
+      "constraint": 125.0
+    },
+    "s7pciephy_clkin_signal": {
+      "achieved": 1428.57,
+      "constraint": 100.0
+    }
+  }
+}

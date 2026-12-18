@@ -1,0 +1,69 @@
+{
+  "scope": "Routed diagnostic netlist configuration audit; not physical link or PCB continuity proof",
+  "vendor_id": "0x10ee",
+  "device_id": "0x7021",
+  "bar0_bytes": 4096,
+  "native_parameters": {
+    "LINK_CAP_MAX_LINK_SPEED": "0010",
+    "LINK_CAP_MAX_LINK_WIDTH": "000001",
+    "CLASS_CODE": "000001011000000000000000"
+  },
+  "pads": {
+    "pcie_tx_p": {
+      "PACKAGE_PIN": "H2",
+      "X_IO_DIR": "OUT",
+      "IOSTANDARD": null,
+      "NEXTPNR_BEL": "OPAD_X0Y7/PAD"
+    },
+    "pcie_rx_p": {
+      "PACKAGE_PIN": "J4",
+      "X_IO_DIR": "IN",
+      "IOSTANDARD": null,
+      "NEXTPNR_BEL": "IPAD_X1Y31/PAD"
+    },
+    "pcie_rst_n": {
+      "PACKAGE_PIN": "A12",
+      "X_IO_DIR": "IN",
+      "IOSTANDARD": "LVCMOS33",
+      "NEXTPNR_BEL": "IOB_X0Y201/IOB33/PAD"
+    },
+    "pcie_clk_n": {
+      "PACKAGE_PIN": "K5",
+      "X_IO_DIR": "IN",
+      "IOSTANDARD": null,
+      "NEXTPNR_BEL": "IPAD_X1Y11/PAD"
+    },
+    "pcie_clk_p": {
+      "PACKAGE_PIN": "K6",
+      "X_IO_DIR": "IN",
+      "IOSTANDARD": null,
+      "NEXTPNR_BEL": "IPAD_X1Y10/PAD"
+    },
+    "pcie_rx_n": {
+      "PACKAGE_PIN": "J3",
+      "X_IO_DIR": "IN",
+      "IOSTANDARD": null,
+      "NEXTPNR_BEL": "IPAD_X1Y30/PAD"
+    },
+    "clk50": {
+      "PACKAGE_PIN": "G22",
+      "X_IO_DIR": "IN",
+      "IOSTANDARD": "LVCMOS33",
+      "NEXTPNR_BEL": "IOB_X0Y124/IOB33/PAD"
+    },
+    "pcie_tx_n": {
+      "PACKAGE_PIN": "H1",
+      "X_IO_DIR": "OUT",
+      "IOSTANDARD": null,
+      "NEXTPNR_BEL": "OPAD_X0Y6/PAD"
+    }
+  },
+  "only_external_outputs_are_native_transceiver_tx": true,
+  "nominal_mmcm_outputs_mhz": [
+    125.0,
+    250.0,
+    125.0,
+    125.0
+  ],
+  "routed_json_sha256": "56fa8b936887fdba7979458d057f6660e395797b49d7981e6839eef7caf3843b"
+}

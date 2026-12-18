@@ -1,0 +1,1 @@
+read_verilog -lib ~/.apio/packages/oss-cad-suite/share/yosys/xilinx/cells_sim.v ~/.apio/packages/oss-cad-suite/share/yosys/xilinx/cells_xtra.v; read_verilog -sv /opt/mcpu-pcie-jtag-status-v3/rtl/mcpu_pcie_status_probe.v; synth_xilinx -family xc7 -top mcpu_pcie_status_probe -flatten -noiopad -noclkbuf; check; write_json /opt/mcpu-pcie-jtag-status-v3/artifacts/probe-mapped.json

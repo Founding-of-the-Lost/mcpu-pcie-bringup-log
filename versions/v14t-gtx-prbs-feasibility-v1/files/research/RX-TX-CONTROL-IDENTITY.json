@@ -1,0 +1,25 @@
+{
+  "pass": true,
+  "scope": "Source and routed control-net identity, not independent electrical termination or physical pin measurement",
+  "prepack_rxpd_txpd_pcie_powerdown_identical": [
+    2305,
+    2306
+  ],
+  "routed_rxpd_txpd_identical": {
+    "RXPD0/TXPD0": [
+      57507
+    ],
+    "RXPD1/TXPD1": [
+      57510
+    ]
+  },
+  "prepack_rx_tx_reset_identical": [
+    1005
+  ],
+  "prepack_rx_tx_userrdy_identical": [
+    1004
+  ],
+  "input_json_sha256": "8347de6dce99f4446fda502383f3284941006a1900c9b87cdfee38218a88fecd",
+  "routed_json_sha256": "50a307726bb5e261a3c173ad3ad64afc6f6109dc1c10ac909d7333a847239067",
+  "conclusion": "History TXPD flags also reflect the shared native RXPD control nets; an unobserved distinct RX powerdown signal is not a demonstrated gap."
+}

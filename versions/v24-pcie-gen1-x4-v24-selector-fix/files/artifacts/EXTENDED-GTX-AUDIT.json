@@ -1,0 +1,3660 @@
+{
+  "pass": true,
+  "scope": "Extended exact-name boolean/direct-value GTX field audit, two length-minus-one encodings, selected drive-mode and constant controls; excludes listed attributes and full analog/CDC/PCIe acceptance",
+  "routed_sha256": "8e960c5460cd0516a04c360f2ddfd08cc4f4f05bc334ac6b873ad1af65f3b72c",
+  "lanes": [
+    {
+      "site": "GTXE2_CHANNEL_X0Y3",
+      "checks": [
+        {
+          "parameter": "ALIGN_COMMA_DOUBLE",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "ALIGN_COMMA_ENABLE",
+          "expected": 1023,
+          "actual": 1023
+        },
+        {
+          "parameter": "ALIGN_COMMA_WORD",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "ALIGN_MCOMMA_DET",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "ALIGN_MCOMMA_VALUE",
+          "expected": 643,
+          "actual": 643
+        },
+        {
+          "parameter": "ALIGN_PCOMMA_DET",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "ALIGN_PCOMMA_VALUE",
+          "expected": 380,
+          "actual": 380
+        },
+        {
+          "parameter": "CHAN_BOND_KEEP_ALIGN",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "CHAN_BOND_MAX_SKEW",
+          "expected": 7,
+          "actual": 7
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_1_1",
+          "expected": 74,
+          "actual": 74
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_1_2",
+          "expected": 74,
+          "actual": 74
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_1_3",
+          "expected": 74,
+          "actual": 74
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_1_4",
+          "expected": 444,
+          "actual": 444
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_1_ENABLE",
+          "expected": 15,
+          "actual": 15
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_2_1",
+          "expected": 69,
+          "actual": 69
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_2_2",
+          "expected": 69,
+          "actual": 69
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_2_3",
+          "expected": 69,
+          "actual": 69
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_2_4",
+          "expected": 444,
+          "actual": 444
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_2_ENABLE",
+          "expected": 15,
+          "actual": 15
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_2_USE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_LEN",
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "parameter": "CLK_CORRECT_USE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "CLK_COR_KEEP_IDLE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "CLK_COR_MAX_LAT",
+          "expected": 20,
+          "actual": 20
+        },
+        {
+          "parameter": "CLK_COR_MIN_LAT",
+          "expected": 18,
+          "actual": 18
+        },
+        {
+          "parameter": "CLK_COR_PRECEDENCE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "CLK_COR_REPEAT_WAIT",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_1_1",
+          "expected": 284,
+          "actual": 284
+        },
+        {
+          "parameter": "CLK_COR_SEQ_1_2",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_1_3",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_1_4",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_1_ENABLE",
+          "expected": 15,
+          "actual": 15
+        },
+        {
+          "parameter": "CLK_COR_SEQ_2_1",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_2_2",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_2_3",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_2_4",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_2_ENABLE",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_2_USE",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "CLK_COR_SEQ_LEN",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CPLL_CFG",
+          "expected": 10749900,
+          "actual": 10749900
+        },
+        {
+          "parameter": "CPLL_INIT_CFG",
+          "expected": 30,
+          "actual": 30
+        },
+        {
+          "parameter": "CPLL_LOCK_CFG",
+          "expected": 488,
+          "actual": 488
+        },
+        {
+          "parameter": "DEC_MCOMMA_DETECT",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "DEC_PCOMMA_DETECT",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "DEC_VALID_COMMA_ONLY",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "DMONITOR_CFG",
+          "expected": 2817,
+          "actual": 2817
+        },
+        {
+          "parameter": "ES_CONTROL",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "ES_ERRDET_EN",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "ES_EYE_SCAN_EN",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "ES_HORZ_OFFSET",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "ES_PMA_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "ES_PRESCALE",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "ES_QUALIFIER",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "ES_QUAL_MASK",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "ES_SDATA_MASK",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "ES_VERT_OFFSET",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "FTS_DESKEW_SEQ_ENABLE",
+          "expected": 15,
+          "actual": 15
+        },
+        {
+          "parameter": "FTS_LANE_DESKEW_CFG",
+          "expected": 15,
+          "actual": 15
+        },
+        {
+          "parameter": "FTS_LANE_DESKEW_EN",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "GEARBOX_MODE",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "OUTREFCLK_SEL_INV",
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "parameter": "PCS_PCIE_EN",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "PCS_RSVD_ATTR",
+          "expected": 463,
+          "actual": 463
+        },
+        {
+          "parameter": "PD_TRANS_TIME_FROM_P2",
+          "expected": 60,
+          "actual": 60
+        },
+        {
+          "parameter": "PD_TRANS_TIME_NONE_P2",
+          "expected": 9,
+          "actual": 9
+        },
+        {
+          "parameter": "PD_TRANS_TIME_TO_P2",
+          "expected": 100,
+          "actual": 100
+        },
+        {
+          "parameter": "PMA_RSV",
+          "expected": 99456,
+          "actual": 99456
+        },
+        {
+          "parameter": "PMA_RSV2",
+          "expected": 8272,
+          "actual": 8272
+        },
+        {
+          "parameter": "PMA_RSV3",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "PMA_RSV4",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXBUFRESET_TIME",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RXBUF_EIDLE_HI_CNT",
+          "expected": 4,
+          "actual": 4
+        },
+        {
+          "parameter": "RXBUF_EIDLE_LO_CNT",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXBUF_EN",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "RXBUF_RESET_ON_CB_CHANGE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "RXBUF_RESET_ON_COMMAALIGN",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "RXBUF_RESET_ON_EIDLE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "RXBUF_RESET_ON_RATE_CHANGE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "RXBUF_THRESH_OVFLW",
+          "expected": 61,
+          "actual": 61
+        },
+        {
+          "parameter": "RXBUF_THRESH_OVRD",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "RXBUF_THRESH_UNDFLW",
+          "expected": 4,
+          "actual": 4
+        },
+        {
+          "parameter": "RXCDRFREQRESET_TIME",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RXCDRPHRESET_TIME",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RXCDR_CFG",
+          "expected": 55340271799522820128,
+          "actual": 55340271799522820128
+        },
+        {
+          "parameter": "RXCDR_FR_RESET_ON_EIDLE",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXCDR_HOLD_DURING_EIDLE",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RXCDR_LOCK_CFG",
+          "expected": 21,
+          "actual": 21
+        },
+        {
+          "parameter": "RXCDR_PH_RESET_ON_EIDLE",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXDFELPMRESET_TIME",
+          "expected": 15,
+          "actual": 15
+        },
+        {
+          "parameter": "RXDLY_CFG",
+          "expected": 31,
+          "actual": 31
+        },
+        {
+          "parameter": "RXDLY_LCFG",
+          "expected": 48,
+          "actual": 48
+        },
+        {
+          "parameter": "RXDLY_TAP_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXGEARBOX_EN",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "RXISCANRESET_TIME",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RXLPM_HF_CFG",
+          "expected": 240,
+          "actual": 240
+        },
+        {
+          "parameter": "RXLPM_LF_CFG",
+          "expected": 240,
+          "actual": 240
+        },
+        {
+          "parameter": "RXOOB_CFG",
+          "expected": 6,
+          "actual": 6
+        },
+        {
+          "parameter": "RXPCSRESET_TIME",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RXPHDLY_CFG",
+          "expected": 16416,
+          "actual": 16416
+        },
+        {
+          "parameter": "RXPH_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXPH_MONITOR_SEL",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXPMARESET_TIME",
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "parameter": "RXPRBS_ERR_LOOPBACK",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXSLIDE_AUTO_WAIT",
+          "expected": 7,
+          "actual": 7
+        },
+        {
+          "parameter": "RX_BIAS_CFG",
+          "expected": 4,
+          "actual": 4
+        },
+        {
+          "parameter": "RX_BUFFER_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RX_CLKMUX_PD",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RX_CM_SEL",
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "parameter": "RX_CM_TRIM",
+          "expected": 2,
+          "actual": 2
+        },
+        {
+          "parameter": "RX_DDI_SEL",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RX_DEBUG_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RX_DEFER_RESET_BUF_EN",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "RX_DFE_GAIN_CFG",
+          "expected": 135146,
+          "actual": 135146
+        },
+        {
+          "parameter": "RX_DFE_H2_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RX_DFE_H3_CFG",
+          "expected": 64,
+          "actual": 64
+        },
+        {
+          "parameter": "RX_DFE_H4_CFG",
+          "expected": 240,
+          "actual": 240
+        },
+        {
+          "parameter": "RX_DFE_H5_CFG",
+          "expected": 224,
+          "actual": 224
+        },
+        {
+          "parameter": "RX_DFE_KL_CFG",
+          "expected": 254,
+          "actual": 254
+        },
+        {
+          "parameter": "RX_DFE_KL_CFG2",
+          "expected": 848353388,
+          "actual": 848353388
+        },
+        {
+          "parameter": "RX_DFE_LPM_CFG",
+          "expected": 2388,
+          "actual": 2388
+        },
+        {
+          "parameter": "RX_DFE_LPM_HOLD_DURING_EIDLE",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RX_DFE_UT_CFG",
+          "expected": 73216,
+          "actual": 73216
+        },
+        {
+          "parameter": "RX_DFE_VP_CFG",
+          "expected": 16131,
+          "actual": 16131
+        },
+        {
+          "parameter": "RX_DFE_XYD_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RX_DISPERR_SEQ_MATCH",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "RX_INT_DATAWIDTH",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RX_OS_CFG",
+          "expected": 128,
+          "actual": 128
+        },
+        {
+          "parameter": "SAS_MAX_COM",
+          "expected": 64,
+          "actual": 64
+        },
+        {
+          "parameter": "SAS_MIN_COM",
+          "expected": 36,
+          "actual": 36
+        },
+        {
+          "parameter": "SATA_BURST_SEQ_LEN",
+          "expected": 15,
+          "actual": 15
+        },
+        {
+          "parameter": "SATA_BURST_VAL",
+          "expected": 4,
+          "actual": 4
+        },
+        {
+          "parameter": "SATA_EIDLE_VAL",
+          "expected": 4,
+          "actual": 4
+        },
+        {
+          "parameter": "SHOW_REALIGN_COMMA",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "TERM_RCAL_CFG",
+          "expected": 16,
+          "actual": 16
+        },
+        {
+          "parameter": "TERM_RCAL_OVRD",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TRANS_TIME_RATE",
+          "expected": 14,
+          "actual": 14
+        },
+        {
+          "parameter": "TST_RSV",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TXBUF_EN",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "TXBUF_RESET_ON_RATE_CHANGE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "TXDLY_CFG",
+          "expected": 31,
+          "actual": 31
+        },
+        {
+          "parameter": "TXDLY_LCFG",
+          "expected": 48,
+          "actual": 48
+        },
+        {
+          "parameter": "TXDLY_TAP_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TXGEARBOX_EN",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "TXPCSRESET_TIME",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "TXPHDLY_CFG",
+          "expected": 540704,
+          "actual": 540704
+        },
+        {
+          "parameter": "TXPH_CFG",
+          "expected": 1920,
+          "actual": 1920
+        },
+        {
+          "parameter": "TXPH_MONITOR_SEL",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TXPMARESET_TIME",
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "parameter": "TX_CLKMUX_PD",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "TX_DEEMPH0",
+          "expected": 20,
+          "actual": 20
+        },
+        {
+          "parameter": "TX_DEEMPH1",
+          "expected": 11,
+          "actual": 11
+        },
+        {
+          "parameter": "TX_EIDLE_ASSERT_DELAY",
+          "expected": 2,
+          "actual": 2
+        },
+        {
+          "parameter": "TX_EIDLE_DEASSERT_DELAY",
+          "expected": 4,
+          "actual": 4
+        },
+        {
+          "parameter": "TX_INT_DATAWIDTH",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TX_LOOPBACK_DRIVE_HIZ",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "TX_MAINCURSOR_SEL",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TX_MARGIN_FULL_0",
+          "expected": 79,
+          "actual": 79
+        },
+        {
+          "parameter": "TX_MARGIN_FULL_1",
+          "expected": 78,
+          "actual": 78
+        },
+        {
+          "parameter": "TX_MARGIN_FULL_2",
+          "expected": 77,
+          "actual": 77
+        },
+        {
+          "parameter": "TX_MARGIN_FULL_3",
+          "expected": 76,
+          "actual": 76
+        },
+        {
+          "parameter": "TX_MARGIN_FULL_4",
+          "expected": 67,
+          "actual": 67
+        },
+        {
+          "parameter": "TX_MARGIN_LOW_0",
+          "expected": 69,
+          "actual": 69
+        },
+        {
+          "parameter": "TX_MARGIN_LOW_1",
+          "expected": 70,
+          "actual": 70
+        },
+        {
+          "parameter": "TX_MARGIN_LOW_2",
+          "expected": 67,
+          "actual": 67
+        },
+        {
+          "parameter": "TX_MARGIN_LOW_3",
+          "expected": 66,
+          "actual": 66
+        },
+        {
+          "parameter": "TX_MARGIN_LOW_4",
+          "expected": 64,
+          "actual": 64
+        },
+        {
+          "parameter": "TX_PREDRIVER_MODE",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TX_QPI_STATUS_EN",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TX_RXDETECT_CFG",
+          "expected": 100,
+          "actual": 100
+        },
+        {
+          "parameter": "TX_RXDETECT_REF",
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "parameter": "UCODEER_CLR",
+          "expected": 0,
+          "actual": 0
+        }
+      ],
+      "explicitly_outside_direct_field_scope": [
+        "CBCC_DATA_SOURCE_SEL",
+        "CPLL_FBDIV",
+        "CPLL_FBDIV_45",
+        "CPLL_REFCLK_DIV",
+        "IS_CPLLLOCKDETCLK_INVERTED",
+        "IS_DRPCLK_INVERTED",
+        "IS_GTGREFCLK_INVERTED",
+        "IS_RXUSRCLK2_INVERTED",
+        "IS_RXUSRCLK_INVERTED",
+        "IS_TXPHDLYTSTCLK_INVERTED",
+        "IS_TXUSRCLK2_INVERTED",
+        "IS_TXUSRCLK_INVERTED",
+        "RXBUF_ADDR_MODE",
+        "RXOUT_DIV",
+        "RXSLIDE_MODE",
+        "RX_CLK25_DIV",
+        "RX_DATA_WIDTH",
+        "RX_SIG_VALID_DLY",
+        "RX_XCLK_SEL",
+        "SATA_CPLL_CFG",
+        "SATA_MAX_BURST",
+        "SATA_MAX_INIT",
+        "SATA_MAX_WAKE",
+        "SATA_MIN_BURST",
+        "SATA_MIN_INIT",
+        "SATA_MIN_WAKE",
+        "SIM_CPLLREFCLK_SEL",
+        "SIM_RECEIVER_DETECT_PASS",
+        "SIM_RESET_SPEEDUP",
+        "SIM_TX_EIDLE_DRIVE_LEVEL",
+        "SIM_VERSION",
+        "TXOUT_DIV",
+        "TX_CLK25_DIV",
+        "TX_DATA_WIDTH",
+        "TX_DRIVE_MODE",
+        "TX_XCLK_SEL",
+        "_GTREFCLK1_USED"
+      ],
+      "constant_controls": {
+        "TXINHIBIT": 0,
+        "TXDIFFPD": 0,
+        "TXSWING": 0,
+        "TXPOLARITY": 0,
+        "LOOPBACK0": 0,
+        "LOOPBACK1": 0,
+        "LOOPBACK2": 0
+      },
+      "txdiffctrl": 12,
+      "pipe_drive_mode": true,
+      "txusr_selected": true,
+      "tx_buffer_bypass": true,
+      "negative_drive_bit_flip_rejected": true
+    },
+    {
+      "site": "GTXE2_CHANNEL_X0Y2",
+      "checks": [
+        {
+          "parameter": "ALIGN_COMMA_DOUBLE",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "ALIGN_COMMA_ENABLE",
+          "expected": 1023,
+          "actual": 1023
+        },
+        {
+          "parameter": "ALIGN_COMMA_WORD",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "ALIGN_MCOMMA_DET",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "ALIGN_MCOMMA_VALUE",
+          "expected": 643,
+          "actual": 643
+        },
+        {
+          "parameter": "ALIGN_PCOMMA_DET",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "ALIGN_PCOMMA_VALUE",
+          "expected": 380,
+          "actual": 380
+        },
+        {
+          "parameter": "CHAN_BOND_KEEP_ALIGN",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "CHAN_BOND_MAX_SKEW",
+          "expected": 7,
+          "actual": 7
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_1_1",
+          "expected": 74,
+          "actual": 74
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_1_2",
+          "expected": 74,
+          "actual": 74
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_1_3",
+          "expected": 74,
+          "actual": 74
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_1_4",
+          "expected": 444,
+          "actual": 444
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_1_ENABLE",
+          "expected": 15,
+          "actual": 15
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_2_1",
+          "expected": 69,
+          "actual": 69
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_2_2",
+          "expected": 69,
+          "actual": 69
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_2_3",
+          "expected": 69,
+          "actual": 69
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_2_4",
+          "expected": 444,
+          "actual": 444
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_2_ENABLE",
+          "expected": 15,
+          "actual": 15
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_2_USE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_LEN",
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "parameter": "CLK_CORRECT_USE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "CLK_COR_KEEP_IDLE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "CLK_COR_MAX_LAT",
+          "expected": 20,
+          "actual": 20
+        },
+        {
+          "parameter": "CLK_COR_MIN_LAT",
+          "expected": 18,
+          "actual": 18
+        },
+        {
+          "parameter": "CLK_COR_PRECEDENCE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "CLK_COR_REPEAT_WAIT",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_1_1",
+          "expected": 284,
+          "actual": 284
+        },
+        {
+          "parameter": "CLK_COR_SEQ_1_2",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_1_3",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_1_4",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_1_ENABLE",
+          "expected": 15,
+          "actual": 15
+        },
+        {
+          "parameter": "CLK_COR_SEQ_2_1",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_2_2",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_2_3",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_2_4",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_2_ENABLE",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_2_USE",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "CLK_COR_SEQ_LEN",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CPLL_CFG",
+          "expected": 10749900,
+          "actual": 10749900
+        },
+        {
+          "parameter": "CPLL_INIT_CFG",
+          "expected": 30,
+          "actual": 30
+        },
+        {
+          "parameter": "CPLL_LOCK_CFG",
+          "expected": 488,
+          "actual": 488
+        },
+        {
+          "parameter": "DEC_MCOMMA_DETECT",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "DEC_PCOMMA_DETECT",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "DEC_VALID_COMMA_ONLY",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "DMONITOR_CFG",
+          "expected": 2817,
+          "actual": 2817
+        },
+        {
+          "parameter": "ES_CONTROL",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "ES_ERRDET_EN",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "ES_EYE_SCAN_EN",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "ES_HORZ_OFFSET",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "ES_PMA_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "ES_PRESCALE",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "ES_QUALIFIER",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "ES_QUAL_MASK",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "ES_SDATA_MASK",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "ES_VERT_OFFSET",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "FTS_DESKEW_SEQ_ENABLE",
+          "expected": 15,
+          "actual": 15
+        },
+        {
+          "parameter": "FTS_LANE_DESKEW_CFG",
+          "expected": 15,
+          "actual": 15
+        },
+        {
+          "parameter": "FTS_LANE_DESKEW_EN",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "GEARBOX_MODE",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "OUTREFCLK_SEL_INV",
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "parameter": "PCS_PCIE_EN",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "PCS_RSVD_ATTR",
+          "expected": 463,
+          "actual": 463
+        },
+        {
+          "parameter": "PD_TRANS_TIME_FROM_P2",
+          "expected": 60,
+          "actual": 60
+        },
+        {
+          "parameter": "PD_TRANS_TIME_NONE_P2",
+          "expected": 9,
+          "actual": 9
+        },
+        {
+          "parameter": "PD_TRANS_TIME_TO_P2",
+          "expected": 100,
+          "actual": 100
+        },
+        {
+          "parameter": "PMA_RSV",
+          "expected": 99456,
+          "actual": 99456
+        },
+        {
+          "parameter": "PMA_RSV2",
+          "expected": 8272,
+          "actual": 8272
+        },
+        {
+          "parameter": "PMA_RSV3",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "PMA_RSV4",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXBUFRESET_TIME",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RXBUF_EIDLE_HI_CNT",
+          "expected": 4,
+          "actual": 4
+        },
+        {
+          "parameter": "RXBUF_EIDLE_LO_CNT",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXBUF_EN",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "RXBUF_RESET_ON_CB_CHANGE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "RXBUF_RESET_ON_COMMAALIGN",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "RXBUF_RESET_ON_EIDLE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "RXBUF_RESET_ON_RATE_CHANGE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "RXBUF_THRESH_OVFLW",
+          "expected": 61,
+          "actual": 61
+        },
+        {
+          "parameter": "RXBUF_THRESH_OVRD",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "RXBUF_THRESH_UNDFLW",
+          "expected": 4,
+          "actual": 4
+        },
+        {
+          "parameter": "RXCDRFREQRESET_TIME",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RXCDRPHRESET_TIME",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RXCDR_CFG",
+          "expected": 55340271799522820128,
+          "actual": 55340271799522820128
+        },
+        {
+          "parameter": "RXCDR_FR_RESET_ON_EIDLE",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXCDR_HOLD_DURING_EIDLE",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RXCDR_LOCK_CFG",
+          "expected": 21,
+          "actual": 21
+        },
+        {
+          "parameter": "RXCDR_PH_RESET_ON_EIDLE",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXDFELPMRESET_TIME",
+          "expected": 15,
+          "actual": 15
+        },
+        {
+          "parameter": "RXDLY_CFG",
+          "expected": 31,
+          "actual": 31
+        },
+        {
+          "parameter": "RXDLY_LCFG",
+          "expected": 48,
+          "actual": 48
+        },
+        {
+          "parameter": "RXDLY_TAP_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXGEARBOX_EN",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "RXISCANRESET_TIME",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RXLPM_HF_CFG",
+          "expected": 240,
+          "actual": 240
+        },
+        {
+          "parameter": "RXLPM_LF_CFG",
+          "expected": 240,
+          "actual": 240
+        },
+        {
+          "parameter": "RXOOB_CFG",
+          "expected": 6,
+          "actual": 6
+        },
+        {
+          "parameter": "RXPCSRESET_TIME",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RXPHDLY_CFG",
+          "expected": 16416,
+          "actual": 16416
+        },
+        {
+          "parameter": "RXPH_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXPH_MONITOR_SEL",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXPMARESET_TIME",
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "parameter": "RXPRBS_ERR_LOOPBACK",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXSLIDE_AUTO_WAIT",
+          "expected": 7,
+          "actual": 7
+        },
+        {
+          "parameter": "RX_BIAS_CFG",
+          "expected": 4,
+          "actual": 4
+        },
+        {
+          "parameter": "RX_BUFFER_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RX_CLKMUX_PD",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RX_CM_SEL",
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "parameter": "RX_CM_TRIM",
+          "expected": 2,
+          "actual": 2
+        },
+        {
+          "parameter": "RX_DDI_SEL",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RX_DEBUG_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RX_DEFER_RESET_BUF_EN",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "RX_DFE_GAIN_CFG",
+          "expected": 135146,
+          "actual": 135146
+        },
+        {
+          "parameter": "RX_DFE_H2_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RX_DFE_H3_CFG",
+          "expected": 64,
+          "actual": 64
+        },
+        {
+          "parameter": "RX_DFE_H4_CFG",
+          "expected": 240,
+          "actual": 240
+        },
+        {
+          "parameter": "RX_DFE_H5_CFG",
+          "expected": 224,
+          "actual": 224
+        },
+        {
+          "parameter": "RX_DFE_KL_CFG",
+          "expected": 254,
+          "actual": 254
+        },
+        {
+          "parameter": "RX_DFE_KL_CFG2",
+          "expected": 848353388,
+          "actual": 848353388
+        },
+        {
+          "parameter": "RX_DFE_LPM_CFG",
+          "expected": 2388,
+          "actual": 2388
+        },
+        {
+          "parameter": "RX_DFE_LPM_HOLD_DURING_EIDLE",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RX_DFE_UT_CFG",
+          "expected": 73216,
+          "actual": 73216
+        },
+        {
+          "parameter": "RX_DFE_VP_CFG",
+          "expected": 16131,
+          "actual": 16131
+        },
+        {
+          "parameter": "RX_DFE_XYD_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RX_DISPERR_SEQ_MATCH",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "RX_INT_DATAWIDTH",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RX_OS_CFG",
+          "expected": 128,
+          "actual": 128
+        },
+        {
+          "parameter": "SAS_MAX_COM",
+          "expected": 64,
+          "actual": 64
+        },
+        {
+          "parameter": "SAS_MIN_COM",
+          "expected": 36,
+          "actual": 36
+        },
+        {
+          "parameter": "SATA_BURST_SEQ_LEN",
+          "expected": 15,
+          "actual": 15
+        },
+        {
+          "parameter": "SATA_BURST_VAL",
+          "expected": 4,
+          "actual": 4
+        },
+        {
+          "parameter": "SATA_EIDLE_VAL",
+          "expected": 4,
+          "actual": 4
+        },
+        {
+          "parameter": "SHOW_REALIGN_COMMA",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "TERM_RCAL_CFG",
+          "expected": 16,
+          "actual": 16
+        },
+        {
+          "parameter": "TERM_RCAL_OVRD",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TRANS_TIME_RATE",
+          "expected": 14,
+          "actual": 14
+        },
+        {
+          "parameter": "TST_RSV",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TXBUF_EN",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "TXBUF_RESET_ON_RATE_CHANGE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "TXDLY_CFG",
+          "expected": 31,
+          "actual": 31
+        },
+        {
+          "parameter": "TXDLY_LCFG",
+          "expected": 48,
+          "actual": 48
+        },
+        {
+          "parameter": "TXDLY_TAP_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TXGEARBOX_EN",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "TXPCSRESET_TIME",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "TXPHDLY_CFG",
+          "expected": 540704,
+          "actual": 540704
+        },
+        {
+          "parameter": "TXPH_CFG",
+          "expected": 1920,
+          "actual": 1920
+        },
+        {
+          "parameter": "TXPH_MONITOR_SEL",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TXPMARESET_TIME",
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "parameter": "TX_CLKMUX_PD",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "TX_DEEMPH0",
+          "expected": 20,
+          "actual": 20
+        },
+        {
+          "parameter": "TX_DEEMPH1",
+          "expected": 11,
+          "actual": 11
+        },
+        {
+          "parameter": "TX_EIDLE_ASSERT_DELAY",
+          "expected": 2,
+          "actual": 2
+        },
+        {
+          "parameter": "TX_EIDLE_DEASSERT_DELAY",
+          "expected": 4,
+          "actual": 4
+        },
+        {
+          "parameter": "TX_INT_DATAWIDTH",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TX_LOOPBACK_DRIVE_HIZ",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "TX_MAINCURSOR_SEL",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TX_MARGIN_FULL_0",
+          "expected": 79,
+          "actual": 79
+        },
+        {
+          "parameter": "TX_MARGIN_FULL_1",
+          "expected": 78,
+          "actual": 78
+        },
+        {
+          "parameter": "TX_MARGIN_FULL_2",
+          "expected": 77,
+          "actual": 77
+        },
+        {
+          "parameter": "TX_MARGIN_FULL_3",
+          "expected": 76,
+          "actual": 76
+        },
+        {
+          "parameter": "TX_MARGIN_FULL_4",
+          "expected": 67,
+          "actual": 67
+        },
+        {
+          "parameter": "TX_MARGIN_LOW_0",
+          "expected": 69,
+          "actual": 69
+        },
+        {
+          "parameter": "TX_MARGIN_LOW_1",
+          "expected": 70,
+          "actual": 70
+        },
+        {
+          "parameter": "TX_MARGIN_LOW_2",
+          "expected": 67,
+          "actual": 67
+        },
+        {
+          "parameter": "TX_MARGIN_LOW_3",
+          "expected": 66,
+          "actual": 66
+        },
+        {
+          "parameter": "TX_MARGIN_LOW_4",
+          "expected": 64,
+          "actual": 64
+        },
+        {
+          "parameter": "TX_PREDRIVER_MODE",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TX_QPI_STATUS_EN",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TX_RXDETECT_CFG",
+          "expected": 100,
+          "actual": 100
+        },
+        {
+          "parameter": "TX_RXDETECT_REF",
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "parameter": "UCODEER_CLR",
+          "expected": 0,
+          "actual": 0
+        }
+      ],
+      "explicitly_outside_direct_field_scope": [
+        "CBCC_DATA_SOURCE_SEL",
+        "CPLL_FBDIV",
+        "CPLL_FBDIV_45",
+        "CPLL_REFCLK_DIV",
+        "IS_CPLLLOCKDETCLK_INVERTED",
+        "IS_DRPCLK_INVERTED",
+        "IS_GTGREFCLK_INVERTED",
+        "IS_RXUSRCLK2_INVERTED",
+        "IS_RXUSRCLK_INVERTED",
+        "IS_TXPHDLYTSTCLK_INVERTED",
+        "IS_TXUSRCLK2_INVERTED",
+        "IS_TXUSRCLK_INVERTED",
+        "RXBUF_ADDR_MODE",
+        "RXOUT_DIV",
+        "RXSLIDE_MODE",
+        "RX_CLK25_DIV",
+        "RX_DATA_WIDTH",
+        "RX_SIG_VALID_DLY",
+        "RX_XCLK_SEL",
+        "SATA_CPLL_CFG",
+        "SATA_MAX_BURST",
+        "SATA_MAX_INIT",
+        "SATA_MAX_WAKE",
+        "SATA_MIN_BURST",
+        "SATA_MIN_INIT",
+        "SATA_MIN_WAKE",
+        "SIM_CPLLREFCLK_SEL",
+        "SIM_RECEIVER_DETECT_PASS",
+        "SIM_RESET_SPEEDUP",
+        "SIM_TX_EIDLE_DRIVE_LEVEL",
+        "SIM_VERSION",
+        "TXOUT_DIV",
+        "TX_CLK25_DIV",
+        "TX_DATA_WIDTH",
+        "TX_DRIVE_MODE",
+        "TX_XCLK_SEL",
+        "_GTREFCLK1_USED"
+      ],
+      "constant_controls": {
+        "TXINHIBIT": 0,
+        "TXDIFFPD": 0,
+        "TXSWING": 0,
+        "TXPOLARITY": 0,
+        "LOOPBACK0": 0,
+        "LOOPBACK1": 0,
+        "LOOPBACK2": 0
+      },
+      "txdiffctrl": 12,
+      "pipe_drive_mode": true,
+      "txusr_selected": true,
+      "tx_buffer_bypass": true,
+      "negative_drive_bit_flip_rejected": true
+    },
+    {
+      "site": "GTXE2_CHANNEL_X0Y1",
+      "checks": [
+        {
+          "parameter": "ALIGN_COMMA_DOUBLE",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "ALIGN_COMMA_ENABLE",
+          "expected": 1023,
+          "actual": 1023
+        },
+        {
+          "parameter": "ALIGN_COMMA_WORD",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "ALIGN_MCOMMA_DET",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "ALIGN_MCOMMA_VALUE",
+          "expected": 643,
+          "actual": 643
+        },
+        {
+          "parameter": "ALIGN_PCOMMA_DET",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "ALIGN_PCOMMA_VALUE",
+          "expected": 380,
+          "actual": 380
+        },
+        {
+          "parameter": "CHAN_BOND_KEEP_ALIGN",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "CHAN_BOND_MAX_SKEW",
+          "expected": 7,
+          "actual": 7
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_1_1",
+          "expected": 74,
+          "actual": 74
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_1_2",
+          "expected": 74,
+          "actual": 74
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_1_3",
+          "expected": 74,
+          "actual": 74
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_1_4",
+          "expected": 444,
+          "actual": 444
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_1_ENABLE",
+          "expected": 15,
+          "actual": 15
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_2_1",
+          "expected": 69,
+          "actual": 69
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_2_2",
+          "expected": 69,
+          "actual": 69
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_2_3",
+          "expected": 69,
+          "actual": 69
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_2_4",
+          "expected": 444,
+          "actual": 444
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_2_ENABLE",
+          "expected": 15,
+          "actual": 15
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_2_USE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_LEN",
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "parameter": "CLK_CORRECT_USE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "CLK_COR_KEEP_IDLE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "CLK_COR_MAX_LAT",
+          "expected": 20,
+          "actual": 20
+        },
+        {
+          "parameter": "CLK_COR_MIN_LAT",
+          "expected": 18,
+          "actual": 18
+        },
+        {
+          "parameter": "CLK_COR_PRECEDENCE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "CLK_COR_REPEAT_WAIT",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_1_1",
+          "expected": 284,
+          "actual": 284
+        },
+        {
+          "parameter": "CLK_COR_SEQ_1_2",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_1_3",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_1_4",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_1_ENABLE",
+          "expected": 15,
+          "actual": 15
+        },
+        {
+          "parameter": "CLK_COR_SEQ_2_1",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_2_2",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_2_3",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_2_4",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_2_ENABLE",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_2_USE",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "CLK_COR_SEQ_LEN",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CPLL_CFG",
+          "expected": 10749900,
+          "actual": 10749900
+        },
+        {
+          "parameter": "CPLL_INIT_CFG",
+          "expected": 30,
+          "actual": 30
+        },
+        {
+          "parameter": "CPLL_LOCK_CFG",
+          "expected": 488,
+          "actual": 488
+        },
+        {
+          "parameter": "DEC_MCOMMA_DETECT",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "DEC_PCOMMA_DETECT",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "DEC_VALID_COMMA_ONLY",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "DMONITOR_CFG",
+          "expected": 2817,
+          "actual": 2817
+        },
+        {
+          "parameter": "ES_CONTROL",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "ES_ERRDET_EN",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "ES_EYE_SCAN_EN",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "ES_HORZ_OFFSET",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "ES_PMA_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "ES_PRESCALE",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "ES_QUALIFIER",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "ES_QUAL_MASK",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "ES_SDATA_MASK",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "ES_VERT_OFFSET",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "FTS_DESKEW_SEQ_ENABLE",
+          "expected": 15,
+          "actual": 15
+        },
+        {
+          "parameter": "FTS_LANE_DESKEW_CFG",
+          "expected": 15,
+          "actual": 15
+        },
+        {
+          "parameter": "FTS_LANE_DESKEW_EN",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "GEARBOX_MODE",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "OUTREFCLK_SEL_INV",
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "parameter": "PCS_PCIE_EN",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "PCS_RSVD_ATTR",
+          "expected": 463,
+          "actual": 463
+        },
+        {
+          "parameter": "PD_TRANS_TIME_FROM_P2",
+          "expected": 60,
+          "actual": 60
+        },
+        {
+          "parameter": "PD_TRANS_TIME_NONE_P2",
+          "expected": 9,
+          "actual": 9
+        },
+        {
+          "parameter": "PD_TRANS_TIME_TO_P2",
+          "expected": 100,
+          "actual": 100
+        },
+        {
+          "parameter": "PMA_RSV",
+          "expected": 99456,
+          "actual": 99456
+        },
+        {
+          "parameter": "PMA_RSV2",
+          "expected": 8272,
+          "actual": 8272
+        },
+        {
+          "parameter": "PMA_RSV3",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "PMA_RSV4",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXBUFRESET_TIME",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RXBUF_EIDLE_HI_CNT",
+          "expected": 4,
+          "actual": 4
+        },
+        {
+          "parameter": "RXBUF_EIDLE_LO_CNT",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXBUF_EN",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "RXBUF_RESET_ON_CB_CHANGE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "RXBUF_RESET_ON_COMMAALIGN",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "RXBUF_RESET_ON_EIDLE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "RXBUF_RESET_ON_RATE_CHANGE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "RXBUF_THRESH_OVFLW",
+          "expected": 61,
+          "actual": 61
+        },
+        {
+          "parameter": "RXBUF_THRESH_OVRD",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "RXBUF_THRESH_UNDFLW",
+          "expected": 4,
+          "actual": 4
+        },
+        {
+          "parameter": "RXCDRFREQRESET_TIME",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RXCDRPHRESET_TIME",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RXCDR_CFG",
+          "expected": 55340271799522820128,
+          "actual": 55340271799522820128
+        },
+        {
+          "parameter": "RXCDR_FR_RESET_ON_EIDLE",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXCDR_HOLD_DURING_EIDLE",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RXCDR_LOCK_CFG",
+          "expected": 21,
+          "actual": 21
+        },
+        {
+          "parameter": "RXCDR_PH_RESET_ON_EIDLE",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXDFELPMRESET_TIME",
+          "expected": 15,
+          "actual": 15
+        },
+        {
+          "parameter": "RXDLY_CFG",
+          "expected": 31,
+          "actual": 31
+        },
+        {
+          "parameter": "RXDLY_LCFG",
+          "expected": 48,
+          "actual": 48
+        },
+        {
+          "parameter": "RXDLY_TAP_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXGEARBOX_EN",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "RXISCANRESET_TIME",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RXLPM_HF_CFG",
+          "expected": 240,
+          "actual": 240
+        },
+        {
+          "parameter": "RXLPM_LF_CFG",
+          "expected": 240,
+          "actual": 240
+        },
+        {
+          "parameter": "RXOOB_CFG",
+          "expected": 6,
+          "actual": 6
+        },
+        {
+          "parameter": "RXPCSRESET_TIME",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RXPHDLY_CFG",
+          "expected": 16416,
+          "actual": 16416
+        },
+        {
+          "parameter": "RXPH_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXPH_MONITOR_SEL",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXPMARESET_TIME",
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "parameter": "RXPRBS_ERR_LOOPBACK",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXSLIDE_AUTO_WAIT",
+          "expected": 7,
+          "actual": 7
+        },
+        {
+          "parameter": "RX_BIAS_CFG",
+          "expected": 4,
+          "actual": 4
+        },
+        {
+          "parameter": "RX_BUFFER_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RX_CLKMUX_PD",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RX_CM_SEL",
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "parameter": "RX_CM_TRIM",
+          "expected": 2,
+          "actual": 2
+        },
+        {
+          "parameter": "RX_DDI_SEL",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RX_DEBUG_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RX_DEFER_RESET_BUF_EN",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "RX_DFE_GAIN_CFG",
+          "expected": 135146,
+          "actual": 135146
+        },
+        {
+          "parameter": "RX_DFE_H2_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RX_DFE_H3_CFG",
+          "expected": 64,
+          "actual": 64
+        },
+        {
+          "parameter": "RX_DFE_H4_CFG",
+          "expected": 240,
+          "actual": 240
+        },
+        {
+          "parameter": "RX_DFE_H5_CFG",
+          "expected": 224,
+          "actual": 224
+        },
+        {
+          "parameter": "RX_DFE_KL_CFG",
+          "expected": 254,
+          "actual": 254
+        },
+        {
+          "parameter": "RX_DFE_KL_CFG2",
+          "expected": 848353388,
+          "actual": 848353388
+        },
+        {
+          "parameter": "RX_DFE_LPM_CFG",
+          "expected": 2388,
+          "actual": 2388
+        },
+        {
+          "parameter": "RX_DFE_LPM_HOLD_DURING_EIDLE",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RX_DFE_UT_CFG",
+          "expected": 73216,
+          "actual": 73216
+        },
+        {
+          "parameter": "RX_DFE_VP_CFG",
+          "expected": 16131,
+          "actual": 16131
+        },
+        {
+          "parameter": "RX_DFE_XYD_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RX_DISPERR_SEQ_MATCH",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "RX_INT_DATAWIDTH",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RX_OS_CFG",
+          "expected": 128,
+          "actual": 128
+        },
+        {
+          "parameter": "SAS_MAX_COM",
+          "expected": 64,
+          "actual": 64
+        },
+        {
+          "parameter": "SAS_MIN_COM",
+          "expected": 36,
+          "actual": 36
+        },
+        {
+          "parameter": "SATA_BURST_SEQ_LEN",
+          "expected": 15,
+          "actual": 15
+        },
+        {
+          "parameter": "SATA_BURST_VAL",
+          "expected": 4,
+          "actual": 4
+        },
+        {
+          "parameter": "SATA_EIDLE_VAL",
+          "expected": 4,
+          "actual": 4
+        },
+        {
+          "parameter": "SHOW_REALIGN_COMMA",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "TERM_RCAL_CFG",
+          "expected": 16,
+          "actual": 16
+        },
+        {
+          "parameter": "TERM_RCAL_OVRD",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TRANS_TIME_RATE",
+          "expected": 14,
+          "actual": 14
+        },
+        {
+          "parameter": "TST_RSV",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TXBUF_EN",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "TXBUF_RESET_ON_RATE_CHANGE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "TXDLY_CFG",
+          "expected": 31,
+          "actual": 31
+        },
+        {
+          "parameter": "TXDLY_LCFG",
+          "expected": 48,
+          "actual": 48
+        },
+        {
+          "parameter": "TXDLY_TAP_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TXGEARBOX_EN",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "TXPCSRESET_TIME",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "TXPHDLY_CFG",
+          "expected": 540704,
+          "actual": 540704
+        },
+        {
+          "parameter": "TXPH_CFG",
+          "expected": 1920,
+          "actual": 1920
+        },
+        {
+          "parameter": "TXPH_MONITOR_SEL",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TXPMARESET_TIME",
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "parameter": "TX_CLKMUX_PD",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "TX_DEEMPH0",
+          "expected": 20,
+          "actual": 20
+        },
+        {
+          "parameter": "TX_DEEMPH1",
+          "expected": 11,
+          "actual": 11
+        },
+        {
+          "parameter": "TX_EIDLE_ASSERT_DELAY",
+          "expected": 2,
+          "actual": 2
+        },
+        {
+          "parameter": "TX_EIDLE_DEASSERT_DELAY",
+          "expected": 4,
+          "actual": 4
+        },
+        {
+          "parameter": "TX_INT_DATAWIDTH",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TX_LOOPBACK_DRIVE_HIZ",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "TX_MAINCURSOR_SEL",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TX_MARGIN_FULL_0",
+          "expected": 79,
+          "actual": 79
+        },
+        {
+          "parameter": "TX_MARGIN_FULL_1",
+          "expected": 78,
+          "actual": 78
+        },
+        {
+          "parameter": "TX_MARGIN_FULL_2",
+          "expected": 77,
+          "actual": 77
+        },
+        {
+          "parameter": "TX_MARGIN_FULL_3",
+          "expected": 76,
+          "actual": 76
+        },
+        {
+          "parameter": "TX_MARGIN_FULL_4",
+          "expected": 67,
+          "actual": 67
+        },
+        {
+          "parameter": "TX_MARGIN_LOW_0",
+          "expected": 69,
+          "actual": 69
+        },
+        {
+          "parameter": "TX_MARGIN_LOW_1",
+          "expected": 70,
+          "actual": 70
+        },
+        {
+          "parameter": "TX_MARGIN_LOW_2",
+          "expected": 67,
+          "actual": 67
+        },
+        {
+          "parameter": "TX_MARGIN_LOW_3",
+          "expected": 66,
+          "actual": 66
+        },
+        {
+          "parameter": "TX_MARGIN_LOW_4",
+          "expected": 64,
+          "actual": 64
+        },
+        {
+          "parameter": "TX_PREDRIVER_MODE",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TX_QPI_STATUS_EN",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TX_RXDETECT_CFG",
+          "expected": 100,
+          "actual": 100
+        },
+        {
+          "parameter": "TX_RXDETECT_REF",
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "parameter": "UCODEER_CLR",
+          "expected": 0,
+          "actual": 0
+        }
+      ],
+      "explicitly_outside_direct_field_scope": [
+        "CBCC_DATA_SOURCE_SEL",
+        "CPLL_FBDIV",
+        "CPLL_FBDIV_45",
+        "CPLL_REFCLK_DIV",
+        "IS_CPLLLOCKDETCLK_INVERTED",
+        "IS_DRPCLK_INVERTED",
+        "IS_GTGREFCLK_INVERTED",
+        "IS_RXUSRCLK2_INVERTED",
+        "IS_RXUSRCLK_INVERTED",
+        "IS_TXPHDLYTSTCLK_INVERTED",
+        "IS_TXUSRCLK2_INVERTED",
+        "IS_TXUSRCLK_INVERTED",
+        "RXBUF_ADDR_MODE",
+        "RXOUT_DIV",
+        "RXSLIDE_MODE",
+        "RX_CLK25_DIV",
+        "RX_DATA_WIDTH",
+        "RX_SIG_VALID_DLY",
+        "RX_XCLK_SEL",
+        "SATA_CPLL_CFG",
+        "SATA_MAX_BURST",
+        "SATA_MAX_INIT",
+        "SATA_MAX_WAKE",
+        "SATA_MIN_BURST",
+        "SATA_MIN_INIT",
+        "SATA_MIN_WAKE",
+        "SIM_CPLLREFCLK_SEL",
+        "SIM_RECEIVER_DETECT_PASS",
+        "SIM_RESET_SPEEDUP",
+        "SIM_TX_EIDLE_DRIVE_LEVEL",
+        "SIM_VERSION",
+        "TXOUT_DIV",
+        "TX_CLK25_DIV",
+        "TX_DATA_WIDTH",
+        "TX_DRIVE_MODE",
+        "TX_XCLK_SEL",
+        "_GTREFCLK1_USED"
+      ],
+      "constant_controls": {
+        "TXINHIBIT": 0,
+        "TXDIFFPD": 0,
+        "TXSWING": 0,
+        "TXPOLARITY": 0,
+        "LOOPBACK0": 0,
+        "LOOPBACK1": 0,
+        "LOOPBACK2": 0
+      },
+      "txdiffctrl": 12,
+      "pipe_drive_mode": true,
+      "txusr_selected": true,
+      "tx_buffer_bypass": true,
+      "negative_drive_bit_flip_rejected": true
+    },
+    {
+      "site": "GTXE2_CHANNEL_X0Y0",
+      "checks": [
+        {
+          "parameter": "ALIGN_COMMA_DOUBLE",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "ALIGN_COMMA_ENABLE",
+          "expected": 1023,
+          "actual": 1023
+        },
+        {
+          "parameter": "ALIGN_COMMA_WORD",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "ALIGN_MCOMMA_DET",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "ALIGN_MCOMMA_VALUE",
+          "expected": 643,
+          "actual": 643
+        },
+        {
+          "parameter": "ALIGN_PCOMMA_DET",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "ALIGN_PCOMMA_VALUE",
+          "expected": 380,
+          "actual": 380
+        },
+        {
+          "parameter": "CHAN_BOND_KEEP_ALIGN",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "CHAN_BOND_MAX_SKEW",
+          "expected": 7,
+          "actual": 7
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_1_1",
+          "expected": 74,
+          "actual": 74
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_1_2",
+          "expected": 74,
+          "actual": 74
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_1_3",
+          "expected": 74,
+          "actual": 74
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_1_4",
+          "expected": 444,
+          "actual": 444
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_1_ENABLE",
+          "expected": 15,
+          "actual": 15
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_2_1",
+          "expected": 69,
+          "actual": 69
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_2_2",
+          "expected": 69,
+          "actual": 69
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_2_3",
+          "expected": 69,
+          "actual": 69
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_2_4",
+          "expected": 444,
+          "actual": 444
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_2_ENABLE",
+          "expected": 15,
+          "actual": 15
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_2_USE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "CHAN_BOND_SEQ_LEN",
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "parameter": "CLK_CORRECT_USE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "CLK_COR_KEEP_IDLE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "CLK_COR_MAX_LAT",
+          "expected": 20,
+          "actual": 20
+        },
+        {
+          "parameter": "CLK_COR_MIN_LAT",
+          "expected": 18,
+          "actual": 18
+        },
+        {
+          "parameter": "CLK_COR_PRECEDENCE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "CLK_COR_REPEAT_WAIT",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_1_1",
+          "expected": 284,
+          "actual": 284
+        },
+        {
+          "parameter": "CLK_COR_SEQ_1_2",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_1_3",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_1_4",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_1_ENABLE",
+          "expected": 15,
+          "actual": 15
+        },
+        {
+          "parameter": "CLK_COR_SEQ_2_1",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_2_2",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_2_3",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_2_4",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_2_ENABLE",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CLK_COR_SEQ_2_USE",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "CLK_COR_SEQ_LEN",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "CPLL_CFG",
+          "expected": 10749900,
+          "actual": 10749900
+        },
+        {
+          "parameter": "CPLL_INIT_CFG",
+          "expected": 30,
+          "actual": 30
+        },
+        {
+          "parameter": "CPLL_LOCK_CFG",
+          "expected": 488,
+          "actual": 488
+        },
+        {
+          "parameter": "DEC_MCOMMA_DETECT",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "DEC_PCOMMA_DETECT",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "DEC_VALID_COMMA_ONLY",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "DMONITOR_CFG",
+          "expected": 2817,
+          "actual": 2817
+        },
+        {
+          "parameter": "ES_CONTROL",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "ES_ERRDET_EN",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "ES_EYE_SCAN_EN",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "ES_HORZ_OFFSET",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "ES_PMA_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "ES_PRESCALE",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "ES_QUALIFIER",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "ES_QUAL_MASK",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "ES_SDATA_MASK",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "ES_VERT_OFFSET",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "FTS_DESKEW_SEQ_ENABLE",
+          "expected": 15,
+          "actual": 15
+        },
+        {
+          "parameter": "FTS_LANE_DESKEW_CFG",
+          "expected": 15,
+          "actual": 15
+        },
+        {
+          "parameter": "FTS_LANE_DESKEW_EN",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "GEARBOX_MODE",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "OUTREFCLK_SEL_INV",
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "parameter": "PCS_PCIE_EN",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "PCS_RSVD_ATTR",
+          "expected": 463,
+          "actual": 463
+        },
+        {
+          "parameter": "PD_TRANS_TIME_FROM_P2",
+          "expected": 60,
+          "actual": 60
+        },
+        {
+          "parameter": "PD_TRANS_TIME_NONE_P2",
+          "expected": 9,
+          "actual": 9
+        },
+        {
+          "parameter": "PD_TRANS_TIME_TO_P2",
+          "expected": 100,
+          "actual": 100
+        },
+        {
+          "parameter": "PMA_RSV",
+          "expected": 99456,
+          "actual": 99456
+        },
+        {
+          "parameter": "PMA_RSV2",
+          "expected": 8272,
+          "actual": 8272
+        },
+        {
+          "parameter": "PMA_RSV3",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "PMA_RSV4",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXBUFRESET_TIME",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RXBUF_EIDLE_HI_CNT",
+          "expected": 4,
+          "actual": 4
+        },
+        {
+          "parameter": "RXBUF_EIDLE_LO_CNT",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXBUF_EN",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "RXBUF_RESET_ON_CB_CHANGE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "RXBUF_RESET_ON_COMMAALIGN",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "RXBUF_RESET_ON_EIDLE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "RXBUF_RESET_ON_RATE_CHANGE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "RXBUF_THRESH_OVFLW",
+          "expected": 61,
+          "actual": 61
+        },
+        {
+          "parameter": "RXBUF_THRESH_OVRD",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "RXBUF_THRESH_UNDFLW",
+          "expected": 4,
+          "actual": 4
+        },
+        {
+          "parameter": "RXCDRFREQRESET_TIME",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RXCDRPHRESET_TIME",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RXCDR_CFG",
+          "expected": 55340271799522820128,
+          "actual": 55340271799522820128
+        },
+        {
+          "parameter": "RXCDR_FR_RESET_ON_EIDLE",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXCDR_HOLD_DURING_EIDLE",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RXCDR_LOCK_CFG",
+          "expected": 21,
+          "actual": 21
+        },
+        {
+          "parameter": "RXCDR_PH_RESET_ON_EIDLE",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXDFELPMRESET_TIME",
+          "expected": 15,
+          "actual": 15
+        },
+        {
+          "parameter": "RXDLY_CFG",
+          "expected": 31,
+          "actual": 31
+        },
+        {
+          "parameter": "RXDLY_LCFG",
+          "expected": 48,
+          "actual": 48
+        },
+        {
+          "parameter": "RXDLY_TAP_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXGEARBOX_EN",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "RXISCANRESET_TIME",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RXLPM_HF_CFG",
+          "expected": 240,
+          "actual": 240
+        },
+        {
+          "parameter": "RXLPM_LF_CFG",
+          "expected": 240,
+          "actual": 240
+        },
+        {
+          "parameter": "RXOOB_CFG",
+          "expected": 6,
+          "actual": 6
+        },
+        {
+          "parameter": "RXPCSRESET_TIME",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RXPHDLY_CFG",
+          "expected": 16416,
+          "actual": 16416
+        },
+        {
+          "parameter": "RXPH_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXPH_MONITOR_SEL",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXPMARESET_TIME",
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "parameter": "RXPRBS_ERR_LOOPBACK",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RXSLIDE_AUTO_WAIT",
+          "expected": 7,
+          "actual": 7
+        },
+        {
+          "parameter": "RX_BIAS_CFG",
+          "expected": 4,
+          "actual": 4
+        },
+        {
+          "parameter": "RX_BUFFER_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RX_CLKMUX_PD",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RX_CM_SEL",
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "parameter": "RX_CM_TRIM",
+          "expected": 2,
+          "actual": 2
+        },
+        {
+          "parameter": "RX_DDI_SEL",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RX_DEBUG_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RX_DEFER_RESET_BUF_EN",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "RX_DFE_GAIN_CFG",
+          "expected": 135146,
+          "actual": 135146
+        },
+        {
+          "parameter": "RX_DFE_H2_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RX_DFE_H3_CFG",
+          "expected": 64,
+          "actual": 64
+        },
+        {
+          "parameter": "RX_DFE_H4_CFG",
+          "expected": 240,
+          "actual": 240
+        },
+        {
+          "parameter": "RX_DFE_H5_CFG",
+          "expected": 224,
+          "actual": 224
+        },
+        {
+          "parameter": "RX_DFE_KL_CFG",
+          "expected": 254,
+          "actual": 254
+        },
+        {
+          "parameter": "RX_DFE_KL_CFG2",
+          "expected": 848353388,
+          "actual": 848353388
+        },
+        {
+          "parameter": "RX_DFE_LPM_CFG",
+          "expected": 2388,
+          "actual": 2388
+        },
+        {
+          "parameter": "RX_DFE_LPM_HOLD_DURING_EIDLE",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "RX_DFE_UT_CFG",
+          "expected": 73216,
+          "actual": 73216
+        },
+        {
+          "parameter": "RX_DFE_VP_CFG",
+          "expected": 16131,
+          "actual": 16131
+        },
+        {
+          "parameter": "RX_DFE_XYD_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RX_DISPERR_SEQ_MATCH",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "RX_INT_DATAWIDTH",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "RX_OS_CFG",
+          "expected": 128,
+          "actual": 128
+        },
+        {
+          "parameter": "SAS_MAX_COM",
+          "expected": 64,
+          "actual": 64
+        },
+        {
+          "parameter": "SAS_MIN_COM",
+          "expected": 36,
+          "actual": 36
+        },
+        {
+          "parameter": "SATA_BURST_SEQ_LEN",
+          "expected": 15,
+          "actual": 15
+        },
+        {
+          "parameter": "SATA_BURST_VAL",
+          "expected": 4,
+          "actual": 4
+        },
+        {
+          "parameter": "SATA_EIDLE_VAL",
+          "expected": 4,
+          "actual": 4
+        },
+        {
+          "parameter": "SHOW_REALIGN_COMMA",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "TERM_RCAL_CFG",
+          "expected": 16,
+          "actual": 16
+        },
+        {
+          "parameter": "TERM_RCAL_OVRD",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TRANS_TIME_RATE",
+          "expected": 14,
+          "actual": 14
+        },
+        {
+          "parameter": "TST_RSV",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TXBUF_EN",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "TXBUF_RESET_ON_RATE_CHANGE",
+          "expected": true,
+          "actual": true
+        },
+        {
+          "parameter": "TXDLY_CFG",
+          "expected": 31,
+          "actual": 31
+        },
+        {
+          "parameter": "TXDLY_LCFG",
+          "expected": 48,
+          "actual": 48
+        },
+        {
+          "parameter": "TXDLY_TAP_CFG",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TXGEARBOX_EN",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "TXPCSRESET_TIME",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "TXPHDLY_CFG",
+          "expected": 540704,
+          "actual": 540704
+        },
+        {
+          "parameter": "TXPH_CFG",
+          "expected": 1920,
+          "actual": 1920
+        },
+        {
+          "parameter": "TXPH_MONITOR_SEL",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TXPMARESET_TIME",
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "parameter": "TX_CLKMUX_PD",
+          "expected": 1,
+          "actual": 1
+        },
+        {
+          "parameter": "TX_DEEMPH0",
+          "expected": 20,
+          "actual": 20
+        },
+        {
+          "parameter": "TX_DEEMPH1",
+          "expected": 11,
+          "actual": 11
+        },
+        {
+          "parameter": "TX_EIDLE_ASSERT_DELAY",
+          "expected": 2,
+          "actual": 2
+        },
+        {
+          "parameter": "TX_EIDLE_DEASSERT_DELAY",
+          "expected": 4,
+          "actual": 4
+        },
+        {
+          "parameter": "TX_INT_DATAWIDTH",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TX_LOOPBACK_DRIVE_HIZ",
+          "expected": false,
+          "actual": false
+        },
+        {
+          "parameter": "TX_MAINCURSOR_SEL",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TX_MARGIN_FULL_0",
+          "expected": 79,
+          "actual": 79
+        },
+        {
+          "parameter": "TX_MARGIN_FULL_1",
+          "expected": 78,
+          "actual": 78
+        },
+        {
+          "parameter": "TX_MARGIN_FULL_2",
+          "expected": 77,
+          "actual": 77
+        },
+        {
+          "parameter": "TX_MARGIN_FULL_3",
+          "expected": 76,
+          "actual": 76
+        },
+        {
+          "parameter": "TX_MARGIN_FULL_4",
+          "expected": 67,
+          "actual": 67
+        },
+        {
+          "parameter": "TX_MARGIN_LOW_0",
+          "expected": 69,
+          "actual": 69
+        },
+        {
+          "parameter": "TX_MARGIN_LOW_1",
+          "expected": 70,
+          "actual": 70
+        },
+        {
+          "parameter": "TX_MARGIN_LOW_2",
+          "expected": 67,
+          "actual": 67
+        },
+        {
+          "parameter": "TX_MARGIN_LOW_3",
+          "expected": 66,
+          "actual": 66
+        },
+        {
+          "parameter": "TX_MARGIN_LOW_4",
+          "expected": 64,
+          "actual": 64
+        },
+        {
+          "parameter": "TX_PREDRIVER_MODE",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TX_QPI_STATUS_EN",
+          "expected": 0,
+          "actual": 0
+        },
+        {
+          "parameter": "TX_RXDETECT_CFG",
+          "expected": 100,
+          "actual": 100
+        },
+        {
+          "parameter": "TX_RXDETECT_REF",
+          "expected": 3,
+          "actual": 3
+        },
+        {
+          "parameter": "UCODEER_CLR",
+          "expected": 0,
+          "actual": 0
+        }
+      ],
+      "explicitly_outside_direct_field_scope": [
+        "CBCC_DATA_SOURCE_SEL",
+        "CPLL_FBDIV",
+        "CPLL_FBDIV_45",
+        "CPLL_REFCLK_DIV",
+        "IS_CPLLLOCKDETCLK_INVERTED",
+        "IS_DRPCLK_INVERTED",
+        "IS_GTGREFCLK_INVERTED",
+        "IS_RXUSRCLK2_INVERTED",
+        "IS_RXUSRCLK_INVERTED",
+        "IS_TXPHDLYTSTCLK_INVERTED",
+        "IS_TXUSRCLK2_INVERTED",
+        "IS_TXUSRCLK_INVERTED",
+        "RXBUF_ADDR_MODE",
+        "RXOUT_DIV",
+        "RXSLIDE_MODE",
+        "RX_CLK25_DIV",
+        "RX_DATA_WIDTH",
+        "RX_SIG_VALID_DLY",
+        "RX_XCLK_SEL",
+        "SATA_CPLL_CFG",
+        "SATA_MAX_BURST",
+        "SATA_MAX_INIT",
+        "SATA_MAX_WAKE",
+        "SATA_MIN_BURST",
+        "SATA_MIN_INIT",
+        "SATA_MIN_WAKE",
+        "SIM_CPLLREFCLK_SEL",
+        "SIM_RECEIVER_DETECT_PASS",
+        "SIM_RESET_SPEEDUP",
+        "SIM_TX_EIDLE_DRIVE_LEVEL",
+        "SIM_VERSION",
+        "TXOUT_DIV",
+        "TX_CLK25_DIV",
+        "TX_DATA_WIDTH",
+        "TX_DRIVE_MODE",
+        "TX_XCLK_SEL",
+        "_GTREFCLK1_USED"
+      ],
+      "constant_controls": {
+        "TXINHIBIT": 0,
+        "TXDIFFPD": 0,
+        "TXSWING": 0,
+        "TXPOLARITY": 0,
+        "LOOPBACK0": 0,
+        "LOOPBACK1": 0,
+        "LOOPBACK2": 0
+      },
+      "txdiffctrl": 12,
+      "pipe_drive_mode": true,
+      "txusr_selected": true,
+      "tx_buffer_bypass": true,
+      "negative_drive_bit_flip_rejected": true
+    }
+  ],
+  "total_value_checks": 684
+}

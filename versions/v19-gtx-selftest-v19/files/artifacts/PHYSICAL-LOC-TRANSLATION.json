@@ -1,0 +1,20 @@
+{
+  "scope": "Equivalent physical sites expressed through the newer router LOC interface; no placement constraints removed",
+  "changes": [
+    {
+      "cell": "common",
+      "legacy_bel": "GTXE2_COMMON_X0Y1/GTXE2_COMMON",
+      "physical_loc": "GTXE2_COMMON_X0Y1"
+    },
+    {
+      "cell": "gt",
+      "legacy_bel": "GTXE2_CHANNEL_X0Y3/GTXE2_CHANNEL",
+      "physical_loc": "GTXE2_CHANNEL_X0Y3"
+    },
+    {
+      "cell": "pcie_quad_common",
+      "legacy_bel": "GTXE2_COMMON_X0Y0/GTXE2_COMMON",
+      "physical_loc": "GTXE2_COMMON_X0Y0"
+    }
+  ]
+}

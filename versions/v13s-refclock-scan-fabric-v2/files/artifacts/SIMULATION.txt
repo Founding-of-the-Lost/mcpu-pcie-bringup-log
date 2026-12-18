@@ -1,0 +1,2 @@
+REFCLOCK_SCAN_PROTOCOL_PASS identity version padding all_four_fields active_and_stopped_clocks heartbeat
+tests/tb_scan.sv:29: $finish called at 4188800000 (1ps)

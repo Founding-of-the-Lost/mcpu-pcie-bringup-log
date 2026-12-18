@@ -1,0 +1,68 @@
+{
+  "scope": "Additive debug probe only; handshake simulation excludes native BSCAN and analog CDC behavior",
+  "functional_netlist_unchanged_after_removing_probe": true,
+  "added_cells": 277,
+  "bindings": {
+    "sys_clk": [
+      81864
+    ],
+    "ref_clk": [
+      87959
+    ],
+    "perst_n": [
+      54828
+    ],
+    "mmcm_locked": [
+      75514
+    ],
+    "cpll_locked": [
+      86821
+    ],
+    "user_link": [
+      62276
+    ],
+    "rx_idle": [
+      10819
+    ],
+    "user_reset": [
+      54827
+    ],
+    "ltssm": [
+      87977,
+      87978,
+      87979,
+      87980,
+      87981,
+      87982
+    ]
+  },
+  "jtag_chain": 2,
+  "bscan_bel": "BSCAN_X0Y1/BSCAN",
+  "snapshot_layout": {
+    "31:0": "magic4d435053",
+    "32": "PERSTn",
+    "33": "MMCMlock",
+    "34": "CPLLlock",
+    "35": "userlink",
+    "36": "RXelectricIdle",
+    "37": "userReset",
+    "43:38": "LTSSM raw",
+    "47:44": "format1",
+    "55:48": "sysHeartbeat",
+    "63:56": "referenceGrayProgress"
+  },
+  "limitations": [
+    "LTSSM is asynchronously sampled; transient mixed states possible, use repeated stable reads",
+    "Probe is read-only with no functional feedback",
+    "Not a substitute for physical PCIe protocol testing"
+  ],
+  "pad_tap_rejected_and_corrected": {
+    "pad_bits": [
+      5
+    ],
+    "buffered_bits": [
+      54828
+    ],
+    "probe_connection_edits": 1
+  }
+}

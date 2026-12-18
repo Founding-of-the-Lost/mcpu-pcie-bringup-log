@@ -1,0 +1,31 @@
+{
+  "scope": "Positive control only: clock 24 diagnostic reference-counter FFs from known 50MHz; native PCIe and MCPU unchanged",
+  "modified_cells": [
+    "jtag_status.$auto$ff.cc:337:slice$2251",
+    "jtag_status.$auto$ff.cc:337:slice$2249",
+    "jtag_status.$auto$ff.cc:337:slice$2248",
+    "jtag_status.$auto$ff.cc:337:slice$2246",
+    "jtag_status.$auto$ff.cc:337:slice$2245",
+    "jtag_status.$auto$ff.cc:337:slice$2243",
+    "jtag_status.$auto$ff.cc:337:slice$2240",
+    "jtag_status.$auto$ff.cc:337:slice$2239",
+    "jtag_status.$auto$ff.cc:337:slice$2238",
+    "jtag_status.$auto$ff.cc:337:slice$2236",
+    "jtag_status.$auto$ff.cc:337:slice$2234",
+    "jtag_status.$auto$ff.cc:337:slice$2233",
+    "jtag_status.$auto$ff.cc:337:slice$2231",
+    "jtag_status.$auto$ff.cc:337:slice$2229",
+    "jtag_status.$auto$ff.cc:337:slice$2228",
+    "jtag_status.$auto$ff.cc:337:slice$2247",
+    "jtag_status.$auto$ff.cc:337:slice$2237",
+    "jtag_status.$auto$ff.cc:337:slice$2235",
+    "jtag_status.$auto$ff.cc:337:slice$2232",
+    "jtag_status.$auto$ff.cc:337:slice$2230",
+    "jtag_status.$auto$ff.cc:337:slice$2241",
+    "jtag_status.$auto$ff.cc:337:slice$2242",
+    "jtag_status.$auto$ff.cc:337:slice$2250",
+    "jtag_status.$auto$ff.cc:337:slice$2244"
+  ],
+  "only_probe_clock_connections_changed": true,
+  "inverse_exact": true
+}

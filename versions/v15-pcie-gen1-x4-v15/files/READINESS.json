@@ -1,0 +1,16 @@
+{
+  "recorded_utc": "2026-11-05T21:12:08.470688+00:00",
+  "phase": "Warm startup captured; all four receivers detected, training failed",
+  "running_image": "v15",
+  "candidate_image": "v15 Gen1x4 minimal link diagnostic",
+  "candidate_sha256": "c5a7145dcafee872c7f913fcbc69019c45f96cf5a9dcfd049ef39f9a2ad49ad0",
+  "rollback_v14_sha256": "071c1f56f98f5eac97bac8406d97e50f91bd2f4d4462893d491a0720a13fbf15",
+  "hardware_ready_for_volatile_test": true,
+  "hardware_loaded": true,
+  "pcie_link_verified": false,
+  "warm_startup_test_performed": true,
+  "spi_flash_written": false,
+  "host_restarted": true,
+  "qualification_scope": "Source/routed/setup/frame/database-relative serialization qualification only; not full hold/CDC or physical PCIe success",
+  "physical_collection_pass": true
+}

@@ -1,0 +1,1670 @@
+[
+  {
+    "system_ms": 20489,
+    "phy_link_up": true,
+    "perst_n": true,
+    "signals": {
+      "RX_STP_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "RX_STP_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_SDP_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_SDP_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_END_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_END_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTCFGREQ": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TRNRSRCRDY": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_STP_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_STP_hi": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_SDP_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TX_SDP_hi": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_END_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_END_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTSRCRDY(in)": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TRNLNKUP": {
+        "now": 1,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_CORR_ERR": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_UR_DETECTED": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_NONFATAL": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_FATAL": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGCOMMAND_MEM_EN": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGMSGRECEIVED": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNRDSTRDY(in)": {
+        "now": 1,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTERRDROP": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      }
+    },
+    "current_only": {
+      "TRNTBUFAV[0]": 0,
+      "TRNTBUFAV[1]": 1,
+      "TRNTBUFAV[2]": 1,
+      "TRNTBUFAV[3]": 1,
+      "TRNTBUFAV[4]": 1,
+      "TRNTBUFAV[5]": 0,
+      "TRNTDSTRDY[1]": 1,
+      "PLTRANSMITHOTRST": 0,
+      "CFGMGMTRDWRDONEN": 1
+    },
+    "tx_buffers_available_now": 30
+  },
+  {
+    "system_ms": 20556,
+    "phy_link_up": true,
+    "perst_n": true,
+    "signals": {
+      "RX_STP_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "RX_STP_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_SDP_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_SDP_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_END_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_END_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTCFGREQ": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TRNRSRCRDY": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_STP_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_STP_hi": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_SDP_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TX_SDP_hi": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_END_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_END_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTSRCRDY(in)": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TRNLNKUP": {
+        "now": 1,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_CORR_ERR": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_UR_DETECTED": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_NONFATAL": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_FATAL": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGCOMMAND_MEM_EN": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGMSGRECEIVED": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNRDSTRDY(in)": {
+        "now": 1,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTERRDROP": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      }
+    },
+    "current_only": {
+      "TRNTBUFAV[0]": 0,
+      "TRNTBUFAV[1]": 1,
+      "TRNTBUFAV[2]": 1,
+      "TRNTBUFAV[3]": 1,
+      "TRNTBUFAV[4]": 1,
+      "TRNTBUFAV[5]": 0,
+      "TRNTDSTRDY[1]": 1,
+      "PLTRANSMITHOTRST": 0,
+      "CFGMGMTRDWRDONEN": 1
+    },
+    "tx_buffers_available_now": 30
+  },
+  {
+    "system_ms": 20614,
+    "phy_link_up": true,
+    "perst_n": true,
+    "signals": {
+      "RX_STP_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "RX_STP_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_SDP_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_SDP_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_END_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_END_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTCFGREQ": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TRNRSRCRDY": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_STP_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_STP_hi": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_SDP_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TX_SDP_hi": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_END_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_END_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTSRCRDY(in)": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TRNLNKUP": {
+        "now": 1,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_CORR_ERR": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_UR_DETECTED": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_NONFATAL": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_FATAL": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGCOMMAND_MEM_EN": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGMSGRECEIVED": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNRDSTRDY(in)": {
+        "now": 1,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTERRDROP": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      }
+    },
+    "current_only": {
+      "TRNTBUFAV[0]": 0,
+      "TRNTBUFAV[1]": 1,
+      "TRNTBUFAV[2]": 1,
+      "TRNTBUFAV[3]": 1,
+      "TRNTBUFAV[4]": 1,
+      "TRNTBUFAV[5]": 0,
+      "TRNTDSTRDY[1]": 1,
+      "PLTRANSMITHOTRST": 0,
+      "CFGMGMTRDWRDONEN": 1
+    },
+    "tx_buffers_available_now": 30
+  },
+  {
+    "system_ms": 20680,
+    "phy_link_up": true,
+    "perst_n": true,
+    "signals": {
+      "RX_STP_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "RX_STP_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_SDP_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_SDP_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_END_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_END_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTCFGREQ": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TRNRSRCRDY": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_STP_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_STP_hi": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_SDP_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TX_SDP_hi": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_END_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_END_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTSRCRDY(in)": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TRNLNKUP": {
+        "now": 1,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_CORR_ERR": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_UR_DETECTED": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_NONFATAL": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_FATAL": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGCOMMAND_MEM_EN": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGMSGRECEIVED": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNRDSTRDY(in)": {
+        "now": 1,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTERRDROP": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      }
+    },
+    "current_only": {
+      "TRNTBUFAV[0]": 0,
+      "TRNTBUFAV[1]": 1,
+      "TRNTBUFAV[2]": 1,
+      "TRNTBUFAV[3]": 1,
+      "TRNTBUFAV[4]": 1,
+      "TRNTBUFAV[5]": 0,
+      "TRNTDSTRDY[1]": 1,
+      "PLTRANSMITHOTRST": 0,
+      "CFGMGMTRDWRDONEN": 1
+    },
+    "tx_buffers_available_now": 30
+  },
+  {
+    "system_ms": 20738,
+    "phy_link_up": true,
+    "perst_n": true,
+    "signals": {
+      "RX_STP_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "RX_STP_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_SDP_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_SDP_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_END_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_END_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTCFGREQ": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TRNRSRCRDY": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_STP_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_STP_hi": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_SDP_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TX_SDP_hi": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_END_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_END_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTSRCRDY(in)": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TRNLNKUP": {
+        "now": 1,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_CORR_ERR": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_UR_DETECTED": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_NONFATAL": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_FATAL": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGCOMMAND_MEM_EN": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGMSGRECEIVED": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNRDSTRDY(in)": {
+        "now": 1,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTERRDROP": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      }
+    },
+    "current_only": {
+      "TRNTBUFAV[0]": 0,
+      "TRNTBUFAV[1]": 1,
+      "TRNTBUFAV[2]": 1,
+      "TRNTBUFAV[3]": 1,
+      "TRNTBUFAV[4]": 1,
+      "TRNTBUFAV[5]": 0,
+      "TRNTDSTRDY[1]": 1,
+      "PLTRANSMITHOTRST": 0,
+      "CFGMGMTRDWRDONEN": 1
+    },
+    "tx_buffers_available_now": 30
+  },
+  {
+    "system_ms": 20805,
+    "phy_link_up": true,
+    "perst_n": true,
+    "signals": {
+      "RX_STP_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "RX_STP_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_SDP_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_SDP_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_END_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_END_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTCFGREQ": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TRNRSRCRDY": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_STP_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_STP_hi": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_SDP_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TX_SDP_hi": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_END_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_END_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTSRCRDY(in)": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TRNLNKUP": {
+        "now": 1,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_CORR_ERR": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_UR_DETECTED": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_NONFATAL": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_FATAL": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGCOMMAND_MEM_EN": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGMSGRECEIVED": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNRDSTRDY(in)": {
+        "now": 1,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTERRDROP": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      }
+    },
+    "current_only": {
+      "TRNTBUFAV[0]": 0,
+      "TRNTBUFAV[1]": 1,
+      "TRNTBUFAV[2]": 1,
+      "TRNTBUFAV[3]": 1,
+      "TRNTBUFAV[4]": 1,
+      "TRNTBUFAV[5]": 0,
+      "TRNTDSTRDY[1]": 1,
+      "PLTRANSMITHOTRST": 0,
+      "CFGMGMTRDWRDONEN": 1
+    },
+    "tx_buffers_available_now": 30
+  },
+  {
+    "system_ms": 20871,
+    "phy_link_up": true,
+    "perst_n": true,
+    "signals": {
+      "RX_STP_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "RX_STP_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_SDP_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_SDP_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_END_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_END_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTCFGREQ": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TRNRSRCRDY": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_STP_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_STP_hi": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_SDP_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TX_SDP_hi": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_END_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_END_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTSRCRDY(in)": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TRNLNKUP": {
+        "now": 1,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_CORR_ERR": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_UR_DETECTED": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_NONFATAL": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_FATAL": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGCOMMAND_MEM_EN": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGMSGRECEIVED": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNRDSTRDY(in)": {
+        "now": 1,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTERRDROP": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      }
+    },
+    "current_only": {
+      "TRNTBUFAV[0]": 0,
+      "TRNTBUFAV[1]": 1,
+      "TRNTBUFAV[2]": 1,
+      "TRNTBUFAV[3]": 1,
+      "TRNTBUFAV[4]": 1,
+      "TRNTBUFAV[5]": 0,
+      "TRNTDSTRDY[1]": 1,
+      "PLTRANSMITHOTRST": 0,
+      "CFGMGMTRDWRDONEN": 1
+    },
+    "tx_buffers_available_now": 30
+  },
+  {
+    "system_ms": 20929,
+    "phy_link_up": true,
+    "perst_n": true,
+    "signals": {
+      "RX_STP_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "RX_STP_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_SDP_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_SDP_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_END_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_END_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTCFGREQ": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TRNRSRCRDY": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_STP_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_STP_hi": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_SDP_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TX_SDP_hi": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_END_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_END_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTSRCRDY(in)": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TRNLNKUP": {
+        "now": 1,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_CORR_ERR": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_UR_DETECTED": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_NONFATAL": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_FATAL": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGCOMMAND_MEM_EN": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGMSGRECEIVED": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNRDSTRDY(in)": {
+        "now": 1,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTERRDROP": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      }
+    },
+    "current_only": {
+      "TRNTBUFAV[0]": 0,
+      "TRNTBUFAV[1]": 1,
+      "TRNTBUFAV[2]": 1,
+      "TRNTBUFAV[3]": 1,
+      "TRNTBUFAV[4]": 1,
+      "TRNTBUFAV[5]": 0,
+      "TRNTDSTRDY[1]": 1,
+      "PLTRANSMITHOTRST": 0,
+      "CFGMGMTRDWRDONEN": 1
+    },
+    "tx_buffers_available_now": 30
+  },
+  {
+    "system_ms": 20997,
+    "phy_link_up": true,
+    "perst_n": true,
+    "signals": {
+      "RX_STP_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "RX_STP_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_SDP_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_SDP_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_END_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_END_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTCFGREQ": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TRNRSRCRDY": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_STP_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_STP_hi": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_SDP_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TX_SDP_hi": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_END_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_END_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTSRCRDY(in)": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TRNLNKUP": {
+        "now": 1,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_CORR_ERR": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_UR_DETECTED": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_NONFATAL": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_FATAL": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGCOMMAND_MEM_EN": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGMSGRECEIVED": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNRDSTRDY(in)": {
+        "now": 1,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTERRDROP": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      }
+    },
+    "current_only": {
+      "TRNTBUFAV[0]": 0,
+      "TRNTBUFAV[1]": 1,
+      "TRNTBUFAV[2]": 1,
+      "TRNTBUFAV[3]": 1,
+      "TRNTBUFAV[4]": 1,
+      "TRNTBUFAV[5]": 0,
+      "TRNTDSTRDY[1]": 1,
+      "PLTRANSMITHOTRST": 0,
+      "CFGMGMTRDWRDONEN": 1
+    },
+    "tx_buffers_available_now": 30
+  },
+  {
+    "system_ms": 21055,
+    "phy_link_up": true,
+    "perst_n": true,
+    "signals": {
+      "RX_STP_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "RX_STP_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_SDP_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_SDP_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_END_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_END_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTCFGREQ": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TRNRSRCRDY": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_STP_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_STP_hi": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_SDP_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TX_SDP_hi": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_END_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_END_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTSRCRDY(in)": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TRNLNKUP": {
+        "now": 1,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_CORR_ERR": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_UR_DETECTED": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_NONFATAL": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_FATAL": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGCOMMAND_MEM_EN": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGMSGRECEIVED": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNRDSTRDY(in)": {
+        "now": 1,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTERRDROP": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      }
+    },
+    "current_only": {
+      "TRNTBUFAV[0]": 0,
+      "TRNTBUFAV[1]": 1,
+      "TRNTBUFAV[2]": 1,
+      "TRNTBUFAV[3]": 1,
+      "TRNTBUFAV[4]": 1,
+      "TRNTBUFAV[5]": 0,
+      "TRNTDSTRDY[1]": 1,
+      "PLTRANSMITHOTRST": 0,
+      "CFGMGMTRDWRDONEN": 1
+    },
+    "tx_buffers_available_now": 30
+  },
+  {
+    "system_ms": 21122,
+    "phy_link_up": true,
+    "perst_n": true,
+    "signals": {
+      "RX_STP_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "RX_STP_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_SDP_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_SDP_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_END_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_END_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTCFGREQ": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TRNRSRCRDY": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_STP_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_STP_hi": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_SDP_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TX_SDP_hi": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_END_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_END_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTSRCRDY(in)": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TRNLNKUP": {
+        "now": 1,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_CORR_ERR": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_UR_DETECTED": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_NONFATAL": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_FATAL": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGCOMMAND_MEM_EN": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGMSGRECEIVED": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNRDSTRDY(in)": {
+        "now": 1,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTERRDROP": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      }
+    },
+    "current_only": {
+      "TRNTBUFAV[0]": 0,
+      "TRNTBUFAV[1]": 1,
+      "TRNTBUFAV[2]": 1,
+      "TRNTBUFAV[3]": 1,
+      "TRNTBUFAV[4]": 1,
+      "TRNTBUFAV[5]": 0,
+      "TRNTDSTRDY[1]": 1,
+      "PLTRANSMITHOTRST": 0,
+      "CFGMGMTRDWRDONEN": 1
+    },
+    "tx_buffers_available_now": 30
+  },
+  {
+    "system_ms": 21181,
+    "phy_link_up": true,
+    "perst_n": true,
+    "signals": {
+      "RX_STP_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "RX_STP_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_SDP_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_SDP_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_END_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "RX_END_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTCFGREQ": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TRNRSRCRDY": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_STP_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_STP_hi": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_SDP_lo": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TX_SDP_hi": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_END_lo": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TX_END_hi": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTSRCRDY(in)": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "TRNLNKUP": {
+        "now": 1,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_CORR_ERR": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_UR_DETECTED": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_NONFATAL": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGDEVSTATUS_FATAL": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGCOMMAND_MEM_EN": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      },
+      "CFGMSGRECEIVED": {
+        "now": 0,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNRDSTRDY(in)": {
+        "now": 1,
+        "ever_high": 1,
+        "ever_low": 1
+      },
+      "TRNTERRDROP": {
+        "now": 0,
+        "ever_high": 0,
+        "ever_low": 1
+      }
+    },
+    "current_only": {
+      "TRNTBUFAV[0]": 0,
+      "TRNTBUFAV[1]": 1,
+      "TRNTBUFAV[2]": 1,
+      "TRNTBUFAV[3]": 1,
+      "TRNTBUFAV[4]": 1,
+      "TRNTBUFAV[5]": 0,
+      "TRNTDSTRDY[1]": 1,
+      "PLTRANSMITHOTRST": 0,
+      "CFGMGMTRDWRDONEN": 1
+    },
+    "tx_buffers_available_now": 30
+  }
+]

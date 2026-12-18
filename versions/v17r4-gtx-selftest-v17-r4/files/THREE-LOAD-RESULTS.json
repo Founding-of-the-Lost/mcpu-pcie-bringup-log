@@ -1,0 +1,81 @@
+{
+  "pass": true,
+  "independent_load_trials": 3,
+  "valid_records": 36,
+  "invalid_records": 0,
+  "scope": "Three independent internal PCS-loopback PRBS7 tests on GT_X0Y4;12 snapshots/trial, not36 separate tests or external link proof",
+  "trials": [
+    {
+      "trial": 1,
+      "last_frame": {
+        "raw_hex": "0280000100000000007ffff10000000000800000003f000013a801114d435042",
+        "system_ms": 5032,
+        "mmcm_lock": true,
+        "cpll_lock": true,
+        "tx_reset_done": true,
+        "rx_reset_done": true,
+        "finished": true,
+        "ready": true,
+        "forcing_error": false,
+        "prbs_error_current": false,
+        "lock_lost_during_test": false,
+        "clean_cycles": 8388608,
+        "clean_errors": 0,
+        "injected_errors": 8388593,
+        "final_clean_errors": 0,
+        "total_test_cycles": 41943041,
+        "internal_prbs_pass": true
+      },
+      "started_utc": "2026-11-06T17:49:24.4023429Z",
+      "restored_v16": true
+    },
+    {
+      "trial": 2,
+      "last_frame": {
+        "raw_hex": "0280000100000000007ffff10000000000800000003f0000144d01114d435042",
+        "system_ms": 5197,
+        "mmcm_lock": true,
+        "cpll_lock": true,
+        "tx_reset_done": true,
+        "rx_reset_done": true,
+        "finished": true,
+        "ready": true,
+        "forcing_error": false,
+        "prbs_error_current": false,
+        "lock_lost_during_test": false,
+        "clean_cycles": 8388608,
+        "clean_errors": 0,
+        "injected_errors": 8388593,
+        "final_clean_errors": 0,
+        "total_test_cycles": 41943041,
+        "internal_prbs_pass": true
+      },
+      "started_utc": "2026-11-06T17:52:48.5075336Z",
+      "restored_v16": true
+    },
+    {
+      "trial": 3,
+      "last_frame": {
+        "raw_hex": "0280000100000000007ffff10000000000800000003f000013f101114d435042",
+        "system_ms": 5105,
+        "mmcm_lock": true,
+        "cpll_lock": true,
+        "tx_reset_done": true,
+        "rx_reset_done": true,
+        "finished": true,
+        "ready": true,
+        "forcing_error": false,
+        "prbs_error_current": false,
+        "lock_lost_during_test": false,
+        "clean_cycles": 8388608,
+        "clean_errors": 0,
+        "injected_errors": 8388593,
+        "final_clean_errors": 0,
+        "total_test_cycles": 41943041,
+        "internal_prbs_pass": true
+      },
+      "started_utc": "2026-11-06T17:54:59.8260291Z",
+      "restored_v16": true
+    }
+  ]
+}

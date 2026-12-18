@@ -1,0 +1,1749 @@
+{
+  "pass": true,
+  "created_utc": "2026-11-04T04:16:55.494053+00:00",
+  "scope": "Source parameter and constant-route checks plus reverse decode of candidate serialized bits using the same installed XRay database; no hardware access.",
+  "candidate_sha256": "b1699ac77ccb2aa3a4077ae21c15a8f2068f01b20f2093252d28bad5acb23059",
+  "input_manifest": {
+    "scope": "Frozen audit inputs; independent of output JSON",
+    "files": [
+      {
+        "path": "/opt/mcpu-pcie-oob-free50-v12/artifacts/endpoint-input.json",
+        "sha256": "9cba91a8b047d2b531310e1bec8ba4153f75e782f10ad848d17bfffc2a101640"
+      },
+      {
+        "path": "/opt/mcpu-pcie-oob-free50-v12/routes/seed-2/routed.json",
+        "sha256": "249e0edbeac7d78664d3fb4e2ec5b284083f4616dc679d18a86e182c56ec0048"
+      },
+      {
+        "path": "/opt/mcpu-pcie-oob-free50-v12/routes/seed-2/endpoint.fasm",
+        "sha256": "fd62901efa80a1650f925e9b018cedfbf893b23045c9bfb4b2ce910374abce62"
+      },
+      {
+        "path": "/opt/mcpu-pcie-oob-free50-v12/routes/seed-2/assembly/endpoint.bits",
+        "sha256": "7a6e0e14a90c6a0f839e27a96bb3b67321e94682def07b92e8ec2732624ac796"
+      },
+      {
+        "path": "/opt/mcpu-pcie-oob-free50-v12/routes/seed-2/assembly/mcpu-pcie-oob-free50-v12.bit",
+        "sha256": "b1699ac77ccb2aa3a4077ae21c15a8f2068f01b20f2093252d28bad5acb23059"
+      },
+      {
+        "path": "/opt/mcpu-toolchain-source/prjxray-db/kintex7/xc7k325t/tilegrid.json",
+        "sha256": "9597e6f28ee5de7ab8f07c8f81414e49dd63c6012b95c717384a0c4e34231268"
+      },
+      {
+        "path": "/opt/mcpu-toolchain-source/prjxray-db/kintex7/segbits_gtx_channel_3.db",
+        "sha256": "a68cd9654b21f929415d01c8aa00536df87f645bc2d6763f0ee493cfde35376e"
+      },
+      {
+        "path": "/opt/mcpu-toolchain-source/prjxray-db/kintex7/segbits_gtx_common.db",
+        "sha256": "755c7fa349e766f5bcd7dbe381c62df387fe97bf53bf259f2a5370020eaee060"
+      },
+      {
+        "path": "/opt/mcpu-toolchain-source/prjxray-db/kintex7/segbits_int_r.db",
+        "sha256": "9f2d01567f140ab0d6cc520758d84c5924d08bedc86f33ae6fa135332e2dc6c3"
+      },
+      {
+        "path": "/opt/mcpu-toolchain-source/prjxray-db/kintex7/ppips_int_r.db",
+        "sha256": "18ea0d644be40e6396e97acbe0b0c854ebf75292e5dcf5ca7c9be48c614ec371"
+      }
+    ]
+  },
+  "channel_numeric_fields": [
+    {
+      "name": "ALIGN_COMMA_ENABLE",
+      "requested": "0x3ff",
+      "encoded": "0x3ff",
+      "decoded": "0x3ff",
+      "encoded_width": 10,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "ALIGN_COMMA_WORD",
+      "requested": "0x1",
+      "encoded": "0x1",
+      "decoded": "0x1",
+      "encoded_width": 3,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "ALIGN_MCOMMA_VALUE",
+      "requested": "0x283",
+      "encoded": "0x283",
+      "decoded": "0x283",
+      "encoded_width": 10,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "ALIGN_PCOMMA_VALUE",
+      "requested": "0x17c",
+      "encoded": "0x17c",
+      "decoded": "0x17c",
+      "encoded_width": 10,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "CHAN_BOND_MAX_SKEW",
+      "requested": "0x7",
+      "encoded": "0x7",
+      "decoded": "0x7",
+      "encoded_width": 4,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "CHAN_BOND_SEQ_1_ENABLE",
+      "requested": "0xf",
+      "encoded": "0xf",
+      "decoded": "0xf",
+      "encoded_width": 4,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "CHAN_BOND_SEQ_1_1",
+      "requested": "0x4a",
+      "encoded": "0x4a",
+      "decoded": "0x4a",
+      "encoded_width": 10,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "CHAN_BOND_SEQ_1_2",
+      "requested": "0x4a",
+      "encoded": "0x4a",
+      "decoded": "0x4a",
+      "encoded_width": 10,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "CHAN_BOND_SEQ_1_3",
+      "requested": "0x4a",
+      "encoded": "0x4a",
+      "decoded": "0x4a",
+      "encoded_width": 10,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "CHAN_BOND_SEQ_1_4",
+      "requested": "0x1bc",
+      "encoded": "0x1bc",
+      "decoded": "0x1bc",
+      "encoded_width": 10,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "CHAN_BOND_SEQ_2_ENABLE",
+      "requested": "0xf",
+      "encoded": "0xf",
+      "decoded": "0xf",
+      "encoded_width": 4,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "CHAN_BOND_SEQ_2_1",
+      "requested": "0x45",
+      "encoded": "0x45",
+      "decoded": "0x45",
+      "encoded_width": 10,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "CHAN_BOND_SEQ_2_2",
+      "requested": "0x45",
+      "encoded": "0x45",
+      "decoded": "0x45",
+      "encoded_width": 10,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "CHAN_BOND_SEQ_2_3",
+      "requested": "0x45",
+      "encoded": "0x45",
+      "decoded": "0x45",
+      "encoded_width": 10,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "CHAN_BOND_SEQ_2_4",
+      "requested": "0x1bc",
+      "encoded": "0x1bc",
+      "decoded": "0x1bc",
+      "encoded_width": 10,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "CHAN_BOND_SEQ_LEN",
+      "requested": "0x4",
+      "encoded": "0x3",
+      "decoded": "0x3",
+      "encoded_width": 2,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "CLK_COR_MAX_LAT",
+      "requested": "0xf",
+      "encoded": "0xf",
+      "decoded": "0xf",
+      "encoded_width": 6,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "CLK_COR_MIN_LAT",
+      "requested": "0xd",
+      "encoded": "0xd",
+      "decoded": "0xd",
+      "encoded_width": 6,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "CLK_COR_REPEAT_WAIT",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 5,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "CLK_COR_SEQ_1_ENABLE",
+      "requested": "0xf",
+      "encoded": "0xf",
+      "decoded": "0xf",
+      "encoded_width": 4,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "CLK_COR_SEQ_1_1",
+      "requested": "0x11c",
+      "encoded": "0x11c",
+      "decoded": "0x11c",
+      "encoded_width": 10,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "CLK_COR_SEQ_1_2",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 10,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "CLK_COR_SEQ_1_3",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 10,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "CLK_COR_SEQ_1_4",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 10,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "CLK_COR_SEQ_2_ENABLE",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 4,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "CLK_COR_SEQ_2_1",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 10,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "CLK_COR_SEQ_2_2",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 10,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "CLK_COR_SEQ_2_3",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 10,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "CLK_COR_SEQ_2_4",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 10,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "CLK_COR_SEQ_LEN",
+      "requested": "0x1",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 2,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "CPLL_CFG",
+      "requested": "0xa407cc",
+      "encoded": "0xa407cc",
+      "decoded": "0xa407cc",
+      "encoded_width": 24,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "CPLL_FBDIV",
+      "requested": "0x5",
+      "encoded": "0x3",
+      "decoded": "0x3",
+      "encoded_width": 5,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "CPLL_INIT_CFG",
+      "requested": "0x1e",
+      "encoded": "0x1e",
+      "decoded": "0x1e",
+      "encoded_width": 5,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "CPLL_LOCK_CFG",
+      "requested": "0x1e8",
+      "encoded": "0x1e8",
+      "decoded": "0x1e8",
+      "encoded_width": 9,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "CPLL_REFCLK_DIV",
+      "requested": "0x1",
+      "encoded": "0x10",
+      "decoded": "0x10",
+      "encoded_width": 5,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "DMONITOR_CFG",
+      "requested": "0xb01",
+      "encoded": "0xb01",
+      "decoded": "0xb01",
+      "encoded_width": 24,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "ES_CONTROL",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 6,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "ES_PMA_CFG",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 10,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "ES_PRESCALE",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 5,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "ES_QUAL_MASK",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 80,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "ES_QUALIFIER",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 80,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "ES_SDATA_MASK",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 80,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "ES_VERT_OFFSET",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 9,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "ES_HORZ_OFFSET",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 12,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "FTS_DESKEW_SEQ_ENABLE",
+      "requested": "0xf",
+      "encoded": "0xf",
+      "decoded": "0xf",
+      "encoded_width": 4,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "FTS_LANE_DESKEW_CFG",
+      "requested": "0xf",
+      "encoded": "0xf",
+      "decoded": "0xf",
+      "encoded_width": 4,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "GEARBOX_MODE",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 3,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "OUTREFCLK_SEL_INV",
+      "requested": "0x3",
+      "encoded": "0x3",
+      "decoded": "0x3",
+      "encoded_width": 2,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "PCS_RSVD_ATTR",
+      "requested": "0x1cf",
+      "encoded": "0x1cf",
+      "decoded": "0x1cf",
+      "encoded_width": 48,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "PD_TRANS_TIME_FROM_P2",
+      "requested": "0x3c",
+      "encoded": "0x3c",
+      "decoded": "0x3c",
+      "encoded_width": 12,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "PD_TRANS_TIME_NONE_P2",
+      "requested": "0x9",
+      "encoded": "0x9",
+      "decoded": "0x9",
+      "encoded_width": 8,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "PD_TRANS_TIME_TO_P2",
+      "requested": "0x64",
+      "encoded": "0x64",
+      "decoded": "0x64",
+      "encoded_width": 8,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "PMA_RSV",
+      "requested": "0x18480",
+      "encoded": "0x18480",
+      "decoded": "0x18480",
+      "encoded_width": 32,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "PMA_RSV2",
+      "requested": "0x2050",
+      "encoded": "0x2050",
+      "decoded": "0x2050",
+      "encoded_width": 16,
+      "unmapped_zero_bits": [
+        15
+      ],
+      "pass": true
+    },
+    {
+      "name": "PMA_RSV3",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 2,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "PMA_RSV4",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 4,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RX_BIAS_CFG",
+      "requested": "0x4",
+      "encoded": "0x4",
+      "decoded": "0x4",
+      "encoded_width": 12,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RX_BUFFER_CFG",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 6,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RX_CM_SEL",
+      "requested": "0x3",
+      "encoded": "0x3",
+      "decoded": "0x3",
+      "encoded_width": 2,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RX_CM_TRIM",
+      "requested": "0x2",
+      "encoded": "0x2",
+      "decoded": "0x2",
+      "encoded_width": 3,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RX_DATA_WIDTH",
+      "requested": "0x14",
+      "encoded": "0x3",
+      "decoded": "0x3",
+      "encoded_width": 3,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RX_DDI_SEL",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 6,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RX_DEBUG_CFG",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 11,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RX_DFE_GAIN_CFG",
+      "requested": "0x20fea",
+      "encoded": "0x20fea",
+      "decoded": "0x20fea",
+      "encoded_width": 18,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RX_DFE_H2_CFG",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 12,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RX_DFE_H3_CFG",
+      "requested": "0x40",
+      "encoded": "0x40",
+      "decoded": "0x40",
+      "encoded_width": 12,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RX_DFE_H4_CFG",
+      "requested": "0xf0",
+      "encoded": "0xf0",
+      "decoded": "0xf0",
+      "encoded_width": 11,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RX_DFE_H5_CFG",
+      "requested": "0xe0",
+      "encoded": "0xe0",
+      "decoded": "0xe0",
+      "encoded_width": 11,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RX_DFE_KL_CFG",
+      "requested": "0xfe",
+      "encoded": "0xfe",
+      "decoded": "0xfe",
+      "encoded_width": 13,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RX_DFE_KL_CFG2",
+      "requested": "0x3290d86c",
+      "encoded": "0x3290d86c",
+      "decoded": "0x3290d86c",
+      "encoded_width": 32,
+      "unmapped_zero_bits": [
+        31
+      ],
+      "pass": true
+    },
+    {
+      "name": "RX_DFE_LPM_CFG",
+      "requested": "0x954",
+      "encoded": "0x954",
+      "decoded": "0x954",
+      "encoded_width": 12,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RX_DFE_UT_CFG",
+      "requested": "0x11e00",
+      "encoded": "0x11e00",
+      "decoded": "0x11e00",
+      "encoded_width": 17,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RX_DFE_VP_CFG",
+      "requested": "0x3f03",
+      "encoded": "0x3f03",
+      "decoded": "0x3f03",
+      "encoded_width": 17,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RX_DFE_XYD_CFG",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 13,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RX_OS_CFG",
+      "requested": "0x80",
+      "encoded": "0x80",
+      "decoded": "0x80",
+      "encoded_width": 13,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RX_SIG_VALID_DLY",
+      "requested": "0x4",
+      "encoded": "0x3",
+      "decoded": "0x3",
+      "encoded_width": 5,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RX_CLK25_DIV",
+      "requested": "0x4",
+      "encoded": "0x3",
+      "decoded": "0x3",
+      "encoded_width": 5,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RXBUF_EIDLE_HI_CNT",
+      "requested": "0x4",
+      "encoded": "0x4",
+      "decoded": "0x4",
+      "encoded_width": 4,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RXBUF_EIDLE_LO_CNT",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 4,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RXBUF_THRESH_OVFLW",
+      "requested": "0x3d",
+      "encoded": "0x3d",
+      "decoded": "0x3d",
+      "encoded_width": 6,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RXBUF_THRESH_UNDFLW",
+      "requested": "0x4",
+      "encoded": "0x4",
+      "decoded": "0x4",
+      "encoded_width": 6,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RXBUFRESET_TIME",
+      "requested": "0x1",
+      "encoded": "0x1",
+      "decoded": "0x1",
+      "encoded_width": 5,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RXCDR_CFG",
+      "requested": "0x3000023ff10200020",
+      "encoded": "0x3000023ff10200020",
+      "decoded": "0x3000023ff10200020",
+      "encoded_width": 72,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RXCDR_LOCK_CFG",
+      "requested": "0x15",
+      "encoded": "0x15",
+      "decoded": "0x15",
+      "encoded_width": 6,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RXCDRFREQRESET_TIME",
+      "requested": "0x1",
+      "encoded": "0x1",
+      "decoded": "0x1",
+      "encoded_width": 5,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RXCDRPHRESET_TIME",
+      "requested": "0x1",
+      "encoded": "0x1",
+      "decoded": "0x1",
+      "encoded_width": 5,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RXDFELPMRESET_TIME",
+      "requested": "0xf",
+      "encoded": "0xf",
+      "decoded": "0xf",
+      "encoded_width": 7,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RXDLY_CFG",
+      "requested": "0x1f",
+      "encoded": "0x1f",
+      "decoded": "0x1f",
+      "encoded_width": 16,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RXDLY_LCFG",
+      "requested": "0x30",
+      "encoded": "0x30",
+      "decoded": "0x30",
+      "encoded_width": 9,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RXDLY_TAP_CFG",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 16,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RXISCANRESET_TIME",
+      "requested": "0x1",
+      "encoded": "0x1",
+      "decoded": "0x1",
+      "encoded_width": 5,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RXLPM_HF_CFG",
+      "requested": "0xf0",
+      "encoded": "0xf0",
+      "decoded": "0xf0",
+      "encoded_width": 14,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RXLPM_LF_CFG",
+      "requested": "0xf0",
+      "encoded": "0xf0",
+      "decoded": "0xf0",
+      "encoded_width": 14,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RXOOB_CFG",
+      "requested": "0x6",
+      "encoded": "0x6",
+      "decoded": "0x6",
+      "encoded_width": 7,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RXOUT_DIV",
+      "requested": "0x2",
+      "encoded": "0x1",
+      "decoded": "0x1",
+      "encoded_width": 2,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RXPCSRESET_TIME",
+      "requested": "0x1",
+      "encoded": "0x1",
+      "decoded": "0x1",
+      "encoded_width": 5,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RXPH_CFG",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 24,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RXPH_MONITOR_SEL",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 5,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RXPHDLY_CFG",
+      "requested": "0x4020",
+      "encoded": "0x4020",
+      "decoded": "0x4020",
+      "encoded_width": 24,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RXPMARESET_TIME",
+      "requested": "0x3",
+      "encoded": "0x3",
+      "decoded": "0x3",
+      "encoded_width": 5,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "RXSLIDE_AUTO_WAIT",
+      "requested": "0x7",
+      "encoded": "0x7",
+      "decoded": "0x7",
+      "encoded_width": 4,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "SAS_MAX_COM",
+      "requested": "0x40",
+      "encoded": "0x40",
+      "decoded": "0x40",
+      "encoded_width": 7,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "SAS_MIN_COM",
+      "requested": "0x24",
+      "encoded": "0x24",
+      "decoded": "0x24",
+      "encoded_width": 6,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "SATA_BURST_SEQ_LEN",
+      "requested": "0xf",
+      "encoded": "0xf",
+      "decoded": "0xf",
+      "encoded_width": 4,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "SATA_BURST_VAL",
+      "requested": "0x4",
+      "encoded": "0x4",
+      "decoded": "0x4",
+      "encoded_width": 3,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "SATA_EIDLE_VAL",
+      "requested": "0x4",
+      "encoded": "0x4",
+      "decoded": "0x4",
+      "encoded_width": 3,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "SATA_MAX_BURST",
+      "requested": "0x8",
+      "encoded": "0x8",
+      "decoded": "0x8",
+      "encoded_width": 6,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "SATA_MAX_INIT",
+      "requested": "0x15",
+      "encoded": "0x15",
+      "decoded": "0x15",
+      "encoded_width": 6,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "SATA_MAX_WAKE",
+      "requested": "0x7",
+      "encoded": "0x7",
+      "decoded": "0x7",
+      "encoded_width": 6,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "SATA_MIN_BURST",
+      "requested": "0x4",
+      "encoded": "0x4",
+      "decoded": "0x4",
+      "encoded_width": 6,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "SATA_MIN_INIT",
+      "requested": "0xc",
+      "encoded": "0xc",
+      "decoded": "0xc",
+      "encoded_width": 6,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "SATA_MIN_WAKE",
+      "requested": "0x4",
+      "encoded": "0x4",
+      "decoded": "0x4",
+      "encoded_width": 6,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "TERM_RCAL_CFG",
+      "requested": "0x10",
+      "encoded": "0x10",
+      "decoded": "0x10",
+      "encoded_width": 5,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "TRANS_TIME_RATE",
+      "requested": "0xe",
+      "encoded": "0xe",
+      "decoded": "0xe",
+      "encoded_width": 8,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "TST_RSV",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 32,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "TX_DATA_WIDTH",
+      "requested": "0x14",
+      "encoded": "0x3",
+      "decoded": "0x3",
+      "encoded_width": 3,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "TX_EIDLE_ASSERT_DELAY",
+      "requested": "0x2",
+      "encoded": "0x2",
+      "decoded": "0x2",
+      "encoded_width": 3,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "TX_EIDLE_DEASSERT_DELAY",
+      "requested": "0x4",
+      "encoded": "0x4",
+      "decoded": "0x4",
+      "encoded_width": 3,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "TX_MARGIN_FULL_0",
+      "requested": "0x4f",
+      "encoded": "0x4f",
+      "decoded": "0x4f",
+      "encoded_width": 7,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "TX_MARGIN_FULL_1",
+      "requested": "0x4e",
+      "encoded": "0x4e",
+      "decoded": "0x4e",
+      "encoded_width": 7,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "TX_MARGIN_FULL_2",
+      "requested": "0x4d",
+      "encoded": "0x4d",
+      "decoded": "0x4d",
+      "encoded_width": 7,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "TX_MARGIN_FULL_3",
+      "requested": "0x4c",
+      "encoded": "0x4c",
+      "decoded": "0x4c",
+      "encoded_width": 7,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "TX_MARGIN_FULL_4",
+      "requested": "0x43",
+      "encoded": "0x43",
+      "decoded": "0x43",
+      "encoded_width": 7,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "TX_MARGIN_LOW_0",
+      "requested": "0x45",
+      "encoded": "0x45",
+      "decoded": "0x45",
+      "encoded_width": 7,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "TX_MARGIN_LOW_1",
+      "requested": "0x46",
+      "encoded": "0x46",
+      "decoded": "0x46",
+      "encoded_width": 7,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "TX_MARGIN_LOW_2",
+      "requested": "0x43",
+      "encoded": "0x43",
+      "decoded": "0x43",
+      "encoded_width": 7,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "TX_MARGIN_LOW_3",
+      "requested": "0x42",
+      "encoded": "0x42",
+      "decoded": "0x42",
+      "encoded_width": 7,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "TX_MARGIN_LOW_4",
+      "requested": "0x40",
+      "encoded": "0x40",
+      "decoded": "0x40",
+      "encoded_width": 7,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "TX_RXDETECT_CFG",
+      "requested": "0x64",
+      "encoded": "0x64",
+      "decoded": "0x64",
+      "encoded_width": 14,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "TX_RXDETECT_REF",
+      "requested": "0x3",
+      "encoded": "0x3",
+      "decoded": "0x3",
+      "encoded_width": 3,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "TX_CLK25_DIV",
+      "requested": "0x4",
+      "encoded": "0x3",
+      "decoded": "0x3",
+      "encoded_width": 5,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "TX_DEEMPH0",
+      "requested": "0x14",
+      "encoded": "0x14",
+      "decoded": "0x14",
+      "encoded_width": 6,
+      "unmapped_zero_bits": [
+        5
+      ],
+      "pass": true
+    },
+    {
+      "name": "TX_DEEMPH1",
+      "requested": "0xb",
+      "encoded": "0xb",
+      "decoded": "0xb",
+      "encoded_width": 6,
+      "unmapped_zero_bits": [
+        5
+      ],
+      "pass": true
+    },
+    {
+      "name": "TXDLY_CFG",
+      "requested": "0x1f",
+      "encoded": "0x1f",
+      "decoded": "0x1f",
+      "encoded_width": 16,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "TXDLY_LCFG",
+      "requested": "0x30",
+      "encoded": "0x30",
+      "decoded": "0x30",
+      "encoded_width": 9,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "TXDLY_TAP_CFG",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 16,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "TXOUT_DIV",
+      "requested": "0x2",
+      "encoded": "0x1",
+      "decoded": "0x1",
+      "encoded_width": 2,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "TXPCSRESET_TIME",
+      "requested": "0x1",
+      "encoded": "0x1",
+      "decoded": "0x1",
+      "encoded_width": 5,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "TXPH_CFG",
+      "requested": "0x780",
+      "encoded": "0x780",
+      "decoded": "0x780",
+      "encoded_width": 16,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "TXPH_MONITOR_SEL",
+      "requested": "0x0",
+      "encoded": "0x0",
+      "decoded": "0x0",
+      "encoded_width": 5,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "TXPHDLY_CFG",
+      "requested": "0x84020",
+      "encoded": "0x84020",
+      "decoded": "0x84020",
+      "encoded_width": 24,
+      "unmapped_zero_bits": [],
+      "pass": true
+    },
+    {
+      "name": "TXPMARESET_TIME",
+      "requested": "0x3",
+      "encoded": "0x3",
+      "decoded": "0x3",
+      "encoded_width": 5,
+      "unmapped_zero_bits": [],
+      "pass": true
+    }
+  ],
+  "channel_numeric_count": 142,
+  "channel_parameters_not_covered_by_numeric_audit": {
+    "_GTREFCLK1_USED": "1",
+    "UCODEER_CLR": "0",
+    "TX_XCLK_SEL": "TXUSR",
+    "TX_QPI_STATUS_EN": "0",
+    "TX_PREDRIVER_MODE": "0",
+    "TX_MAINCURSOR_SEL": "0",
+    "TX_LOOPBACK_DRIVE_HIZ": "FALSE",
+    "TX_INT_DATAWIDTH": "00000000000000000000000000000000",
+    "TX_DRIVE_MODE": "PIPE",
+    "TX_CLKMUX_PD": "1",
+    "TXGEARBOX_EN": "FALSE",
+    "TXBUF_RESET_ON_RATE_CHANGE": "TRUE",
+    "TXBUF_EN": "FALSE",
+    "TERM_RCAL_OVRD": "0",
+    "SIM_VERSION": "3.0",
+    "SIM_TX_EIDLE_DRIVE_LEVEL": "1 ",
+    "SIM_RESET_SPEEDUP": "FALSE",
+    "SIM_RECEIVER_DETECT_PASS": "TRUE",
+    "SIM_CPLLREFCLK_SEL": "010",
+    "SHOW_REALIGN_COMMA": "FALSE",
+    "SATA_CPLL_CFG": "VCO_3000MHZ",
+    "RX_XCLK_SEL": "RXREC",
+    "RX_INT_DATAWIDTH": "00000000000000000000000000000000",
+    "RX_DISPERR_SEQ_MATCH": "TRUE",
+    "RX_DFE_LPM_HOLD_DURING_EIDLE": "1",
+    "RX_DEFER_RESET_BUF_EN": "TRUE",
+    "ES_EYE_SCAN_EN": "FALSE",
+    "ES_ERRDET_EN": "FALSE",
+    "DEC_VALID_COMMA_ONLY": "FALSE",
+    "DEC_PCOMMA_DETECT": "TRUE",
+    "DEC_MCOMMA_DETECT": "TRUE",
+    "CPLL_FBDIV_45": "00000000000000000000000000000101",
+    "CLK_COR_SEQ_2_USE": "FALSE",
+    "CHAN_BOND_KEEP_ALIGN": "TRUE",
+    "CBCC_DATA_SOURCE_SEL": "DECODED",
+    "ALIGN_PCOMMA_DET": "TRUE",
+    "ALIGN_MCOMMA_DET": "TRUE",
+    "ALIGN_COMMA_DOUBLE": "FALSE",
+    "CHAN_BOND_SEQ_2_USE": "TRUE",
+    "CLK_CORRECT_USE": "TRUE",
+    "CLK_COR_KEEP_IDLE": "TRUE",
+    "CLK_COR_PRECEDENCE": "TRUE",
+    "FTS_LANE_DESKEW_EN": "TRUE",
+    "IS_CPLLLOCKDETCLK_INVERTED": "00000000000000000000000000000001",
+    "IS_DRPCLK_INVERTED": "0",
+    "IS_GTGREFCLK_INVERTED": "00000000000000000000000000000001",
+    "IS_RXUSRCLK2_INVERTED": "0",
+    "IS_RXUSRCLK_INVERTED": "0",
+    "IS_TXPHDLYTSTCLK_INVERTED": "00000000000000000000000000000001",
+    "IS_TXUSRCLK2_INVERTED": "0",
+    "IS_TXUSRCLK_INVERTED": "0",
+    "PCS_PCIE_EN": "TRUE",
+    "RXBUF_ADDR_MODE": "FULL",
+    "RXBUF_EN": "TRUE",
+    "RXBUF_RESET_ON_CB_CHANGE": "TRUE",
+    "RXBUF_RESET_ON_COMMAALIGN": "FALSE",
+    "RXBUF_RESET_ON_EIDLE": "TRUE",
+    "RXBUF_RESET_ON_RATE_CHANGE": "TRUE",
+    "RXBUF_THRESH_OVRD": "FALSE",
+    "RXCDR_FR_RESET_ON_EIDLE": "0",
+    "RXCDR_HOLD_DURING_EIDLE": "1",
+    "RXCDR_PH_RESET_ON_EIDLE": "0",
+    "RXGEARBOX_EN": "FALSE",
+    "RXPRBS_ERR_LOOPBACK": "0",
+    "RXSLIDE_MODE": "PMA",
+    "RX_CLKMUX_PD": "1"
+  },
+  "common_fields": [
+    {
+      "name": "BIAS_CFG",
+      "requested": "0x40000001000",
+      "decoded": "0x40000001000",
+      "width": 64,
+      "pass": true
+    },
+    {
+      "name": "COMMON_CFG",
+      "requested": "0x0",
+      "decoded": "0x0",
+      "width": 32,
+      "pass": true
+    }
+  ],
+  "common_parameters_not_covered_by_this_audit": {
+    "_DRPCLK_USED": "00000000000000000000000000000001",
+    "_BOTH_GTREFCLK_USED": "00000000000000000000000000000000",
+    "SIM_VERSION": "3.0",
+    "SIM_RESET_SPEEDUP": "FALSE",
+    "SIM_QPLLREFCLK_SEL": "010",
+    "QPLL_REFCLK_DIV": "00000000000000000000000000000001",
+    "QPLL_INIT_CFG": "000000000000000000000110",
+    "QPLL_FBDIV_RATIO": "1",
+    "_GTREFCLK1_USED": "1",
+    "QPLL_FBDIV_MONITOR_EN": "0",
+    "QPLL_LOCK_CFG": "0010000111101000",
+    "IS_DRPCLK_INVERTED": "0",
+    "QPLL_DMONITOR_SEL": "0",
+    "QPLL_LPF": "1101",
+    "IS_GTGREFCLK_INVERTED": "00000000000000000000000000000001",
+    "QPLL_FBDIV": "0100100000",
+    "IS_QPLLLOCKDETCLK_INVERTED": "00000000000000000000000000000001",
+    "QPLL_CFG": "000011010000000000111000001",
+    "QPLL_CLKOUT_CFG": "0000",
+    "QPLL_COARSE_FREQ_OVRD": "010000",
+    "QPLL_COARSE_FREQ_OVRD_EN": "0",
+    "QPLL_CP": "0000011111",
+    "QPLL_CP_MONITOR_EN": "0"
+  },
+  "constant_paths": [
+    {
+      "site": "GTXE2_CHANNEL_X0Y3",
+      "port": "RXELECIDLEMODE0",
+      "value": 0,
+      "root": "INT_L_X0Y199/GND_WIRE",
+      "path": [
+        "GTX_CHANNEL_3_X219Y202/GTXE2_CHANNEL_RXELECIDLEMODE0->SITEWIRE/GTXE2_CHANNEL_X0Y3/RXELECIDLEMODE0",
+        "GTX_INT_INTERFACE_X89Y199/GTXE2_INT_INTERFACE_IMUX_OUT0->GTX_CHANNEL_3_X219Y202/GTXE2_CHANNEL_RXELECIDLEMODE0",
+        "INT_R_X89Y199/IMUX0->GTX_INT_INTERFACE_X89Y199/GTXE2_INT_INTERFACE_IMUX_OUT0",
+        "INT_R_X89Y199/GFAN0->INT_R_X89Y199/IMUX0",
+        "INT_L_X0Y199/GND_WIRE->INT_R_X89Y199/GFAN0"
+      ],
+      "pass": true
+    },
+    {
+      "site": "GTXE2_CHANNEL_X0Y3",
+      "port": "RXELECIDLEMODE1",
+      "value": 0,
+      "root": "INT_L_X0Y199/GND_WIRE",
+      "path": [
+        "GTX_CHANNEL_3_X219Y202/GTXE2_CHANNEL_RXELECIDLEMODE1->SITEWIRE/GTXE2_CHANNEL_X0Y3/RXELECIDLEMODE1",
+        "GTX_INT_INTERFACE_X89Y199/GTXE2_INT_INTERFACE_IMUX_OUT1->GTX_CHANNEL_3_X219Y202/GTXE2_CHANNEL_RXELECIDLEMODE1",
+        "INT_R_X89Y199/IMUX1->GTX_INT_INTERFACE_X89Y199/GTXE2_INT_INTERFACE_IMUX_OUT1",
+        "INT_R_X89Y199/GFAN0->INT_R_X89Y199/IMUX1",
+        "INT_L_X0Y199/GND_WIRE->INT_R_X89Y199/GFAN0"
+      ],
+      "pass": true
+    },
+    {
+      "site": "GTXE2_CHANNEL_X0Y3",
+      "port": "RXOOBRESET",
+      "value": 0,
+      "root": "INT_L_X0Y199/GND_WIRE",
+      "path": [
+        "GTX_CHANNEL_3_X219Y202/GTXE2_CHANNEL_RXOOBRESET->SITEWIRE/GTXE2_CHANNEL_X0Y3/RXOOBRESET",
+        "INT_R_X89Y199/CTRL1->GTX_CHANNEL_3_X219Y202/GTXE2_CHANNEL_RXOOBRESET",
+        "INT_R_X89Y199/GFAN0->INT_R_X89Y199/CTRL1",
+        "INT_L_X0Y199/GND_WIRE->INT_R_X89Y199/GFAN0"
+      ],
+      "pass": true
+    },
+    {
+      "site": "GTXE2_CHANNEL_X0Y3",
+      "port": "RXLPMEN",
+      "value": 1,
+      "root": "INT_L_X0Y197/VCC_WIRE",
+      "path": [
+        "GTX_CHANNEL_3_X219Y202/GTXE2_CHANNEL_RXLPMEN->SITEWIRE/GTXE2_CHANNEL_X0Y3/RXLPMEN",
+        "GTX_INT_INTERFACE_X89Y197/GTXE2_INT_INTERFACE_IMUX_OUT34->GTX_CHANNEL_3_X219Y202/GTXE2_CHANNEL_RXLPMEN",
+        "INT_R_X89Y197/IMUX34->GTX_INT_INTERFACE_X89Y197/GTXE2_INT_INTERFACE_IMUX_OUT34",
+        "INT_L_X0Y197/VCC_WIRE->INT_R_X89Y197/IMUX34"
+      ],
+      "pass": true
+    },
+    {
+      "site": "GTXE2_CHANNEL_X0Y3",
+      "port": "TXINHIBIT",
+      "value": 0,
+      "root": "INT_L_X0Y191/GND_WIRE",
+      "path": [
+        "GTX_CHANNEL_3_X219Y202/GTXE2_CHANNEL_TXINHIBIT->SITEWIRE/GTXE2_CHANNEL_X0Y3/TXINHIBIT",
+        "GTX_INT_INTERFACE_X89Y191/GTXE2_INT_INTERFACE_IMUX_OUT32->GTX_CHANNEL_3_X219Y202/GTXE2_CHANNEL_TXINHIBIT",
+        "INT_R_X89Y191/IMUX32->GTX_INT_INTERFACE_X89Y191/GTXE2_INT_INTERFACE_IMUX_OUT32",
+        "INT_R_X89Y191/GFAN0->INT_R_X89Y191/IMUX32",
+        "INT_L_X0Y191/GND_WIRE->INT_R_X89Y191/GFAN0"
+      ],
+      "pass": true
+    },
+    {
+      "site": "GTXE2_COMMON_X0Y0",
+      "port": "BGPDB",
+      "value": 1,
+      "root": "INT_L_X0Y177/VCC_WIRE",
+      "path": [
+        "GTX_COMMON_X219Y179/GTXE2_COMMON_BGPDB->SITEWIRE/GTXE2_COMMON_X0Y0/BGPDB",
+        "GTX_INT_INTERFACE_X89Y177/GTXE2_INT_INTERFACE_IMUX_OUT26->GTX_COMMON_X219Y179/GTXE2_COMMON_BGPDB",
+        "INT_R_X89Y177/IMUX26->GTX_INT_INTERFACE_X89Y177/GTXE2_INT_INTERFACE_IMUX_OUT26",
+        "INT_L_X0Y177/VCC_WIRE->INT_R_X89Y177/IMUX26"
+      ],
+      "pass": true
+    },
+    {
+      "site": "GTXE2_COMMON_X0Y0",
+      "port": "BGBYPASSB",
+      "value": 1,
+      "root": "INT_L_X0Y177/VCC_WIRE",
+      "path": [
+        "GTX_COMMON_X219Y179/GTXE2_COMMON_BGBYPASSB->SITEWIRE/GTXE2_COMMON_X0Y0/BGBYPASSB",
+        "GTX_INT_INTERFACE_X89Y177/GTXE2_INT_INTERFACE_IMUX_OUT30->GTX_COMMON_X219Y179/GTXE2_COMMON_BGBYPASSB",
+        "INT_R_X89Y177/IMUX30->GTX_INT_INTERFACE_X89Y177/GTXE2_INT_INTERFACE_IMUX_OUT30",
+        "INT_L_X0Y177/VCC_WIRE->INT_R_X89Y177/IMUX30"
+      ],
+      "pass": true
+    },
+    {
+      "site": "GTXE2_COMMON_X0Y0",
+      "port": "BGMONITORENB",
+      "value": 1,
+      "root": "INT_L_X0Y177/VCC_WIRE",
+      "path": [
+        "GTX_COMMON_X219Y179/GTXE2_COMMON_BGMONITORENB->SITEWIRE/GTXE2_COMMON_X0Y0/BGMONITORENB",
+        "GTX_INT_INTERFACE_X89Y177/GTXE2_INT_INTERFACE_IMUX_OUT27->GTX_COMMON_X219Y179/GTXE2_COMMON_BGMONITORENB",
+        "INT_R_X89Y177/IMUX27->GTX_INT_INTERFACE_X89Y177/GTXE2_INT_INTERFACE_IMUX_OUT27",
+        "INT_L_X0Y177/VCC_WIRE->INT_R_X89Y177/IMUX27"
+      ],
+      "pass": true
+    },
+    {
+      "site": "GTXE2_COMMON_X0Y0",
+      "port": "RCALENB",
+      "value": 1,
+      "root": "INT_L_X0Y176/VCC_WIRE",
+      "path": [
+        "GTX_COMMON_X219Y179/GTXE2_COMMON_RCALENB->SITEWIRE/GTXE2_COMMON_X0Y0/RCALENB",
+        "GTX_INT_INTERFACE_X89Y176/GTXE2_INT_INTERFACE_IMUX_OUT28->GTX_COMMON_X219Y179/GTXE2_COMMON_RCALENB",
+        "INT_R_X89Y176/IMUX28->GTX_INT_INTERFACE_X89Y176/GTXE2_INT_INTERFACE_IMUX_OUT28",
+        "INT_L_X0Y176/VCC_WIRE->INT_R_X89Y176/IMUX28"
+      ],
+      "pass": true
+    },
+    {
+      "site": "GTXE2_COMMON_X0Y0",
+      "port": "BGRCALOVRD0",
+      "value": 1,
+      "root": "INT_L_X0Y176/VCC_WIRE",
+      "path": [
+        "GTX_COMMON_X219Y179/GTXE2_COMMON_BGRCALOVRD0->SITEWIRE/GTXE2_COMMON_X0Y0/BGRCALOVRD0",
+        "GTX_INT_INTERFACE_X89Y176/GTXE2_INT_INTERFACE_IMUX_OUT31->GTX_COMMON_X219Y179/GTXE2_COMMON_BGRCALOVRD0",
+        "INT_R_X89Y176/IMUX31->GTX_INT_INTERFACE_X89Y176/GTXE2_INT_INTERFACE_IMUX_OUT31",
+        "INT_L_X0Y176/VCC_WIRE->INT_R_X89Y176/IMUX31"
+      ],
+      "pass": true
+    },
+    {
+      "site": "GTXE2_COMMON_X0Y0",
+      "port": "BGRCALOVRD1",
+      "value": 1,
+      "root": "INT_L_X0Y176/VCC_WIRE",
+      "path": [
+        "GTX_COMMON_X219Y179/GTXE2_COMMON_BGRCALOVRD1->SITEWIRE/GTXE2_COMMON_X0Y0/BGRCALOVRD1",
+        "GTX_INT_INTERFACE_X89Y176/GTXE2_INT_INTERFACE_IMUX_OUT30->GTX_COMMON_X219Y179/GTXE2_COMMON_BGRCALOVRD1",
+        "INT_R_X89Y176/IMUX30->GTX_INT_INTERFACE_X89Y176/GTXE2_INT_INTERFACE_IMUX_OUT30",
+        "INT_L_X0Y176/VCC_WIRE->INT_R_X89Y176/IMUX30"
+      ],
+      "pass": true
+    },
+    {
+      "site": "GTXE2_COMMON_X0Y0",
+      "port": "BGRCALOVRD2",
+      "value": 1,
+      "root": "INT_L_X0Y176/VCC_WIRE",
+      "path": [
+        "GTX_COMMON_X219Y179/GTXE2_COMMON_BGRCALOVRD2->SITEWIRE/GTXE2_COMMON_X0Y0/BGRCALOVRD2",
+        "GTX_INT_INTERFACE_X89Y176/GTXE2_INT_INTERFACE_IMUX_OUT27->GTX_COMMON_X219Y179/GTXE2_COMMON_BGRCALOVRD2",
+        "INT_R_X89Y176/IMUX27->GTX_INT_INTERFACE_X89Y176/GTXE2_INT_INTERFACE_IMUX_OUT27",
+        "INT_L_X0Y176/VCC_WIRE->INT_R_X89Y176/IMUX27"
+      ],
+      "pass": true
+    },
+    {
+      "site": "GTXE2_COMMON_X0Y0",
+      "port": "BGRCALOVRD3",
+      "value": 1,
+      "root": "INT_L_X0Y176/VCC_WIRE",
+      "path": [
+        "GTX_COMMON_X219Y179/GTXE2_COMMON_BGRCALOVRD3->SITEWIRE/GTXE2_COMMON_X0Y0/BGRCALOVRD3",
+        "GTX_INT_INTERFACE_X89Y176/GTXE2_INT_INTERFACE_IMUX_OUT26->GTX_COMMON_X219Y179/GTXE2_COMMON_BGRCALOVRD3",
+        "INT_R_X89Y176/IMUX26->GTX_INT_INTERFACE_X89Y176/GTXE2_INT_INTERFACE_IMUX_OUT26",
+        "INT_L_X0Y176/VCC_WIRE->INT_R_X89Y176/IMUX26"
+      ],
+      "pass": true
+    },
+    {
+      "site": "GTXE2_COMMON_X0Y0",
+      "port": "BGRCALOVRD4",
+      "value": 1,
+      "root": "INT_L_X0Y176/VCC_WIRE",
+      "path": [
+        "GTX_COMMON_X219Y179/GTXE2_COMMON_BGRCALOVRD4->SITEWIRE/GTXE2_COMMON_X0Y0/BGRCALOVRD4",
+        "GTX_INT_INTERFACE_X89Y176/GTXE2_INT_INTERFACE_IMUX_OUT29->GTX_COMMON_X219Y179/GTXE2_COMMON_BGRCALOVRD4",
+        "INT_R_X89Y176/IMUX29->GTX_INT_INTERFACE_X89Y176/GTXE2_INT_INTERFACE_IMUX_OUT29",
+        "INT_L_X0Y176/VCC_WIRE->INT_R_X89Y176/IMUX29"
+      ],
+      "pass": true
+    }
+  ],
+  "explicit_mux_decodes": [
+    {
+      "tile": "INT_R_X89Y199",
+      "feature": "IMUX0.GFAN0",
+      "pass": true
+    },
+    {
+      "tile": "INT_R_X89Y199",
+      "feature": "IMUX1.GFAN0",
+      "pass": true
+    },
+    {
+      "tile": "INT_R_X89Y199",
+      "feature": "CTRL1.GFAN0",
+      "pass": true
+    },
+    {
+      "tile": "INT_R_X89Y199",
+      "feature": "GFAN0.GND_WIRE",
+      "pass": true
+    }
+  ],
+  "default_vcc_mux_checks": [
+    {
+      "tile": "INT_R_X89Y197",
+      "default_source": "IMUX34.VCC_WIRE",
+      "nondefault_sources_active": [],
+      "pass": true
+    },
+    {
+      "tile": "INT_R_X89Y177",
+      "default_source": "IMUX26.VCC_WIRE",
+      "nondefault_sources_active": [],
+      "pass": true
+    },
+    {
+      "tile": "INT_R_X89Y177",
+      "default_source": "IMUX27.VCC_WIRE",
+      "nondefault_sources_active": [],
+      "pass": true
+    },
+    {
+      "tile": "INT_R_X89Y177",
+      "default_source": "IMUX30.VCC_WIRE",
+      "nondefault_sources_active": [],
+      "pass": true
+    },
+    {
+      "tile": "INT_R_X89Y176",
+      "default_source": "IMUX26.VCC_WIRE",
+      "nondefault_sources_active": [],
+      "pass": true
+    },
+    {
+      "tile": "INT_R_X89Y176",
+      "default_source": "IMUX27.VCC_WIRE",
+      "nondefault_sources_active": [],
+      "pass": true
+    },
+    {
+      "tile": "INT_R_X89Y176",
+      "default_source": "IMUX28.VCC_WIRE",
+      "nondefault_sources_active": [],
+      "pass": true
+    },
+    {
+      "tile": "INT_R_X89Y176",
+      "default_source": "IMUX29.VCC_WIRE",
+      "nondefault_sources_active": [],
+      "pass": true
+    },
+    {
+      "tile": "INT_R_X89Y176",
+      "default_source": "IMUX30.VCC_WIRE",
+      "nondefault_sources_active": [],
+      "pass": true
+    },
+    {
+      "tile": "INT_R_X89Y176",
+      "default_source": "IMUX31.VCC_WIRE",
+      "nondefault_sources_active": [],
+      "pass": true
+    }
+  ],
+  "rx_powerdown_binding": "RXPD0/1 exactly share monitored TXPD0/1 history flags[6]/[7]; their sampled startup result is external evidence, not inferred here.",
+  "termination": {
+    "rx_cm_sel": 3,
+    "pma_rsv2_bits_7_6": 1,
+    "composite_trim": 10,
+    "nominal_mv": 800,
+    "reference": "AMD UG476 pp173-174, PCIe use mode3",
+    "pass": true
+  },
+  "unrelated_encoder_shortcomings": [
+    {
+      "source": "xilinx/fasm.cc:4705",
+      "finding": "QPLL_LPF hardcoded to15 although source requests13",
+      "relevance": "Current serial TX/RX use CPLL (SYSCLKSEL00); no demonstrated effect on this failure."
+    },
+    {
+      "source": "xilinx/fasm.cc:5209",
+      "finding": "GTX writer looks up LOOPBACK_DRIVE_HIZ, omitting the TX_ prefix",
+      "relevance": "Current TX_LOOPBACK_DRIVE_HIZ requests FALSE, matching omitted feature; no demonstrated effect here."
+    }
+  ],
+  "encoder_revision": "0eae9fbb19dfb83cdd30d5048d8b0ba744180ad0",
+  "encoder_source_url": "https://github.com/openXC7/nextpnr-xilinx/blob/0eae9fbb19dfb83cdd30d5048d8b0ba744180ad0/xilinx/fasm.cc",
+  "limitations": [
+    "Database-relative encoding checks are not independent validation of the vendor physical bit map.",
+    "No FPGA SRAM readback, physical termination, MGTAVTT measurement, PCB continuity, analog signal-integrity, or PCIe interoperability proof.",
+    "Named constant muxes and route trees are checked; this is not exhaustive reverse-routing equivalence for every GTX port.",
+    "Boolean and enum parameters absent from the numeric vector list remain explicitly uncovered here, except the independently documented termination configuration."
+  ]
+}

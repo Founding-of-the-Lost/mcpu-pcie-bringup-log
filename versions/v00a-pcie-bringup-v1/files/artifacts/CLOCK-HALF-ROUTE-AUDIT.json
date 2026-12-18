@@ -1,0 +1,34 @@
+{
+  "scope": "Exact source-to-sink route-chain audit of four MMCM outputs; not full silicon validation",
+  "all_four_connected_without_general_fabric_fan_or_imux_paths": true,
+  "nets": [
+    {
+      "net": "s7pciephy_clkout0",
+      "source": "SITEWIRE/MMCME2_ADV_X0Y4/CLKOUT0",
+      "sink": "SITEWIRE/BUFGCTRL_X0Y17/I0",
+      "connected_path_edges": 6,
+      "fabric_int_mux_or_fan_routes": false
+    },
+    {
+      "net": "s7pciephy_clkout1",
+      "source": "SITEWIRE/MMCME2_ADV_X0Y4/CLKOUT1",
+      "sink": "SITEWIRE/BUFGCTRL_X0Y18/I0",
+      "connected_path_edges": 6,
+      "fabric_int_mux_or_fan_routes": false
+    },
+    {
+      "net": "s7pciephy_clkout2",
+      "source": "SITEWIRE/MMCME2_ADV_X0Y4/CLKOUT2",
+      "sink": "SITEWIRE/BUFGCTRL_X0Y19/I0",
+      "connected_path_edges": 6,
+      "fabric_int_mux_or_fan_routes": false
+    },
+    {
+      "net": "s7pciephy_clkout3",
+      "source": "SITEWIRE/MMCME2_ADV_X0Y4/CLKOUT3",
+      "sink": "SITEWIRE/BUFGCTRL_X0Y20/I0",
+      "connected_path_edges": 6,
+      "fabric_int_mux_or_fan_routes": false
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "scope": "V20 internal-reference activity monitor plus lane0 self-test, no hardware acceptance",
+  "input_sha256": "8425aaa5f6b0de3b14e2a3046b49462823dc82fe718e0383f794708b49bfb115",
+  "tool_sha256": "dbc4dd3fe42cbc230362be7f8b1d5f2c484e70f080d0ef148d3d30cd7779c342",
+  "command": [
+    "/opt/mcpu-gtgref-tool-fix/build/nextpnr-himbaechel",
+    "--device",
+    "xc7k325tffg676-1",
+    "--json",
+    "/opt/mcpu-gtx-selftest-v20/artifacts/input-himbaechel.json",
+    "-o",
+    "xdc=/opt/mcpu-gtx-selftest-v20/tests/board.xdc",
+    "--seed",
+    "3",
+    "--freq",
+    "125",
+    "--threads",
+    "4",
+    "--write",
+    "/opt/mcpu-gtx-selftest-v20/build/routed.json",
+    "--report",
+    "/opt/mcpu-gtx-selftest-v20/build/timing.json",
+    "-o",
+    "fasm=/opt/mcpu-gtx-selftest-v20/build/candidate.fasm"
+  ],
+  "returncode": 0,
+  "seconds": 93.284707109,
+  "fmax": {
+    "sys": {
+      "achieved": 99.57183837890625,
+      "constraint": 50
+    },
+    "tck": {
+      "achieved": 395.10076904296875,
+      "constraint": 125
+    },
+    "test_ref": {
+      "achieved": 301.7501525878906,
+      "constraint": 100
+    },
+    "user_clk": {
+      "achieved": 292.1413879394531,
+      "constraint": 125
+    }
+  }
+}

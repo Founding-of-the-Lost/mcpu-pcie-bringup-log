@@ -1,0 +1,28 @@
+{
+  "valid_frames": 12,
+  "first_lock_ms": 1430143,
+  "last_progress_ms": 1434784,
+  "difference_ms": 4641,
+  "rx_idle_never_sampled_low": true,
+  "link_never_sampled_up": true,
+  "current_flags": {
+    "perst_n": true,
+    "mmcm_locked": false,
+    "cpll_locked": true,
+    "link_up": false,
+    "mmcm_reset": false,
+    "gt_tx_reset": false,
+    "txpd0": false,
+    "txpd1": false,
+    "tx_user_ready": true,
+    "tx_reset_done": true,
+    "rx_idle": true,
+    "cpll_power_down": false,
+    "cpll_reset": false,
+    "user_reset": true,
+    "reserved_zero": false,
+    "rx_reset_done": true
+  },
+  "ltssm": 8,
+  "scope": "Retained corrected minimal image after Windows restart; no pre-read programming. No proof of uninterrupted lock or measured clock frequency."
+}

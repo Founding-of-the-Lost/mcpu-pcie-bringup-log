@@ -1,0 +1,13 @@
+read_rtlil /opt/mcpu-pcie-diagnostic-x1-v1/artifacts/private-pcie-soft-gold.il
+design -stash gold
+read_json /opt/mcpu-pcie-diagnostic-x1-v1/artifacts/private-pcie-soft-onehot.json
+design -stash gate
+design -copy-from gold -as gold pcie_s7
+design -copy-from gate -as gate pcie_s7
+equiv_make -encfile /opt/mcpu-pcie-diagnostic-x1-v1/artifacts/private-pcie-soft-fsm.map gold gate equiv
+hierarchy -top equiv
+clk2fflogic
+opt_clean
+equiv_simple
+equiv_induct -undef -seq 8
+equiv_status -assert

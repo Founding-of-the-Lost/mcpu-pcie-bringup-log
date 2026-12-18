@@ -1,0 +1,48 @@
+{
+  "scope": "Offline minimal link endpoint with receive-path observer. No automatic hardware load.",
+  "stages": {
+    "place": {
+      "returncode": 0,
+      "seconds": 20.961403087000008
+    },
+    "route": {
+      "returncode": 0,
+      "seconds": 42.33236882
+    }
+  },
+  "fmax": {
+    "clk125_clk": {
+      "achieved": 267.31,
+      "constraint": 125.0
+    },
+    "from179_clk": {
+      "achieved": 77.29,
+      "constraint": 50.0
+    },
+    "from558_clk": {
+      "achieved": 386.85,
+      "constraint": 125.0
+    },
+    "history.tck_clk": {
+      "achieved": 142.31,
+      "constraint": 50.0
+    },
+    "oob_probe.source_global": {
+      "achieved": 140.04,
+      "constraint": 100.0
+    },
+    "pclk_clk": {
+      "achieved": 126.45,
+      "constraint": 125.0
+    },
+    "rx_probe.ref_global": {
+      "achieved": 134.23,
+      "constraint": 50.0
+    },
+    "s7pciephy_clkin_signal": {
+      "achieved": 154.73,
+      "constraint": 100.0
+    }
+  },
+  "all_reported_clocks_pass": true
+}

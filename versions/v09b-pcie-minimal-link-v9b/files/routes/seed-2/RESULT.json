@@ -1,0 +1,40 @@
+{
+  "scope": "Corrected minimal PCIe link-only diagnostic; generated receive controls preserved",
+  "stages": {
+    "place": {
+      "returncode": 0,
+      "seconds": 5.931999700999995
+    },
+    "route": {
+      "returncode": 0,
+      "seconds": 38.47339324500001
+    }
+  },
+  "fmax": {
+    "clk125_clk": {
+      "achieved": 225.38,
+      "constraint": 125.0
+    },
+    "from179_clk": {
+      "achieved": 213.95,
+      "constraint": 50.0
+    },
+    "from558_clk": {
+      "achieved": 415.8,
+      "constraint": 125.0
+    },
+    "history.tck_clk": {
+      "achieved": 199.32,
+      "constraint": 50.0
+    },
+    "pclk_clk": {
+      "achieved": 282.89,
+      "constraint": 125.0
+    },
+    "s7pciephy_clkin_signal": {
+      "achieved": 210.97,
+      "constraint": 100.0
+    }
+  },
+  "all_reported_clocks_pass": true
+}

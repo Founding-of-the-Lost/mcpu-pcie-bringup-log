@@ -1,0 +1,9 @@
+{
+  "scope": "Offline qualification only; never programs hardware",
+  "check-timing.py": 0,
+  "assemble.py": 0,
+  "pass": true,
+  "candidate_sha256": "0aac3a25b2c4e658fede58c9255c8c9f22a964df52ed9e5dec3bba2607fe203f",
+  "transaction_control_audit": 0,
+  "receiver_serialized_audit": 0
+}

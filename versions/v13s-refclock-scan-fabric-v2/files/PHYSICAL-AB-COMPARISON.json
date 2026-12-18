@@ -1,0 +1,291 @@
+{
+    "scope":  "Input-only original/corrected clock-buffer comparison, followed by v14 restoration; not PCIe link success",
+    "started_utc":  "2026-11-04T19:36:29.9980633Z",
+    "boot_before":  "2026-11-04T18:21:56.5000000Z",
+    "cases":  [
+                  {
+                      "channels":  [
+                                       {
+                                           "index":  0,
+                                           "pins":  [
+                                                        "H6",
+                                                        "H5"
+                                                    ],
+                                           "progress_observed":  false,
+                                           "values":  [
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0
+                                                      ],
+                                           "nominal_mhz_estimate_from_progress":  0.0,
+                                           "estimate_limit":  "Coarse heartbeat ratio only; assumes no whole counter-byte wraps between samples and nominal50MHz system clock; not precision frequency measurement"
+                                       },
+                                       {
+                                           "index":  1,
+                                           "pins":  [
+                                                        "K6",
+                                                        "K5"
+                                                    ],
+                                           "progress_observed":  false,
+                                           "values":  [
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0
+                                                      ],
+                                           "nominal_mhz_estimate_from_progress":  0.0,
+                                           "estimate_limit":  "Coarse heartbeat ratio only; assumes no whole counter-byte wraps between samples and nominal50MHz system clock; not precision frequency measurement"
+                                       },
+                                       {
+                                           "index":  2,
+                                           "pins":  [
+                                                        "D6",
+                                                        "D5"
+                                                    ],
+                                           "progress_observed":  false,
+                                           "values":  [
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0
+                                                      ],
+                                           "nominal_mhz_estimate_from_progress":  0.0,
+                                           "estimate_limit":  "Coarse heartbeat ratio only; assumes no whole counter-byte wraps between samples and nominal50MHz system clock; not precision frequency measurement"
+                                       },
+                                       {
+                                           "index":  3,
+                                           "pins":  [
+                                                        "F6",
+                                                        "F5"
+                                                    ],
+                                           "progress_observed":  false,
+                                           "values":  [
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0
+                                                      ],
+                                           "nominal_mhz_estimate_from_progress":  0.0,
+                                           "estimate_limit":  "Coarse heartbeat ratio only; assumes no whole counter-byte wraps between samples and nominal50MHz system clock; not precision frequency measurement"
+                                       }
+                                   ],
+                      "name":  "original",
+                      "valid_frames":  20,
+                      "invalid_frames":  0,
+                      "system_steps":  915
+                  },
+                  {
+                      "channels":  [
+                                       {
+                                           "index":  0,
+                                           "pins":  [
+                                                        "H6",
+                                                        "H5"
+                                                    ],
+                                           "progress_observed":  false,
+                                           "values":  [
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0
+                                                      ],
+                                           "nominal_mhz_estimate_from_progress":  0.0,
+                                           "estimate_limit":  "Coarse heartbeat ratio only; assumes no whole counter-byte wraps between samples and nominal50MHz system clock; not precision frequency measurement"
+                                       },
+                                       {
+                                           "index":  1,
+                                           "pins":  [
+                                                        "K6",
+                                                        "K5"
+                                                    ],
+                                           "progress_observed":  false,
+                                           "values":  [
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0
+                                                      ],
+                                           "nominal_mhz_estimate_from_progress":  0.0,
+                                           "estimate_limit":  "Coarse heartbeat ratio only; assumes no whole counter-byte wraps between samples and nominal50MHz system clock; not precision frequency measurement"
+                                       },
+                                       {
+                                           "index":  2,
+                                           "pins":  [
+                                                        "D6",
+                                                        "D5"
+                                                    ],
+                                           "progress_observed":  true,
+                                           "values":  [
+                                                          71,
+                                                          145,
+                                                          23,
+                                                          95,
+                                                          168,
+                                                          242,
+                                                          61,
+                                                          134,
+                                                          213,
+                                                          27,
+                                                          100,
+                                                          175,
+                                                          249,
+                                                          68,
+                                                          144,
+                                                          216,
+                                                          34,
+                                                          110,
+                                                          184,
+                                                          2
+                                                      ],
+                                           "nominal_mhz_estimate_from_progress":  78.1150159744409,
+                                           "estimate_limit":  "Coarse heartbeat ratio only; assumes no whole counter-byte wraps between samples and nominal50MHz system clock; not precision frequency measurement"
+                                       },
+                                       {
+                                           "index":  3,
+                                           "pins":  [
+                                                        "F6",
+                                                        "F5"
+                                                    ],
+                                           "progress_observed":  false,
+                                           "values":  [
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0,
+                                                          0
+                                                      ],
+                                           "nominal_mhz_estimate_from_progress":  0.0,
+                                           "estimate_limit":  "Coarse heartbeat ratio only; assumes no whole counter-byte wraps between samples and nominal50MHz system clock; not precision frequency measurement"
+                                       }
+                                   ],
+                      "name":  "corrected",
+                      "valid_frames":  20,
+                      "invalid_frames":  0,
+                      "system_steps":  939
+                  }
+              ],
+    "running_image":  "v14",
+    "restored_v14":  true,
+    "flash_written":  false,
+    "host_restarted":  false,
+    "original_live_channels":  0,
+    "corrected_live_channels":  1,
+    "buffer_repair_demonstrated":  true,
+    "comparison_executed":  true,
+    "restore_read_success":  true,
+    "boot_after":  "2026-11-04T18:21:56.5000000Z",
+    "same_windows_boot":  true,
+    "finished_utc":  "2026-11-04T19:39:33.9984598Z"
+}

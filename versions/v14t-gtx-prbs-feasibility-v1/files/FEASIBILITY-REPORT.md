@@ -1,0 +1,11 @@
+# Standalone GTX PRBS profile: offline breakpoint
+
+Vivado2025.2 / GT Wizard3.6 accepted a single GT3 profile at2.5Gbps using156.25MHz CPLL reference,20-bit raw data, DIRECT TX drive, and enabled TX/RX buffers. Generated native dividers are4x4/M1 with OUT_DIV2, producing a2.5GHz VCO and nominal125MHz user clock. The generated clock helper uses one BUFG on TXOUTCLKPMA for all four user-clock inputs. Stable reset/DRP clock timing is20ns /50MHz. PRBS selectors, forced-error input, checker/error reset, loopback, TXINHIBIT, TXELECIDLE, and reset/status ports are exposed.
+
+**This is accepted IP generation, not a hardware-ready design.** No active generated channel/pin LOC directives enforce the requested X0Y3 or D6/D5 placement. The generated source comments identify GT0(X0Y3), and reference-port comments identify D6/D5, but the wrapper still connects the Q1 reference to a logical local GTREFCLK0 with selector001 and ties neighboring reference inputs low. The vendor flow may transform that topology during implementation; equivalence in the legacy open-source flow is unproven. A custom direct GTSOUTHREFCLK0/selector101 mapping, physical LOC/pin constraints, and its tool encoding need separate review before any candidate.
+
+No external-TX quiet guarantee is asserted. TXINHIBIT and TXELECIDLE are controllable ports only. A future loopback test must retain a reviewed quiet-output guard and demonstrate real progress plus forced-error detection/recovery. An inhibited failure would be inconclusive. Native RXCDRLOCK is not exposed by this generated profile; generated reset timing is not a measured CDR-lock result.
+
+Attempt1 is retained because individual disabled line-rate properties silently stayed at3.125Gbps; attempt2 fixed the shared rate but still selected the default GT0 plus GT3. Attempt3 explicitly deselects GT0 and asserts effective rates/reference/channel selection before generation. All logs, reports, scripts, XCI, and generated sources remain in their separate project directories.
+
+FEASIBILITY-RECEIPT.json contains exact native fields, source paths/line numbers/hashes, effective properties, and limitations. Only IP artifacts were generated. No synthesis run, placement/routing, full gateware build, JTAG, flash access, or FPGA programming occurred. Existing SYSTEM-TEST-PLAN.md and the research subfolder were preserved.

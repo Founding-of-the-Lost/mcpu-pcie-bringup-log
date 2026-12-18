@@ -1,0 +1,12 @@
+from pathlib import Path
+import re,json,subprocess,time,hashlib
+r=Path('/opt/mcpu-pcie-bringup-v1');s=Path('/mnt/c/Users/<user>/AppData/Local/Temp/mcpu-pcie-bringup-v1/endpoint-ipgen/mcpu_endpoint_ip.gen/sources_1/ip/pcie_s7');base=Path('~/.apio/packages/oss-cad-suite');lib=base/'share/yosys/xilinx';native=['PCIE_2_1','GTXE2_CHANNEL','GTXE2_COMMON','RAMB18E1','RAMB36E1','IBUFDS_GTE2','BUFGCTRL','BUFG'];interfaces=[r/'private-vendor-interfaces'/(n+'.v') for n in native];vendor=[*interfaces,r/'private-vendor-interfaces/BRAM_TDP_MACRO_synthesis.v',Path('/mnt/c/AMDDesignTools/2025.2/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv'),*sorted((s/'source').rglob('*.v')),s/'synth/pcie_s7.v'];own=[r/'endpoint-generated/mcpu_pcie_endpoint.v',r/'rtl/mcpu_axil_mailbox.v',r/'rtl/fabric_engine.v',r/'rtl/mcpu_reset_sync.v'];out=r/'artifacts/endpoint-hybrid-mapped.json'
+script='read_verilog -lib '+str(lib/'cells_sim.v')+' '+str(lib/'cells_xtra.v')+'; delete '+' '.join('='+x for x in native)+'; read_slang --empty-blackboxes --top pcie_s7 --ignore-timing -I'+str(s/'source')+' '+' '.join(map(str,vendor))+'; read_verilog -sv '+' '.join(map(str,own))+'; write_rtlil '+str(r/'artifacts/endpoint-hybrid-before-map.il')+'; setparam -unset LOC '+' '.join('t:'+x for x in native)+'; synth_xilinx -family xc7 -top mcpu_pcie_endpoint -flatten; check; write_json '+str(out)
+(r/'build-endpoint-hybrid.ys').write_text(script+'\n');start=time.monotonic()
+with (r/'logs/endpoint-hybrid-synthesis.log').open('w') as f:p=subprocess.run([str(base/'bin/yosys'),'-m','slang','-s',str(r/'build-endpoint-hybrid.ys')],stdout=f,stderr=subprocess.STDOUT,timeout=1200)
+result=dict(scope='Hybrid frontend full endpoint synthesis experiment, no board pins or physical acceptance',returncode=p.returncode,seconds=time.monotonic()-start,files={str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in [*vendor,*own]})
+if p.returncode==0:
+ m=json.loads(out.read_text())['modules']['mcpu_pcie_endpoint'];counts={}
+ for c in m['cells'].values():counts[c['type']]=counts.get(c['type'],0)+1
+ result['counts']=counts
+(r/'artifacts/ENDPOINT-HYBRID-SYNTHESIS.json').write_text(json.dumps(result,indent=2));print('FULL_ENDPOINT_HYBRID_SYNTHESIS_RETURN',p.returncode,flush=True)

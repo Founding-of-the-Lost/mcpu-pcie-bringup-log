@@ -1,0 +1,9 @@
+{
+  "scope": "Offline known50 counter positive control; duplicate optimized reference alias explicitly checked as existing constrainedsys50; no hardware load",
+  "run-implementation.py": 0,
+  "check-timing.py": 0,
+  "assemble.py": 0,
+  "audit-receiver-serialized.py": 0,
+  "pass": true,
+  "candidate_sha256": "48b607da8cce3601c74151786f6ef04b6de0f8f2ea9c934db26d2a797f0aea81"
+}

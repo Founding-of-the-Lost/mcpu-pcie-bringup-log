@@ -1,0 +1,5 @@
+{
+  "scope": "Offline qualification only; never programs hardware",
+  "pass": false,
+  "error": "RuntimeError('Implementation stage failed')"
+}

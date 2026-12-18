@@ -1,0 +1,11 @@
+{
+    "running_image":  "V24 volatile diagnostic",
+    "startup_action":  "One-time read-only four-channel collection",
+    "loaded":  true,
+    "utc":  "2026-11-07T02:51:34.1537298Z",
+    "host_restarted":  false,
+    "restart_authorized":  false,
+    "candidate_sha256":  "3125fde53fdf6dd0041d825625143de3bf722dc950379ea3798d780da2c4183e",
+    "flash_written":  false,
+    "runonce_name":  "MCPU_V24_ReadOnlyStartup"
+}

@@ -1,0 +1,13 @@
+{
+  "recorded_utc": "2026-11-06T02:11:31.675778+00:00",
+  "running_image": "v16 RXOOB threshold variant of v15",
+  "candidate_sha256": "3a8e3cd42a86a25ab46cabf214dfb45d2de952dfb126662b068e8df076e6b37e",
+  "hardware_loaded": true,
+  "physical_packet_validation_pass": true,
+  "pcie_link_verified": false,
+  "warm_startup_test_performed": true,
+  "spi_flash_written": false,
+  "next_action": "Warm Windows Restart with read-only startup collection; do not reprogram first",
+  "diagnostic_packet_version": 15,
+  "phase": "Threshold experiment unsuccessful; no valid RX training or endpoint"
+}

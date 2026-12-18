@@ -1,0 +1,45 @@
+{
+  "scope": "Experimental Gen1 sources and structural evidence only, no accepted bitstream; local generator depends on prior pinned dependencies and unchanged RTL",
+  "files": [
+    {
+      "file": "gen1_phy.py",
+      "sha256": "ab22402b2923dc302145c6da633209f223504494f3da2f8c0009c67e560ca5c6"
+    },
+    {
+      "file": "generate-endpoint.py",
+      "sha256": "d2f5d7d36af769cb1d72a638b7372ddc0860c9dad5842665012cd50a21c03c10"
+    },
+    {
+      "file": "mcpu_wishbone_control.py",
+      "sha256": "c1f3e83312b51132deee8ba122c40a9afda90bdf74e8d5eab70f53af6969db8d"
+    },
+    {
+      "file": "stable_comb_emitter.py",
+      "sha256": "c1d6108699d3e23c6b9b950486fe00f44aa24e98350240d554c1f1057531e28e"
+    },
+    {
+      "file": "artifacts\\GEN1-PROFILE.json",
+      "sha256": "680d1bc6690813954bb1cb57a8c0cea196f2d8aeb8f0dc9620c1a7df482faab9"
+    },
+    {
+      "file": "artifacts\\GEN1-SYNTHESIS-AUDIT.json",
+      "sha256": "f85d2d8b7eb0cf1214fe2389bb122c3c3e15f72f3f8166242b01e49849817d15"
+    },
+    {
+      "file": "tests\\board-family-lane0-reference.xdc",
+      "sha256": "d97e5fe130808ecb9a6a048397ad9100a5512aa75f45eaf3163f200f90edf464"
+    },
+    {
+      "file": "tools\\clock-constraints.py",
+      "sha256": "dc7ff1fe6d8028e1cda55d898dfa00fb27b0d43f095ac45cb78fea7796ad6ea8"
+    },
+    {
+      "file": "tools\\fix-gen1-clock-half.py",
+      "sha256": "c326f7617fb5f23f20fced28e50863761f255cd9183caa0724b22fe29b6ea15e"
+    },
+    {
+      "file": "tools\\run-gen1-corrected.py",
+      "sha256": "b4ea67e396b0b41ceba184bdf0227805963fb1f40e26282db1698e6ba5a600e6"
+    }
+  ]
+}

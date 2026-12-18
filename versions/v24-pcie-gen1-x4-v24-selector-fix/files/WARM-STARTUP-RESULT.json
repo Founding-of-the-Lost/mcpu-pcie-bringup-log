@@ -1,0 +1,19 @@
+{
+  "scope": "V24 warm-startup digital history, not full analog proof or PCIe success",
+  "candidate_sha256": "3125fde53fdf6dd0041d825625143de3bf722dc950379ea3798d780da2c4183e",
+  "valid_frames": 48,
+  "invalid_frames": 0,
+  "all_four_qualified_receiver_present": true,
+  "any_rxvalid_ever": false,
+  "any_rxactive_ever": false,
+  "mmcm_locked_seconds_nominal": 4.58565434,
+  "ltssm_raw": 8,
+  "previous_ltssm_raw": 6,
+  "ref_100mhz_windows": 4585,
+  "pipe_125mhz_windows": 4585,
+  "link_up_ever": false,
+  "windows_xilinx_endpoint_present": false,
+  "programmed_this_collection": false,
+  "flash_written": false,
+  "limitation": "CPLL and reset flags sampled in a stopped clock domain may retain their previous state. Clock windows are relative to nominal SYS50, not independently calibrated."
+}

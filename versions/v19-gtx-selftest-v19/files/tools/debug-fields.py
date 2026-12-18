@@ -1,0 +1,34 @@
+from pathlib import Path
+import json,subprocess,hashlib,re
+p=Path(__file__).resolve().parents[1];d=p/'build';db=Path('/opt/mcpu-toolchain-source/prjxray-db/kintex7');b=Path('~/.apio/packages/openxc7/bin');r=json.loads((p/'artifacts/IMPLEMENTATION.json').read_text());assert all(s['returncode']==0 for s in r['stages'].values());assert r['input_sha256']==hashlib.sha256((p/'artifacts/input.json').read_bytes()).hexdigest()
+assert set(r['fmax'])=={'sys','tck','user_clk'} and all(v['constraint']>=125 and v['achieved']>=v['constraint'] for v in r['fmax'].values())
+m=json.loads((d/'routed.json').read_text())['modules']['top'];cells=m['cells'];gt=next(c for c in cells.values() if c['type']=='GTXE2_CHANNEL');common=next(c for c in cells.values() if c['type']=='GTXE2_COMMON');ib=next(c for c in cells.values() if c['type']=='IBUFDS_GTE2');assert gt['attributes']['NEXTPNR_BEL']=='GTXE2_CHANNEL_X0Y4/GTXE2_CHANNEL';assert common['attributes']['NEXTPNR_BEL']=='GTXE2_COMMON_X0Y1/GTXE2_COMMON';assert ib['attributes']['NEXTPNR_BEL']=='IBUFDS_GTE2_X0Y2/IBUFDS_GTE2'
+pads={c['attributes']['PACKAGE_PIN'] for c in cells.values() if c['type']=='PAD'};assert pads=={'G22','D6','D5'}
+fasm=(d/'candidate.fasm').read_text();assert 'IBUFDS_GTE2_Y0.IN_USE' in fasm;assert 'GTREFCLK0_USED' in fasm
+commands=[('frames',[str(b/'fasm2frames'),'--db-root',str(db),'--part','xc7k325tffg676-1',str(d/'candidate.fasm'),str(d/'candidate.frames')]),('bit',[str(b/'xc7frames2bit'),'--part_file',str(db/'xc7k325tffg676-1/part.yaml'),'--part_name','xc7k325tffg676-2','--frm_file',str(d/'candidate.frames'),'--output_file',str(d/'candidate.bit')]),('readback',[str(b/'bitread'),'-part_file',str(db/'xc7k325tffg676-1/part.yaml'),'-o',str(d/'candidate.bits'),'-z','-y',str(d/'candidate.bit')])]
+for label,cmd in commands:
+ with(p/'logs'/(label+'.log')).open('w') as f:code=subprocess.run(cmd,stdout=f,stderr=subprocess.STDOUT,timeout=300).returncode
+ assert code==0,label
+bits=set()
+for l in (d/'candidate.bits').read_text().splitlines():
+ _,a,w,i=l.split('_');bits.add((int(a,16),int(w),int(i)))
+wordcount=0
+for l in (d/'candidate.frames').read_text().splitlines():
+ a,ws=l.split();a=int(a,16);ws=[int(w,16) for w in ws.split(',') if w];assert len(ws)==101
+ for wi,w in enumerate(ws):
+  actual=sum(1<<i for i in range(32) if (a,wi,i) in bits);mask=0xffffe000 if wi==50 else 0xffffffff;assert (actual&mask)==(w&mask);wordcount+=1
+# Independently decode the serialized GT attributes through the site database.
+grid=json.loads((db/'xc7k325t/tilegrid.json').read_text());tile,g=next((n,v) for n,v in grid.items() if 'GTXE2_CHANNEL_X0Y4' in v.get('sites',{}));loc=g['bits']['CLB_IO_CLK'];addr=int(loc['baseaddr'],16);offset=loc['offset'];defs={}
+for l in (db/('segbits_'+g['type'].lower()+'.db')).read_text().splitlines():
+ k,*v=l.split();defs[k]=v
+prefix=g['type']+'.GTXE2_CHANNEL.'
+def enabled(key):
+ for t in defs[prefix+key]:
+  neg=t.startswith('!');fr,bn=map(int,t.lstrip('!').split('_'));found=(addr+fr,offset+bn//32,bn%32) in bits
+  if found==neg:return False
+ return True
+def field(k,n):return sum(int(enabled(k+f'[{i}]'))<<i for i in range(n))
+for key,width,expected in [('CPLL_FBDIV',5,2),('CPLL_FBDIV_45',1,0),('CPLL_REFCLK_DIV',5,16),('RX_CLK25_DIV',5,6),('TX_CLK25_DIV',5,6),('RXOUT_DIV',2,1),('TXOUT_DIV',2,1)]:assert field(key,width)==expected,(key,field(key,width),expected)
+print('BOOLEAN_READBACK', {k:enabled(k) for k in ['TXBUF_EN','RXBUF_EN','TX_LOOPBACK_DRIVE_HIZ','PCS_PCIE_EN']});raise SystemExit('Debug only, no qualification receipt')
+result={'pass':True,'scope':'Offline setup/routing/frame/selected serialization checks, not physical PRBS proof, full hold/CDC or PCIe link','candidate_sha256':hashlib.sha256((d/'candidate.bit').read_bytes()).hexdigest(),'frame_words_checked':wordcount,'ecc_low13bits_excluded':True,'gt_site':'GTXE2_CHANNEL_X0Y4','reference_site':'IBUFDS_GTE2_X0Y2','input_only_pads':sorted(pads),'external_tx_inhibit_source':True,'fmax':r['fmax'],'reference_assumption':'Previously measured D6/D5 onboard156.25MHz; no new analog frequency verification','line_rate_nominal_bps':2500000000,'loopback':'Near-end PMA010','positive_control':'Deliberately forced PRBS errors must be observed between clean windows','hardware_tested':False}
+(p/'QUALIFICATION.json').write_text(json.dumps(result,indent=2)+'\n');print(json.dumps(result,indent=2))

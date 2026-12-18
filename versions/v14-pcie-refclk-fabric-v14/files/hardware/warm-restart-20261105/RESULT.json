@@ -1,0 +1,66 @@
+{
+  "recorded_utc": "2026-11-05T17:50:43.389860+00:00",
+  "experiment": "Retained v14 warm Windows restart, read without FPGA programming",
+  "boot_utc": "2026-11-05T17:40:29.500000+00:00",
+  "collection_started_utc": "2026-11-05T17:43:12.281649+00:00",
+  "collection_delay_after_boot_seconds": 162.781649,
+  "host_boot_changed": true,
+  "candidate_sha256": "071c1f56f98f5eac97bac8406d97e50f91bd2f4d4462893d491a0720a13fbf15",
+  "image_identity_scope": "Prior hash-verified SRAM load, unchanged retained diagnostic history, and startup-reader provenance; not independent configuration readback of this running image",
+  "collection_valid": true,
+  "channels": {
+    "rx": {
+      "valid": 12,
+      "invalid": 0
+    },
+    "frequency": {
+      "valid": 12,
+      "invalid": 0
+    },
+    "oob": {
+      "valid": 12,
+      "invalid": 0
+    }
+  },
+  "present_windows_xilinx_devices": 0,
+  "pcie_link_seen": false,
+  "direct_odiv2_max_count_per_nominal_ms": 49909,
+  "direct_odiv2_50mhz_windows": 4580,
+  "direct_odiv2_nonzero_windows": 4582,
+  "direct_odiv2_last_progress_sys_ms": 79254256,
+  "txout_max_count_per_nominal_ms": 99817,
+  "pipe_max_count_per_nominal_ms": 124771,
+  "expected_100mhz_windows": 4580,
+  "expected_125mhz_windows": 4580,
+  "mmcm_locked_seconds_nominal": 4.58048024,
+  "mmcm_lock_rises": 1,
+  "mmcm_lock_falls": 1,
+  "txdetectrx_rises": 1,
+  "phystatus_cycles": 8276,
+  "phystatus_raw011_cycles": 1,
+  "rxvalid_cycles": 0,
+  "rx_electrical_idle_low_cycles": 0,
+  "ltssm_raw": 8,
+  "previous_sampled_ltssm_raw": 4,
+  "current_cpll_lost": {
+    "refclk_lost": true,
+    "fbclk_lost": true
+  },
+  "oob_max_count_per_nominal_ms": 50000,
+  "prior_v13": {
+    "direct_odiv2_max": 0,
+    "mmcm_locked_seconds_nominal": 4.6175662,
+    "rxvalid_cycles": 0,
+    "rx_idle_low_cycles": 0
+  },
+  "conclusion": "Clock observation repair confirmed during actual PCIe startup; receive/link failure persists. Clock activity later stops, but retained monitors do not establish who gated it or why.",
+  "limits": [
+    "Nominal board-clock-relative counts, not calibrated analog measurements",
+    "011 result consistent with receiver detection; concurrent P1/TXDETECTRX was not retained",
+    "PHYSTATUS count includes other PHY operations, not a detection count",
+    "No external lane continuity, root-port mapping, hard-PHY correctness or end-to-end MCPU acceleration proof"
+  ],
+  "fpga_programmed_by_startup_reader": false,
+  "spi_flash_written": false,
+  "new_restart_requested": false
+}

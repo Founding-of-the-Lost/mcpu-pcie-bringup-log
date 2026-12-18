@@ -1,0 +1,50 @@
+{
+  "date": "2026-10-31",
+  "host_boot_display": "2026-10-31 13:05:19",
+  "loaded_candidate_file_sha256": "386e8bfcff0e484ed5413b533cb9762b528ebc690d643d48da8313f0d243c573",
+  "operation": "Read only; no FPGA programming, flash write, reboot, rescan or host configuration change",
+  "samples": 84,
+  "captures": [
+    {
+      "file": "post-restart-20261031-131259-status.json",
+      "valid_frames": 12,
+      "txout_progress": false,
+      "ltssm": [
+        8
+      ]
+    },
+    {
+      "file": "post-restart-20261031-131332-status.json",
+      "valid_frames": 12,
+      "txout_progress": false,
+      "ltssm": [
+        8
+      ]
+    },
+    {
+      "file": "post-restart-varied-spacing.json",
+      "valid_frames": 60,
+      "txout_progress": false,
+      "ltssm": [
+        8
+      ]
+    }
+  ],
+  "states": {
+    "CPLLLOCK": 1,
+    "MMCMLOCK": 0,
+    "PERSTn": 1,
+    "MMCM_RST": 0,
+    "GT_TX_RESET": 0,
+    "link": 0,
+    "LTSSM_hex": "08",
+    "TXOUT_gray_byte": 111
+  },
+  "interpretation": "System counter progresses, TXOUT sampled high Gray byte remains fixed. Nonzero value suggests historical clock activity, not a frequency measurement or proof of current clock absence. State08 is Polling Compliance Send Pattern per AMD PG054. No present Windows VEN10EE device.",
+  "limitations": [
+    "CPLLLOCK alone does not measure current reference frequency or continuous delivery",
+    "Finite sampled high-byte counter cannot exclude arbitrary aliasing or intermittent activity",
+    "Asynchronous LTSSM snapshot is not a cycle-accurate state trace",
+    "No PCIe BAR, DMA, application-performance or energy success"
+  ]
+}

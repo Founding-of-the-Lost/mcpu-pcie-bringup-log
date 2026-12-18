@@ -1,0 +1,25 @@
+{
+  "scope": "Board-independent physical endpoint wrapper, TLP/BAR/Wishbone/AXI control, existing MCPU; no verified pins, driver, DMA or physical acceptance",
+  "generator_sha256": "5c0557c49b9c4ac4f53a63720527c56ba877f913b2bac0f11d5b1934d85eccd5",
+  "dependencies": [
+    {
+      "repo": "m-labs/migen",
+      "sha": "e19524c963a8342952840983047557707fbe0b6a",
+      "license": "BSD-2-Clause",
+      "source": "/opt/mcpu-pcie-bringup-v1/build-deps/migen"
+    },
+    {
+      "repo": "enjoy-digital/litex",
+      "sha": "9f322608c25742ddef97e194680b5d3531f1fe82",
+      "license": "BSD-2-Clause",
+      "source": "/opt/mcpu-pcie-bringup-v1/build-deps/litex"
+    },
+    {
+      "repo": "enjoy-digital/litepcie",
+      "sha": "86ff56ee0dc34ce9d8fd5142c1f185ca5b7ca42b",
+      "license": "BSD-2-Clause",
+      "source": "/opt/mcpu-pcie-bringup-v1/build-deps/litepcie"
+    }
+  ],
+  "verilog_sha256": "f26205bc4854e908d288c7f8f44a186cb931c0f68b8ba150f926b2f80182df03"
+}

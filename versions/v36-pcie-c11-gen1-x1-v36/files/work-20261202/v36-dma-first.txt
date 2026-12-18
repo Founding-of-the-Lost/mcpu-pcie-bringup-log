@@ -1,0 +1,36 @@
+Microsoft PnP Utility
+
+Adding driver package:  mcpubar.inf
+Driver package added successfully.
+Published Name:         oem223.inf
+Driver package installed on device: PCI\VEN_10EE&DEV_7021&SUBSYS_000710EE&REV_00\4&3715e212&0&00E1
+Driver package installed on device: PCI\VEN_10EE&DEV_7021&SUBSYS_000710EE&REV_00\4&3ac7e12e&0&00E4
+
+Total driver packages:  1
+Added driver packages:  1
+
+pnputil exit code: 0
+
+Status FriendlyName           InstanceId                                                    
+------ ------------           ----------                                                    
+OK     MCPU FPGA PCIe mailbox PCI\VEN_10EE&DEV_7021&SUBSYS_000710EE&REV_00\4&3AC7E12E&0&00E4
+
+
+Done. Tell Claude the result.
+
+
+DriverVersion : 1.2.0.0
+DeviceID      : PCI\VEN_10EE&DEV_7021&SUBSYS_000710EE&REV_00\4&3AC7E12E&0&00E4
+
+
+
+--- dma test
+mcpu-scan-v36.exe : thread 'main' panicked at src\bin\mcpu-scan.rs:120:17:
+At line:1 char:439
++ ... first.txt'; & .\mcpu-scan-v36.exe --dma test *>> 'C:\Users\<user>\MCPU ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (thread 'main' p...scan.rs:120:17::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+driver did not arm DMA (size 0x45000, setup status 0xc00000bb)
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

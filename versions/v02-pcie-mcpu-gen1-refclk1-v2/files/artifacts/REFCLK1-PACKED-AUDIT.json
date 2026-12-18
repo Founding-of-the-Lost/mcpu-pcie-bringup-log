@@ -1,0 +1,19 @@
+{
+  "scope": "Independent packed reference-buffer/input consistency check; not physical PCIe proof",
+  "buffer_bel": "IBUFDS_GTE2_X0Y1/IBUFDS_GTE2",
+  "native_inputs": [
+    {
+      "cell": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].pipe_quad.gt_common_enabled.gt_common_int.gt_common_i.qpll_wrapper_i.gtx_common.gtxe2_common_i",
+      "type": "GTXE2_COMMON",
+      "physical_input1_used": true,
+      "physical_input0_unused": true
+    },
+    {
+      "cell": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].gt_wrapper_i.gtx_channel.gtxe2_channel_i",
+      "type": "GTXE2_CHANNEL",
+      "physical_input1_used": true,
+      "physical_input0_unused": true
+    }
+  ],
+  "pass": true
+}

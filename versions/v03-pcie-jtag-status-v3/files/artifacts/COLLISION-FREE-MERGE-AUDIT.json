@@ -1,0 +1,41 @@
+{
+  "functional_original_exactly_preserved": true,
+  "original_max_bit": 112505,
+  "added_bit_min": 112506,
+  "added_bit_max": 112873,
+  "added_cells": 326,
+  "bindings": {
+    "sys_clk": [
+      81864
+    ],
+    "ref_clk": [
+      87959
+    ],
+    "perst_n": [
+      54828
+    ],
+    "mmcm_locked": [
+      75514
+    ],
+    "cpll_locked": [
+      86821
+    ],
+    "user_link": [
+      62276
+    ],
+    "rx_idle": [
+      10819
+    ],
+    "user_reset": [
+      54827
+    ],
+    "ltssm": [
+      87977,
+      87978,
+      87979,
+      87980,
+      87981,
+      87982
+    ]
+  }
+}

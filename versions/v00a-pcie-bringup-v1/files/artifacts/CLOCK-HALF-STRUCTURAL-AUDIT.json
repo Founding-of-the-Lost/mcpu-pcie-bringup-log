@@ -1,0 +1,26 @@
+{
+  "scope": "Reference-board physical placement experiment only",
+  "source_sha256": "793e801c5db3d706a1bfce0f8dffb6acce96d46aff6dc4990f95effd3fe2ecad",
+  "output_sha256": "87af24d2163dcb0f57398fbf3d14d05952d4cdc7a60c0edbf52e03655eaea88d",
+  "moves": {
+    "BUFG_1": {
+      "old": "BUFGCTRL_X0Y2/BUFGCTRL",
+      "new": "BUFGCTRL_X0Y17/BUFGCTRL"
+    },
+    "BUFG_2": {
+      "old": "BUFGCTRL_X0Y3/BUFGCTRL",
+      "new": "BUFGCTRL_X0Y18/BUFGCTRL"
+    },
+    "BUFG_3": {
+      "old": "BUFGCTRL_X0Y4/BUFGCTRL",
+      "new": "BUFGCTRL_X0Y19/BUFGCTRL"
+    },
+    "BUFG_4": {
+      "old": "BUFGCTRL_X0Y5/BUFGCTRL",
+      "new": "BUFGCTRL_X0Y20/BUFGCTRL"
+    }
+  },
+  "logic_unchanged": true,
+  "unique_bels": 92243,
+  "reproduced_exact_existing_candidate": true
+}

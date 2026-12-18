@@ -1,0 +1,10 @@
+mcpu-scan-v36.exe : thread 'main' panicked at src\bin\mcpu-scan.rs:110:40:
+At line:1 char:41
++ ... MCPU-bench; & .\mcpu-scan-v36.exe test *> 'C:\Users\<user>\MCPU-bench\ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (thread 'main' p...scan.rs:110:40::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+open \\.\McpuBar0 (run as Administrator; driver loaded?): Custom { kind: InvalidData, error: "not an MCP1 mailbox: 
+0xffffffff" }
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

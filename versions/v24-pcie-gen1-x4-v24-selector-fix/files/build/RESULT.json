@@ -1,0 +1,30 @@
+{
+  "command": [
+    "/opt/mcpu-gtgref-tool-fix/build/nextpnr-himbaechel",
+    "--device",
+    "xc7k325tffg676-1",
+    "--json",
+    "/opt/mcpu-pcie-gen1-x4-v24-selector-fix/artifacts/input.json",
+    "-o",
+    "xdc=/opt/mcpu-pcie-gen1-x4-v24-selector-fix/tests/board-x4.xdc",
+    "--pre-place",
+    "/opt/mcpu-pcie-gen1-x4-v24-selector-fix/tools/clock-constraints.py",
+    "--seed",
+    "3",
+    "--freq",
+    "125",
+    "--threads",
+    "4",
+    "--write",
+    "/opt/mcpu-pcie-gen1-x4-v24-selector-fix/build/routed.json",
+    "--report",
+    "/opt/mcpu-pcie-gen1-x4-v24-selector-fix/build/timing.json",
+    "-o",
+    "fasm=/opt/mcpu-pcie-gen1-x4-v24-selector-fix/build/candidate.fasm"
+  ],
+  "returncode": 0,
+  "seconds": 203.10143852699997,
+  "tool_sha256": "0568e606fc8643f6478f3c52480fdba66300b405963ed1f31307d7140efba884",
+  "input_sha256": "7aade337e59c3631c8485fc03e0824f5b82a5d662524d332e450a896743df45e",
+  "scope": "V24 selector-preserving x4 endpoint implementation; no hardware acceptance"
+}

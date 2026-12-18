@@ -1,0 +1,148 @@
+{
+  "scope": "Device/package facts for published reference mapping; no PCB net continuity claim",
+  "pins": {
+    "G22": {
+      "pin": "G22",
+      "bank": "14",
+      "site": "IOB_X0Y124",
+      "tile": "LIOB33_X0Y123",
+      "pin_function": "IO_L13P_T2_MRCC_14"
+    },
+    "A12": {
+      "pin": "A12",
+      "bank": "16",
+      "site": "IOB_X0Y201",
+      "tile": "LIOB33_X0Y201",
+      "pin_function": "IO_L24N_T3_16"
+    },
+    "K6": {
+      "pin": "K6",
+      "bank": "115",
+      "site": "IPAD_X1Y10",
+      "tile": "GTX_COMMON_X219Y179",
+      "pin_function": "MGTREFCLK1P_115"
+    },
+    "K5": {
+      "pin": "K5",
+      "bank": "115",
+      "site": "IPAD_X1Y11",
+      "tile": "GTX_COMMON_X219Y179",
+      "pin_function": "MGTREFCLK1N_115"
+    },
+    "J4": {
+      "pin": "J4",
+      "bank": "115",
+      "site": "IPAD_X1Y31",
+      "tile": "GTX_CHANNEL_3_X219Y202",
+      "pin_function": "MGTXRXP3_115"
+    },
+    "J3": {
+      "pin": "J3",
+      "bank": "115",
+      "site": "IPAD_X1Y30",
+      "tile": "GTX_CHANNEL_3_X219Y202",
+      "pin_function": "MGTXRXN3_115"
+    },
+    "L4": {
+      "pin": "L4",
+      "bank": "115",
+      "site": "IPAD_X1Y25",
+      "tile": "GTX_CHANNEL_2_X219Y191",
+      "pin_function": "MGTXRXP2_115"
+    },
+    "L3": {
+      "pin": "L3",
+      "bank": "115",
+      "site": "IPAD_X1Y24",
+      "tile": "GTX_CHANNEL_2_X219Y191",
+      "pin_function": "MGTXRXN2_115"
+    },
+    "N4": {
+      "pin": "N4",
+      "bank": "115",
+      "site": "IPAD_X1Y7",
+      "tile": "GTX_CHANNEL_1_X219Y173",
+      "pin_function": "MGTXRXP1_115"
+    },
+    "N3": {
+      "pin": "N3",
+      "bank": "115",
+      "site": "IPAD_X1Y6",
+      "tile": "GTX_CHANNEL_1_X219Y173",
+      "pin_function": "MGTXRXN1_115"
+    },
+    "R4": {
+      "pin": "R4",
+      "bank": "115",
+      "site": "IPAD_X1Y1",
+      "tile": "GTX_CHANNEL_0_X219Y162",
+      "pin_function": "MGTXRXP0_115"
+    },
+    "R3": {
+      "pin": "R3",
+      "bank": "115",
+      "site": "IPAD_X1Y0",
+      "tile": "GTX_CHANNEL_0_X219Y162",
+      "pin_function": "MGTXRXN0_115"
+    },
+    "H2": {
+      "pin": "H2",
+      "bank": "115",
+      "site": "OPAD_X0Y7",
+      "tile": "GTX_CHANNEL_3_X219Y202",
+      "pin_function": "MGTXTXP3_115"
+    },
+    "H1": {
+      "pin": "H1",
+      "bank": "115",
+      "site": "OPAD_X0Y6",
+      "tile": "GTX_CHANNEL_3_X219Y202",
+      "pin_function": "MGTXTXN3_115"
+    },
+    "K2": {
+      "pin": "K2",
+      "bank": "115",
+      "site": "OPAD_X0Y5",
+      "tile": "GTX_CHANNEL_2_X219Y191",
+      "pin_function": "MGTXTXP2_115"
+    },
+    "K1": {
+      "pin": "K1",
+      "bank": "115",
+      "site": "OPAD_X0Y4",
+      "tile": "GTX_CHANNEL_2_X219Y191",
+      "pin_function": "MGTXTXN2_115"
+    },
+    "M2": {
+      "pin": "M2",
+      "bank": "115",
+      "site": "OPAD_X0Y3",
+      "tile": "GTX_CHANNEL_1_X219Y173",
+      "pin_function": "MGTXTXP1_115"
+    },
+    "M1": {
+      "pin": "M1",
+      "bank": "115",
+      "site": "OPAD_X0Y2",
+      "tile": "GTX_CHANNEL_1_X219Y173",
+      "pin_function": "MGTXTXN1_115"
+    },
+    "P2": {
+      "pin": "P2",
+      "bank": "115",
+      "site": "OPAD_X0Y1",
+      "tile": "GTX_CHANNEL_0_X219Y162",
+      "pin_function": "MGTXTXP0_115"
+    },
+    "P1": {
+      "pin": "P1",
+      "bank": "115",
+      "site": "OPAD_X0Y0",
+      "tile": "GTX_CHANNEL_0_X219Y162",
+      "pin_function": "MGTXTXN0_115"
+    }
+  },
+  "published_perst_standard": "LVCMOS33",
+  "bank16_voltage_source": "BaseC manufacturer specifies3.3V",
+  "exact_user_revision_verified": false
+}

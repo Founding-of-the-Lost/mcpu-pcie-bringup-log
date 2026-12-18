@@ -1,0 +1,37 @@
+{
+  "pass": true,
+  "scope": "All four CPLL and one QPLL selector controls preserved as authored; not route/timing/hardware success",
+  "checks": [
+    {
+      "cell": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[1].gt_wrapper_i.gtx_channel.gtxe2_channel_i",
+      "selector": "CPLLREFCLKSEL",
+      "value": 2,
+      "all_bits_driven": true
+    },
+    {
+      "cell": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].pipe_quad.gt_common_enabled.gt_common_int.gt_common_i.qpll_wrapper_i.gtx_common.gtxe2_common_i",
+      "selector": "QPLLREFCLKSEL",
+      "value": 2,
+      "all_bits_driven": true
+    },
+    {
+      "cell": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].gt_wrapper_i.gtx_channel.gtxe2_channel_i",
+      "selector": "CPLLREFCLKSEL",
+      "value": 2,
+      "all_bits_driven": true
+    },
+    {
+      "cell": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[3].gt_wrapper_i.gtx_channel.gtxe2_channel_i",
+      "selector": "CPLLREFCLKSEL",
+      "value": 2,
+      "all_bits_driven": true
+    },
+    {
+      "cell": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[2].gt_wrapper_i.gtx_channel.gtxe2_channel_i",
+      "selector": "CPLLREFCLKSEL",
+      "value": 2,
+      "all_bits_driven": true
+    }
+  ],
+  "tool_sha256": "0568e606fc8643f6478f3c52480fdba66300b405963ed1f31307d7140efba884"
+}

@@ -1,0 +1,107 @@
+{
+  "scope": "Read-only source/configuration research with writes limited to this new research report folder. No HDL, FASM, source tree, global report, host or hardware change.",
+  "recorded_utc": "2026-11-05T17:58:10.032576+00:00",
+  "outcome": "No new applicable RX-specific serializer correction identified in the compared revisions. This is a bounded negative finding, not proof of correct hardware reception.",
+  "sources": [
+    {
+      "repository": "openXC7/nextpnr-xilinx",
+      "revision": "0eae9fbb19dfb83cdd30d5048d8b0ba744180ad0",
+      "path": "xilinx/fasm.cc",
+      "git_blob_sha": "a07d7e5d6e633b7a6dab70a716f845185723547b",
+      "functions": {
+        "write_gtx_channel": 4739,
+        "write_gtx_pll": 4665
+      },
+      "url": "https://github.com/openXC7/nextpnr-xilinx/blob/0eae9fbb19dfb83cdd30d5048d8b0ba744180ad0/xilinx/fasm.cc"
+    },
+    {
+      "repository": "openXC7/nextpnr",
+      "revision": "f6504d2913b10157c8e45eb9f6c4b5916d67ee23",
+      "path": "himbaechel/uarch/xilinx/fasm.cc",
+      "git_blob_sha": "8662568fe5183a27525e91f8f28fe97e23fbf99d",
+      "functions": {
+        "write_gtx_channel": 4140,
+        "write_gtx_pll": 4065,
+        "quad_channel_drp_write_used": 3365,
+        "bits_from_string_default_definition": 4700
+      },
+      "url": "https://github.com/openXC7/nextpnr/blob/f6504d2913b10157c8e45eb9f6c4b5916d67ee23/himbaechel/uarch/xilinx/fasm.cc"
+    }
+  ],
+  "comparisons": [
+    {
+      "area": "GTXE2_CHANNEL RX attributes and clock inversions",
+      "finding": "RX numeric encodings, defaults and inversion feature generation are unchanged between the reviewed functions. Named validation booleans and formatting changes do not change emitted values."
+    },
+    {
+      "area": "RXCDR_CFG string handling",
+      "finding": "Legacy writer uses numeric as_bits. New writer accepts numeric bits or string-valued properties through bits_from_string_default. Current 72-bit numeric Yosys parameter is emitted identically, so this is not a correction for the running candidate.",
+      "current_parameter_hex": "0x03000023ff10200020",
+      "current_width_bits": 72,
+      "parameter_matches_emitted_fasm": true
+    },
+    {
+      "area": "COMMON ENABLE_DRP",
+      "finding": "Upstream PR 115 changes the criterion from the COMMON DRP clock to a nonconstant channel DRPWE in the same quad. Current candidate already has common/channel DRP clocks and a nonconstant channel DRPWE, so both criteria request the feature. It is already present in FASM and physically set in the serialized candidate.",
+      "primary_url": "https://github.com/openXC7/nextpnr/pull/115",
+      "current_common_and_channel_drpclk_prepack_bit": 805,
+      "current_channel_drpwe_prepack_bit": 574,
+      "serialized_feature": "GTX_COMMON_X219Y179.GTXE2_COMMON.ENABLE_DRP",
+      "physical_bits": [
+        {
+          "far": "0x00002c98",
+          "word": 50,
+          "bit": 13,
+          "set": true
+        },
+        {
+          "far": "0x00002c99",
+          "word": 50,
+          "bit": 13,
+          "set": true
+        }
+      ]
+    },
+    {
+      "area": "GTPE2-only fixes",
+      "finding": "PR 111 changes the GTP TXPI_SYNFREQ_PPM zero validation; PR 114 honors GTP COMMON PLL0/PLL1 reserved attributes. Neither implements a GTX CPLL RX correction for this design. GTX QPLL fixed defaults remain a separate limitation, but current PCIe channel uses CPLL.",
+      "primary_urls": [
+        "https://github.com/openXC7/nextpnr/pull/111",
+        "https://github.com/openXC7/nextpnr/pull/114"
+      ]
+    },
+    {
+      "area": "Reference buffer usage classification",
+      "finding": "PR 113 explicitly includes mixed GTX reference/fabric loads. Its applicable IN_USE discrepancy is already repaired in v14 and independently observed by the new ODIV2 activity. No further change to that feature is proposed.",
+      "primary_url": "https://github.com/openXC7/nextpnr/pull/113"
+    }
+  ],
+  "current_inputs_reviewed": {
+    "prepack": "/opt/mcpu-pcie-rx-diagnostic-v13/artifacts/endpoint-input.json",
+    "current_fasm": "/opt/mcpu-pcie-refclk-fabric-v14/routes/seed-3/endpoint.fasm",
+    "current_serialized_bits": "/opt/mcpu-pcie-refclk-fabric-v14/routes/seed-3/assembly/endpoint.bits",
+    "configuration_relationship": "v14 retains v13 native channel and logical routing; only the documented IBUFDS IN_USE feature is removed."
+  },
+  "physical_context_read_only": {
+    "collection": "collection-20261105-114312",
+    "frames_each_rx_and_frequency": 12,
+    "invalid_each": 0,
+    "direct_odiv2_peak_per_ms": 49909,
+    "direct_odiv2_50mhz_windows": 4580,
+    "mmcm_locked_seconds_nominal": 4.58048024,
+    "txdetectrx_rises": 1,
+    "phystatus_cycles": 8276,
+    "phystatus_raw_status_011_cycles": 1,
+    "rxvalid_cycles": 0,
+    "rxelecidle_low_cycles": 0,
+    "link_ever_high": false
+  },
+  "next_experiment_inference": "An independently clocked PRBS/near-end PMA loopback would provide more evidence than arbitrary RX analog changes, if its clock path, initialization, loopback mode and disabled external outputs are separately qualified. It would test only the selected internal path, not external termination, host transmission or PCIe enumeration.",
+  "limitations": [
+    "No AMD-generated GTX bitstream comparison was performed.",
+    "The existing XRay mapping audit shares the same database as assembly; it is not an independent silicon oracle.",
+    "Static serialization does not establish that runtime DRP transactions complete or leave the intended register state.",
+    "RXSTATUS011 is receiver-present evidence only during receiver detection; this observer does not retain complete simultaneous P1/TXDETECTRX qualification.",
+    "No hardware, JTAG, reset, programming, host power or flash action was taken by this research task."
+  ]
+}

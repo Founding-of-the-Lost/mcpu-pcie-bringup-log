@@ -1,0 +1,101 @@
+{
+  "scope": "Diagnostic build in progress, not programmed",
+  "files": [
+    {
+      "file": "pcie-mcpu-gen1-refclk1-v2\\artifacts\\DEPLOYED-VS-REFCLK1-FASM-DIFF.json",
+      "sha256": "771d240a194079ffb7e77ed2edfb43672b53691b351a9f2aab662a37325ef8d5"
+    },
+    {
+      "file": "pcie-mcpu-gen1-refclk1-v2\\artifacts\\REFCLK-CONSISTENCY-CONTROLS.json",
+      "sha256": "21f58a951dc7046b686dee894560b21b23e9b0873d558efa9426305cee885991"
+    },
+    {
+      "file": "pcie-mcpu-gen1-refclk1-v2\\artifacts\\REFCLK-REMAP-AUDIT.json",
+      "sha256": "63b41b59cad49722d2e1ef96d714cd0e8ead6e3e53fb3466ca6b24bb6f1b2a92"
+    },
+    {
+      "file": "pcie-mcpu-gen1-refclk1-v2\\artifacts\\REFCLK1-PACKED-AUDIT.json",
+      "sha256": "afb810789ea7ee6003cbe9856ec7db04b93f57af7ed68970e77f82e173d80a38"
+    },
+    {
+      "file": "pcie-mcpu-gen1-refclk1-v2\\artifacts\\ROUTED-REFCLK1-AUDIT.json",
+      "sha256": "736bcc6ae32833b26758bb25b393b200f7c05852f47d6b68aaa0874cf567de37"
+    },
+    {
+      "file": "pcie-mcpu-gen1-refclk1-v2\\routes\\seed-1\\clock_half.log",
+      "sha256": "2cd10fb5eedbb738b5a7fcc7c14e63da2d043572075039d2c88bbec458af3645"
+    },
+    {
+      "file": "pcie-mcpu-gen1-refclk1-v2\\routes\\seed-1\\RESULT.json",
+      "sha256": "e9272b6478d47c6fd9963d488dae2561848e2ff0f6dc8d60edf2a7e88eb12e03"
+    },
+    {
+      "file": "pcie-mcpu-gen1-refclk1-v2\\routes\\seed-1\\timing.json",
+      "sha256": "3a77daf47c78105e40a20ee1b4358b48b08ac0e29678cd4796a5696d9b5ecf1a"
+    },
+    {
+      "file": "pcie-mcpu-gen1-refclk1-v2\\routes\\seed-1\\assembly\\ASSEMBLY.json",
+      "sha256": "26a9bda4fb090473c2246732cdf3c70920ea6dd2b97e2e5d29381d3b2c53cb98"
+    },
+    {
+      "file": "pcie-mcpu-gen1-refclk1-v2\\routes\\seed-1\\assembly\\FRAME-ROUNDTRIP.json",
+      "sha256": "b3e3583d693f9f11081c9430cf7cdd7a4632917c69a203cd4d619d66f2c3fe1d"
+    },
+    {
+      "file": "pcie-mcpu-gen1-refclk1-v2\\routes\\seed-1\\assembly\\mcpu-gen1-refclk1-v2.bit",
+      "sha256": "01410059aaa2f8549af22d45fa3d5c0dc02f1f8dbd45406fe4a6d1faa3f7d384"
+    },
+    {
+      "file": "pcie-mcpu-gen1-refclk1-v2\\routes\\seed-1\\assembly\\NATIVE-CLOCK-AUDIT.json",
+      "sha256": "f4a08699e2c19273b6f9fe705f07047ea3cca6c44dd01c7f3e700069527e458c"
+    },
+    {
+      "file": "pcie-jtag-status-v3\\artifacts\\PROBE-MERGE-AUDIT.json",
+      "sha256": "22555ae0e5f6b176c612f3f2b897b88b9ffb7af5f894e5d3d286a04564322cec"
+    },
+    {
+      "file": "pcie-jtag-status-v3\\logs\\probe-protocol-test.log",
+      "sha256": "51fd7804144c3bf9617edf9534ef73a1f741adcfe045ab06bfaa1c7626c522d4"
+    },
+    {
+      "file": "pcie-jtag-status-v3\\rtl\\mcpu_pcie_status_probe.v",
+      "sha256": "61135240a48f0c3e8ec50d69a4e221c93355eb0cd14da6a0ce2aa23a4f751b5d"
+    },
+    {
+      "file": "pcie-jtag-status-v3\\tests\\board-family-lane0-reference.xdc",
+      "sha256": "d97e5fe130808ecb9a6a048397ad9100a5512aa75f45eaf3163f200f90edf464"
+    },
+    {
+      "file": "pcie-jtag-status-v3\\tests\\tb_status_probe.sv",
+      "sha256": "4d5d7b60f41afcee6548667315f08db498951a0a99fe9a0cef0d485092be3d78"
+    },
+    {
+      "file": "pcie-jtag-status-v3\\tools\\clock-constraints.py",
+      "sha256": "e914dd9721a875047e0a3923e15e4fdd43ee3750527ca1455d7ad98dc5888d34"
+    },
+    {
+      "file": "pcie-jtag-status-v3\\tools\\fix-gen1-clock-half.py",
+      "sha256": "c326f7617fb5f23f20fced28e50863761f255cd9183caa0724b22fe29b6ea15e"
+    },
+    {
+      "file": "pcie-jtag-status-v3\\tools\\run-status-buffered-reset.py",
+      "sha256": "b3642c5bfb4af2913b7890cd6be796cae59bc487d0557ce996cfb292943d0a9b"
+    },
+    {
+      "file": "pcie-jtag-status-v3\\tools\\run-status-implementation.py",
+      "sha256": "99a581ec0e9ae0c0c56e485e8de2d7c966223050565326092e9e88f961b73d98"
+    },
+    {
+      "file": "pcie-jtag-status-v3\\tools\\synth-probe.ys",
+      "sha256": "a4211034bdf10a4da33036f06e7d1c365f97aafad78853e8d8ff09f4bab176f7"
+    },
+    {
+      "file": "pcie-jtag-status-v3\\routes\\seed-1\\place.log",
+      "sha256": "6191030697794c3f19c8ffa4b67683b514a472f43fe94f9322d9e4f52c3aa59c"
+    },
+    {
+      "file": "pcie-jtag-status-v3\\routes\\seed-1\\RESULT.json",
+      "sha256": "335f705eeaba951b22e6209bdad553bb67470988d0c0a4938563a048615f7d5b"
+    }
+  ]
+}

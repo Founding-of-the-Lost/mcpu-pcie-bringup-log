@@ -1,0 +1,156 @@
+{
+  "scope": "Read-only status samples; asynchronous LTSSM can show mixed transitional values; no PCIe performance/energy proof",
+  "jtag_hz": 3000000,
+  "frames": [
+    {
+      "raw_hex": "001510314d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "rx_electrical_idle": true,
+      "user_reset": true,
+      "ltssm_raw": 0,
+      "system_progress_byte": 21,
+      "reference_gray_progress_byte": 0
+    },
+    {
+      "raw_hex": "004510314d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "rx_electrical_idle": true,
+      "user_reset": true,
+      "ltssm_raw": 0,
+      "system_progress_byte": 69,
+      "reference_gray_progress_byte": 0
+    },
+    {
+      "raw_hex": "007510314d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "rx_electrical_idle": true,
+      "user_reset": true,
+      "ltssm_raw": 0,
+      "system_progress_byte": 117,
+      "reference_gray_progress_byte": 0
+    },
+    {
+      "raw_hex": "00a510314d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "rx_electrical_idle": true,
+      "user_reset": true,
+      "ltssm_raw": 0,
+      "system_progress_byte": 165,
+      "reference_gray_progress_byte": 0
+    },
+    {
+      "raw_hex": "00d510314d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "rx_electrical_idle": true,
+      "user_reset": true,
+      "ltssm_raw": 0,
+      "system_progress_byte": 213,
+      "reference_gray_progress_byte": 0
+    },
+    {
+      "raw_hex": "000510314d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "rx_electrical_idle": true,
+      "user_reset": true,
+      "ltssm_raw": 0,
+      "system_progress_byte": 5,
+      "reference_gray_progress_byte": 0
+    },
+    {
+      "raw_hex": "003410314d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "rx_electrical_idle": true,
+      "user_reset": true,
+      "ltssm_raw": 0,
+      "system_progress_byte": 52,
+      "reference_gray_progress_byte": 0
+    },
+    {
+      "raw_hex": "006410314d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "rx_electrical_idle": true,
+      "user_reset": true,
+      "ltssm_raw": 0,
+      "system_progress_byte": 100,
+      "reference_gray_progress_byte": 0
+    },
+    {
+      "raw_hex": "009410314d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "rx_electrical_idle": true,
+      "user_reset": true,
+      "ltssm_raw": 0,
+      "system_progress_byte": 148,
+      "reference_gray_progress_byte": 0
+    },
+    {
+      "raw_hex": "00c310314d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "rx_electrical_idle": true,
+      "user_reset": true,
+      "ltssm_raw": 0,
+      "system_progress_byte": 195,
+      "reference_gray_progress_byte": 0
+    },
+    {
+      "raw_hex": "00f310314d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "rx_electrical_idle": true,
+      "user_reset": true,
+      "ltssm_raw": 0,
+      "system_progress_byte": 243,
+      "reference_gray_progress_byte": 0
+    },
+    {
+      "raw_hex": "002310314d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "rx_electrical_idle": true,
+      "user_reset": true,
+      "ltssm_raw": 0,
+      "system_progress_byte": 35,
+      "reference_gray_progress_byte": 0
+    }
+  ],
+  "invalid_frames": [],
+  "system_progress_observed": true,
+  "reference_progress_observed": false,
+  "ltssm_raw_observed": [
+    0
+  ]
+}

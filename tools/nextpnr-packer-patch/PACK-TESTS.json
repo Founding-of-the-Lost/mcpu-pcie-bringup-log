@@ -1,0 +1,28 @@
+{
+  "pass": true,
+  "scope": "Integration packing controls only; not routing, timing or hardware acceptance",
+  "tests": [
+    {
+      "name": "baseline-rejects-internal",
+      "returncode": 125,
+      "seconds": 0.4678120979999676,
+      "expected_pass": false
+    },
+    {
+      "name": "patched-internal",
+      "returncode": 0,
+      "seconds": 0.47030098900000894,
+      "expected_pass": true
+    },
+    {
+      "name": "patched-rejects-dedicated",
+      "returncode": 125,
+      "seconds": 0.3151208419999989,
+      "expected_pass": false
+    }
+  ],
+  "internal_clock_retained": true,
+  "dedicated_reference_restriction_retained": true,
+  "patched_binary_sha256": "8574964bb8ea18489b9b6f414704cdcad6c6763de6b57cd304dd59408289865b",
+  "positive_input_sha256": "9975784ee8a79b2b0b75de20eb1764a97bc45de0190dea363834946bce238812"
+}

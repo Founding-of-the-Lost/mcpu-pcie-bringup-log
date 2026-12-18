@@ -1,0 +1,22 @@
+The operation completed successfully.
+
+Windows Boot Loader
+-------------------
+identifier              {current}
+device                  partition=C:
+path                    \WINDOWS\system32\winload.efi
+description             Windows 11
+locale                  en-US
+inherit                 {bootloadersettings}
+recoverysequence        {1caa65ab-9f81-11ef-bdea-8a300eef49a6}
+displaymessageoverride  Recovery
+recoveryenabled         Yes
+testsigning             No
+isolatedcontext         Yes
+allowedinmemorysettings 0x15000075
+osdevice                partition=C:
+systemroot              \WINDOWS
+resumeobject            {1caa65a9-9f81-11ef-bdea-8a300eef49a6}
+nx                      OptIn
+bootmenupolicy          Standard
+hypervisorlaunchtype    Auto

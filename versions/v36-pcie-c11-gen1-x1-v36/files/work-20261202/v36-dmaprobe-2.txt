@@ -1,0 +1,42 @@
+--- test
+ok   1 zero + full readback (lines 0)
+ok   2 frame k=1 mask=0xffffffff -> MCPU sync (lines 1)
+ok   3 frame k=1 mask=0xffffffff -> full scan (lines 1)
+ok   4 frame k=7 mask=0xffffffff -> MCPU sync (lines 7)
+ok   5 frame k=7 mask=0xffffffff -> full scan (lines 7)
+ok   6 frame k=100 mask=0xffffffff -> MCPU sync (lines 99)
+ok   7 frame k=100 mask=0xffffffff -> full scan (lines 99)
+ok   8 frame k=3000 mask=0xffffffff -> MCPU sync (lines 2127)
+ok   9 frame k=3000 mask=0xffffffff -> full scan (lines 2126)
+ok  10 frame k=5000 mask=0x0 -> MCPU sync (lines 0)
+ok  11 frame k=5000 mask=0x0 -> full scan (lines 0)
+ok  12 frame k=50 mask=0x100 -> MCPU sync (lines 31)
+ok  13 frame k=50 mask=0x100 -> full scan (lines 25)
+ok  14 frame k=200000 mask=0xffffffff -> MCPU sync (lines 4096)
+ok  15 frame k=200000 mask=0xffffffff -> full scan (lines 4096)
+ok  16 frame k=64 mask=0x1 -> MCPU sync (lines 34)
+ok  17 frame k=64 mask=0x1 -> full scan (lines 29)
+ok  18 300 host writes (100 same-value) -> MCPU sync (lines 197)
+ok  19 zero again + full readback (lines 0)
+SCAN_TEST_PASS checks=19
+--- dmaprobe
+mcpu-scan-v36.exe : DMA_INFO: armed true, buffer 0x7183f000/0x45000, card status 0x6 (bit2 = bus master on), setup 
+0x0, PCI interface query 0xc00000bb
+At line:1 char:323
++ ... obe-2.txt'; & .\mcpu-scan-v36.exe --dma dmaprobe *>> 'C:\Users\<user>\ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (DMA_INFO: armed...uery 0xc00000bb:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+DMA armed: buffer bus 0x7183f000, 0x45000 bytes, card ops 0, dropped bursts 0
+step  1 start: empty dirty sync #0 (sequence word only): card status 0x6, ops 0
+step  2 start: empty dirty sync #1 (sequence word only): card status 0x6, ops 1
+step  3 start: empty dirty sync #2 (sequence word only): card status 0x6, ops 2
+step  4 start: frame k=1 -> DMA dirty sync of 1 lines: card status 0x6, ops 3
+        ok k=1 (1 lines)
+step  5 start: frame k=2 -> DMA dirty sync of 2 lines: card status 0x6, ops 4
+        ok k=2 (2 lines)
+step  6 start: frame k=3 -> DMA dirty sync of 3 lines: card status 0x6, ops 5
+thread 'main' panicked at src\bin\mcpu-scan.rs:145:17:
+DMA sequence 6 never arrived (raw 0x5000000); card status 0xffffffff
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

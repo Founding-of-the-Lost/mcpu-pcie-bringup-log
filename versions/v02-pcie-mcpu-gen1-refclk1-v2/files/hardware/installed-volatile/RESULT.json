@@ -1,0 +1,14 @@
+{
+  "scope": "Installed board volatile JTAG configuration test and Windows discovery attempt; no PCIe link success",
+  "candidate_sha256": "01410059aaa2f8549af22d45fa3d5c0dc02f1f8dbd45406fe4a6d1faa3f7d384",
+  "configuration_done_crc_pass": true,
+  "temperature_c": 31.3,
+  "vccint_v": 0.998,
+  "vccaux_v": 1.805,
+  "vccbram_v": 0.998,
+  "administrator_pnp_scan_exit_code": 0,
+  "present_xilinx_endpoints_after_rescan": 0,
+  "boot_flash_written": false,
+  "persistent_bitstream_still": "a70318f018a1e7e068dd362eac5a46bb159d38cb3a64e8ae1128535669541176",
+  "note": "User connected JTAG while installed. Monitored rails normal in sample; no claim of electrical isolation or power consumption measurement."
+}

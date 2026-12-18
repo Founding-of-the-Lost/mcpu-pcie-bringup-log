@@ -1,0 +1,21 @@
+{
+  "recorded_utc": "2026-11-04T07:26:40.097662+00:00",
+  "running_image": "v13-actual",
+  "candidate_sha256": "fed1ccfc3cb0ac25e7c4e98930f4a740bd9ecd097f802e6f3718598db41f7128",
+  "physical_instrumentation_validation_pass": true,
+  "physical_packets_valid": 72,
+  "physical_packets_invalid": 0,
+  "known50_control_count_per_ms": 50000,
+  "new_diagnostic_native_route_audit_complete": true,
+  "ready_for_retained_image_startup_capture": true,
+  "pcie_link_verified": false,
+  "v13_warm_restart_performed": false,
+  "post_load_direct_odiv2_count": 0,
+  "post_load_cpll_refclklost": true,
+  "post_load_cpll_fbclklost": false,
+  "factory_backup_has_hard_pcie_endpoint": false,
+  "one_time_next_login_collection_registered": true,
+  "host_restarted_by_agent": false,
+  "spi_flash_written": false,
+  "scope": "Instrumentation validated, PCIe still down. New reference-loss evidence is after reload only, not a v13 host-startup result."
+}

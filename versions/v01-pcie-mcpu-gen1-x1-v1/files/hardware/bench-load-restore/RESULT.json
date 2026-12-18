@@ -1,0 +1,124 @@
+{
+  "scope": "Physical volatile configuration acceptance plus C11 recovery verification; no PCIe physical link or Gen1 computational test",
+  "target": "Digilent/<JTAG-SERIAL>",
+  "device": "xc7k325t_0",
+  "candidate_sha256": "a70318f018a1e7e068dd362eac5a46bb159d38cb3a64e8ae1128535669541176",
+  "c11_restore_sha256": "4e6f30bc4d99197d231fc1b78d8afa2c5a25b0feae33d018a9e608731873e44f",
+  "volatile_candidate_load_pass": true,
+  "c11_restore_pass": true,
+  "persistent_flash_written": false,
+  "status_and_monitors": {
+    "BEFORE": {
+      "REGISTER.CONFIG_STATUS.BIT00_CRC_ERROR": "0",
+      "REGISTER.CONFIG_STATUS.BIT13_DONE_INTERNAL_SIGNAL_STATUS": "1",
+      "REGISTER.CONFIG_STATUS.BIT14_DONE_PIN": "1",
+      "REGISTER.CONFIG_STATUS.BIT15_IDCODE_ERROR": "0",
+      "REGISTER.CONFIG_STATUS.BIT16_SECURITY_ERROR": "0",
+      "REGISTER.CONFIG_STATUS.BIT17_SYSTEM_MONITOR_OVER-TEMP_ALARM_STATUS": "0",
+      "REGISTER.CONFIG_STATUS.BIT27_HMAC_ERROR": "0",
+      "REGISTER.CONFIG_STATUS.BIT29_BAD_PACKET_ERROR": "0",
+      "SYSMON.TEMPERATURE": "27.8",
+      "SYSMON.VCCINT": "0.999",
+      "SYSMON.VCCAUX": "1.803",
+      "SYSMON.VCCBRAM": "0.998"
+    },
+    "GEN1_CANDIDATE": {
+      "REGISTER.CONFIG_STATUS.BIT00_CRC_ERROR": "0",
+      "REGISTER.CONFIG_STATUS.BIT13_DONE_INTERNAL_SIGNAL_STATUS": "1",
+      "REGISTER.CONFIG_STATUS.BIT14_DONE_PIN": "1",
+      "REGISTER.CONFIG_STATUS.BIT15_IDCODE_ERROR": "0",
+      "REGISTER.CONFIG_STATUS.BIT16_SECURITY_ERROR": "0",
+      "REGISTER.CONFIG_STATUS.BIT17_SYSTEM_MONITOR_OVER-TEMP_ALARM_STATUS": "0",
+      "REGISTER.CONFIG_STATUS.BIT27_HMAC_ERROR": "0",
+      "REGISTER.CONFIG_STATUS.BIT29_BAD_PACKET_ERROR": "0",
+      "SYSMON.TEMPERATURE": "27.7",
+      "SYSMON.VCCINT": "0.998",
+      "SYSMON.VCCAUX": "1.804",
+      "SYSMON.VCCBRAM": "0.998"
+    },
+    "C11_RESTORED": {
+      "REGISTER.CONFIG_STATUS.BIT00_CRC_ERROR": "0",
+      "REGISTER.CONFIG_STATUS.BIT13_DONE_INTERNAL_SIGNAL_STATUS": "1",
+      "REGISTER.CONFIG_STATUS.BIT14_DONE_PIN": "1",
+      "REGISTER.CONFIG_STATUS.BIT15_IDCODE_ERROR": "0",
+      "REGISTER.CONFIG_STATUS.BIT16_SECURITY_ERROR": "0",
+      "REGISTER.CONFIG_STATUS.BIT17_SYSTEM_MONITOR_OVER-TEMP_ALARM_STATUS": "0",
+      "REGISTER.CONFIG_STATUS.BIT27_HMAC_ERROR": "0",
+      "REGISTER.CONFIG_STATUS.BIT29_BAD_PACKET_ERROR": "0",
+      "SYSMON.TEMPERATURE": "27.6",
+      "SYSMON.VCCINT": "0.998",
+      "SYSMON.VCCAUX": "1.803",
+      "SYSMON.VCCBRAM": "0.998"
+    }
+  },
+  "restored_c11_campaigns": {
+    "counter": {
+      "commands": 1281,
+      "marker": "SCRIPT_PASS",
+      "sha256": "eb5c7180f1777caeb43ef4a7c9496e21b0ea7019f79834bab6433885df299e7a"
+    },
+    "primary": {
+      "commands": 1599,
+      "marker": "CAMPAIGN_PASS",
+      "sha256": "382d467cbdebc17e34edb6ec5d814c9e445aaf7ac345b2db5463bac944de666b"
+    },
+    "context": {
+      "commands": 1089,
+      "marker": "SCRIPT_PASS",
+      "sha256": "98189f692c2a3764cfe606f95894b4a8825611a4093f343523a832bcd8072810"
+    }
+  },
+  "restored_c11_commands": 3969,
+  "files": [
+    {
+      "file": "read-only-preflight.tcl",
+      "sha256": "863a3be4452dadf9d40f92ed066950e76c9c368c9b892a2cb6fc9bed63810edd",
+      "bytes": 942
+    },
+    {
+      "file": "read-only-preflight.log",
+      "sha256": "a1c35e34ae3cc952196ebf02888c8f0b35ec00d6895ba656da935fa1ce7344cf",
+      "bytes": 6131
+    },
+    {
+      "file": "temporary-load-and-restore.tcl",
+      "sha256": "fef59ab3e790e30d2616d1a9addc55cf8938b447fcff9719b7b59a35134d6215",
+      "bytes": 2480
+    },
+    {
+      "file": "temporary-load-and-restore.log",
+      "sha256": "b546e50b633640724ad1b4badf07b922ce6df95e94458d248303c11d6efab1ee",
+      "bytes": 7951
+    },
+    {
+      "file": "restored-c11-context.log",
+      "sha256": "98189f692c2a3764cfe606f95894b4a8825611a4093f343523a832bcd8072810",
+      "bytes": 89766
+    },
+    {
+      "file": "restored-c11-counter.log",
+      "sha256": "eb5c7180f1777caeb43ef4a7c9496e21b0ea7019f79834bab6433885df299e7a",
+      "bytes": 28636
+    },
+    {
+      "file": "restored-c11-primary.log",
+      "sha256": "382d467cbdebc17e34edb6ec5d814c9e445aaf7ac345b2db5463bac944de666b",
+      "bytes": 19482
+    },
+    {
+      "file": "restored-c11-context-raw.jsonl",
+      "sha256": "ce07dfa47eddffd64272095fe44a25d8c368c7cb848c0d86bf51d301b7d47cae",
+      "bytes": 461736
+    },
+    {
+      "file": "restored-c11-counter-raw.jsonl",
+      "sha256": "6fc3519485d3ac85ba3b80a34b922486545a3333e4003e29ef084fa3b298bed6",
+      "bytes": 543144
+    },
+    {
+      "file": "restored-c11-primary-raw.jsonl",
+      "sha256": "8cc9587b98cdd0d5fdcb676739b4f55de4281a6be684eadc29dc69a84b9ad76f",
+      "bytes": 677976
+    }
+  ]
+}

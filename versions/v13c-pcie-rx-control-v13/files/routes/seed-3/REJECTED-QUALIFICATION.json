@@ -1,0 +1,6 @@
+{
+  "scope": "Offline receive diagnostic qualification only; no hardware load",
+  "run-implementation.py": 1,
+  "pass": false,
+  "error": "RuntimeError('run-implementation.py failed')"
+}

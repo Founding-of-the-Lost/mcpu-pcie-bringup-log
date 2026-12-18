@@ -1,0 +1,33 @@
+{
+  "scope": "Candidate correction, timing implementation pending; not loaded or flashed",
+  "files": [
+    {
+      "file": "artifacts\\REFCLK-CONSISTENCY-CONTROLS.json",
+      "sha256": "21f58a951dc7046b686dee894560b21b23e9b0873d558efa9426305cee885991"
+    },
+    {
+      "file": "artifacts\\REFCLK-REMAP-AUDIT.json",
+      "sha256": "63b41b59cad49722d2e1ef96d714cd0e8ead6e3e53fb3466ca6b24bb6f1b2a92"
+    },
+    {
+      "file": "artifacts\\REFCLK1-PACKED-AUDIT.json",
+      "sha256": "afb810789ea7ee6003cbe9856ec7db04b93f57af7ed68970e77f82e173d80a38"
+    },
+    {
+      "file": "tools\\apply-refclk-remap.py",
+      "sha256": "a5439eb1cd13a0014441e49729340cd3adfbf74f510229195c62d347a04bf750"
+    },
+    {
+      "file": "tools\\clock-constraints.py",
+      "sha256": "dc7ff1fe6d8028e1cda55d898dfa00fb27b0d43f095ac45cb78fea7796ad6ea8"
+    },
+    {
+      "file": "tools\\fix-gen1-clock-half.py",
+      "sha256": "c326f7617fb5f23f20fced28e50863761f255cd9183caa0724b22fe29b6ea15e"
+    },
+    {
+      "file": "tools\\run-refclk1-implementation.py",
+      "sha256": "2b74c2683d10e2f07097ad5dfd8beb6bac942ab22371a977f0bd6c8e0b213337"
+    }
+  ]
+}

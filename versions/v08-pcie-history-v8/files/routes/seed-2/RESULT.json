@@ -1,0 +1,40 @@
+{
+  "scope": "Offline full MCPU + read-only history diagnostic. No automatic hardware load.",
+  "stages": {
+    "place": {
+      "returncode": 0,
+      "seconds": 327.365997014
+    },
+    "route": {
+      "returncode": 0,
+      "seconds": 962.408290398
+    }
+  },
+  "fmax": {
+    "clk125_clk": {
+      "achieved": 193.05,
+      "constraint": 125.0
+    },
+    "from179_clk": {
+      "achieved": 61.93,
+      "constraint": 50.0
+    },
+    "from558_clk": {
+      "achieved": 176.93,
+      "constraint": 125.0
+    },
+    "history.tck_clk": {
+      "achieved": 105.13,
+      "constraint": 50.0
+    },
+    "pclk_clk": {
+      "achieved": 184.67,
+      "constraint": 125.0
+    },
+    "s7pciephy_clkin_signal": {
+      "achieved": 239.01,
+      "constraint": 100.0
+    }
+  },
+  "all_reported_clocks_pass": true
+}

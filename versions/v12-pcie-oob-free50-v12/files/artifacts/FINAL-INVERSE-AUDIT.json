@@ -1,0 +1,10 @@
+{
+  "pass": true,
+  "scope": "Revert intended one native OOB-input override and remove additive observer to exactly restore qualifiedv10",
+  "native_input": {
+    "CLKRSVD0": 784,
+    "source": "buffered50MHzfrom179_clk"
+  },
+  "observer_input_same_native_net": true,
+  "exact_inverse": true
+}

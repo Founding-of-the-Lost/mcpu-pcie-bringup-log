@@ -1,0 +1,16 @@
+{
+  "returncode": 0,
+  "seconds": 4.380563335000005,
+  "command": [
+    "/opt/mcpu-toolchain-source/nextpnr-himbaechel-evaluation/build-evaluation/nextpnr-himbaechel",
+    "--device",
+    "xc7k325tffg676-1",
+    "--json",
+    "/opt/mcpu-pcie-himbaechel-evaluation-v1/unused-common-refclk-fix/endpoint-input.json",
+    "-o",
+    "xdc=/opt/mcpu-pcie-mcpu-x1-v1/tests/board-family-lane0-reference.xdc",
+    "--pack-only",
+    "--write",
+    "/opt/mcpu-pcie-himbaechel-evaluation-v1/unused-common-refclk-fix/packed.json"
+  ]
+}

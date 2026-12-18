@@ -1,0 +1,51 @@
+{
+  "all_external_pads_input_only": true,
+  "no_gtx_channel_or_pcie_transmitter": true,
+  "expected_pins": {
+    "clk50": "G22",
+    "ref_p[0]": "H6",
+    "ref_n[0]": "H5",
+    "ref_p[1]": "K6",
+    "ref_n[1]": "K5",
+    "ref_p[2]": "D6",
+    "ref_n[2]": "D5",
+    "ref_p[3]": "F6",
+    "ref_n[3]": "F5"
+  },
+  "required_domains": {
+    "sys_clk": 50,
+    "logic_core.tck_clk": 50,
+    "ref_clk[0]": 200,
+    "ref_clk[1]": 200,
+    "ref_clk[2]": 200,
+    "ref_clk[3]": 200
+  },
+  "fmax": {
+    "logic_core.tck_clk": {
+      "achieved": 271.52,
+      "constraint": 50.0
+    },
+    "ref_clk[0]": {
+      "achieved": 247.95,
+      "constraint": 200.0
+    },
+    "ref_clk[1]": {
+      "achieved": 291.63,
+      "constraint": 200.0
+    },
+    "ref_clk[2]": {
+      "achieved": 281.85,
+      "constraint": 200.0
+    },
+    "ref_clk[3]": {
+      "achieved": 270.93,
+      "constraint": 200.0
+    },
+    "sys_clk": {
+      "achieved": 292.83,
+      "constraint": 50.0
+    }
+  },
+  "BSCAN_chain": 2,
+  "simulation": "PASS"
+}

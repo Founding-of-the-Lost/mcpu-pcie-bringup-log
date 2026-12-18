@@ -1,0 +1,9 @@
+{
+  "scope": "Offline frequency diagnostic qualification only; no hardware load",
+  "run-implementation.py": 0,
+  "check-timing.py": 0,
+  "assemble.py": 0,
+  "audit-receiver-serialized.py": 0,
+  "pass": true,
+  "candidate_sha256": "b1699ac77ccb2aa3a4077ae21c15a8f2068f01b20f2093252d28bad5acb23059"
+}

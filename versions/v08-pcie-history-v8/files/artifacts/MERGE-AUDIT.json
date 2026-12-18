@@ -1,0 +1,97 @@
+{
+  "pass": true,
+  "probe_only_added_cells": 1266,
+  "new_bit_range": [
+    112506,
+    113828
+  ],
+  "bindings": {
+    "sys_clk": [
+      81864
+    ],
+    "txout_clk": [
+      89230
+    ],
+    "flags": [
+      54828,
+      75514,
+      86821,
+      62276,
+      89242,
+      87788,
+      91152,
+      91153,
+      87787,
+      87305,
+      10819,
+      87972,
+      75259,
+      54827,
+      "0",
+      87304
+    ],
+    "ltssm": [
+      87977,
+      87978,
+      87979,
+      87980,
+      87981,
+      87982
+    ]
+  },
+  "startup_clock_changes": [
+    [
+      "$auto$ff.cc:337:slice$300720.genblk2.genblk1.genblk1.genblk1.genblk1.genblk1.fpga_srl_0",
+      "CLK"
+    ],
+    [
+      "$auto$ff.cc:337:slice$300720.genblk2.genblk1.genblk1.genblk1.genblk1.genblk1.fpga_srl_1",
+      "CLK"
+    ],
+    [
+      "$auto$ff.cc:337:slice$300720.genblk2.genblk1.genblk1.genblk1.genblk1.genblk1.fpga_srl_2",
+      "CLK"
+    ],
+    [
+      "$auto$ff.cc:337:slice$300720.genblk2.genblk1.genblk1.genblk1.genblk1.genblk1.fpga_srl_3",
+      "CLK"
+    ],
+    [
+      "$auto$ff.cc:337:slice$300840",
+      "C"
+    ],
+    [
+      "$auto$ff.cc:337:slice$300841",
+      "CLK"
+    ],
+    [
+      "$auto$ff.cc:337:slice$300848.genblk2.genblk1.genblk1.genblk1.genblk1.fpga_srl_0",
+      "CLK"
+    ],
+    [
+      "$auto$ff.cc:337:slice$300848.genblk2.genblk1.genblk1.genblk1.genblk1.fpga_srl_1",
+      "CLK"
+    ],
+    [
+      "$auto$ff.cc:337:slice$300848.genblk2.genblk1.genblk1.genblk1.genblk1.fpga_srl_2",
+      "CLK"
+    ]
+  ],
+  "mmcm_parameter_changes": {
+    "CLKFBOUT_MULT_F": "10.000000",
+    "CLKOUT0_DIVIDE_F": "1000",
+    "CLKOUT1_DIVIDE": "100",
+    "CLKOUT2_DIVIDE": "1000",
+    "CLKOUT3_DIVIDE": "1000"
+  },
+  "inverse_restores_original_v2_exactly": true,
+  "probe_drives_no_functional_input": true,
+  "native_output_ports_added": false,
+  "clock_placement_constraints": [
+    "BUFG_1:Y18",
+    "BUFG_3:Y19",
+    "BUFG_4:Y20",
+    "BUFG_5:Y16",
+    "history.TCK:Y17"
+  ]
+}

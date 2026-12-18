@@ -1,0 +1,30 @@
+{
+  "scope": "Input-only divided-clock crosscheck, shared analog defaults present, no GTX channels/transmitters",
+  "fmax": {
+    "logic_core.tck_clk": {
+      "achieved": 418.06,
+      "constraint": 50.0
+    },
+    "ref_clk[0]": {
+      "achieved": 284.33,
+      "constraint": 200.0
+    },
+    "ref_clk[1]": {
+      "achieved": 283.29,
+      "constraint": 200.0
+    },
+    "ref_clk[2]": {
+      "achieved": 281.85,
+      "constraint": 200.0
+    },
+    "ref_clk[3]": {
+      "achieved": 277.7,
+      "constraint": 200.0
+    },
+    "sys_clk": {
+      "achieved": 286.7,
+      "constraint": 50.0
+    }
+  },
+  "four_ODIV2_to_BUFG_paths_verified": true
+}

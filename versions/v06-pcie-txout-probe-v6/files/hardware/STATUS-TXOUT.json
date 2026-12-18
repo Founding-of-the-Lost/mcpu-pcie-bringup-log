@@ -1,0 +1,156 @@
+{
+  "scope": "Read-only alternate TXOUT/MMCM reset probe: counter monitors MMCM input, bits36/37 are MMCM_RST/GT_TX_RESET; asynchronous LTSSM can show mixed transitional values; no PCIe performance/energy proof",
+  "jtag_hz": 3000000,
+  "frames": [
+    {
+      "raw_hex": "00cc10014d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "mmcm_reset": false,
+      "gt_tx_reset": false,
+      "ltssm_raw": 0,
+      "system_progress_byte": 204,
+      "txout_gray_progress_byte": 0
+    },
+    {
+      "raw_hex": "00fb10014d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "mmcm_reset": false,
+      "gt_tx_reset": false,
+      "ltssm_raw": 0,
+      "system_progress_byte": 251,
+      "txout_gray_progress_byte": 0
+    },
+    {
+      "raw_hex": "002b10014d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "mmcm_reset": false,
+      "gt_tx_reset": false,
+      "ltssm_raw": 0,
+      "system_progress_byte": 43,
+      "txout_gray_progress_byte": 0
+    },
+    {
+      "raw_hex": "005a10014d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "mmcm_reset": false,
+      "gt_tx_reset": false,
+      "ltssm_raw": 0,
+      "system_progress_byte": 90,
+      "txout_gray_progress_byte": 0
+    },
+    {
+      "raw_hex": "008a10014d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "mmcm_reset": false,
+      "gt_tx_reset": false,
+      "ltssm_raw": 0,
+      "system_progress_byte": 138,
+      "txout_gray_progress_byte": 0
+    },
+    {
+      "raw_hex": "00b910014d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "mmcm_reset": false,
+      "gt_tx_reset": false,
+      "ltssm_raw": 0,
+      "system_progress_byte": 185,
+      "txout_gray_progress_byte": 0
+    },
+    {
+      "raw_hex": "00e910014d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "mmcm_reset": false,
+      "gt_tx_reset": false,
+      "ltssm_raw": 0,
+      "system_progress_byte": 233,
+      "txout_gray_progress_byte": 0
+    },
+    {
+      "raw_hex": "001910014d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "mmcm_reset": false,
+      "gt_tx_reset": false,
+      "ltssm_raw": 0,
+      "system_progress_byte": 25,
+      "txout_gray_progress_byte": 0
+    },
+    {
+      "raw_hex": "004a10014d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "mmcm_reset": false,
+      "gt_tx_reset": false,
+      "ltssm_raw": 0,
+      "system_progress_byte": 74,
+      "txout_gray_progress_byte": 0
+    },
+    {
+      "raw_hex": "007910014d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "mmcm_reset": false,
+      "gt_tx_reset": false,
+      "ltssm_raw": 0,
+      "system_progress_byte": 121,
+      "txout_gray_progress_byte": 0
+    },
+    {
+      "raw_hex": "00a910014d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "mmcm_reset": false,
+      "gt_tx_reset": false,
+      "ltssm_raw": 0,
+      "system_progress_byte": 169,
+      "txout_gray_progress_byte": 0
+    },
+    {
+      "raw_hex": "00d910014d435053",
+      "perst_n": true,
+      "mmcm_locked": false,
+      "cpll_locked": false,
+      "user_link_up": false,
+      "mmcm_reset": false,
+      "gt_tx_reset": false,
+      "ltssm_raw": 0,
+      "system_progress_byte": 217,
+      "txout_gray_progress_byte": 0
+    }
+  ],
+  "invalid_frames": [],
+  "system_progress_observed": true,
+  "txout_progress_observed": false,
+  "ltssm_raw_observed": [
+    0
+  ]
+}

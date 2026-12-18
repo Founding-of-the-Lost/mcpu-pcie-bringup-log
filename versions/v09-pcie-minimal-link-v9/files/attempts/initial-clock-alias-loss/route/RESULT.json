@@ -1,0 +1,9 @@
+{
+  "scope": "Offline full MCPU + read-only history diagnostic. No automatic hardware load.",
+  "stages": {
+    "place": {
+      "returncode": 255,
+      "seconds": 1.119130510000005
+    }
+  }
+}

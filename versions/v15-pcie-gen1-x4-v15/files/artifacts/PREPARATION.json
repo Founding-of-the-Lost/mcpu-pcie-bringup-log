@@ -1,0 +1,279 @@
+{
+  "pass": true,
+  "scope": "Gen1x4 source preparation/binding, not timing or physical qualification",
+  "startup_clock_rebindings": [
+    {
+      "cell": "$auto$ff.cc:337:slice$30397.genblk2.genblk1.genblk1.genblk1.genblk1.genblk1.fpga_srl_0",
+      "port": "CLK",
+      "old": [
+        3119
+      ]
+    },
+    {
+      "cell": "$auto$ff.cc:337:slice$30397.genblk2.genblk1.genblk1.genblk1.genblk1.genblk1.fpga_srl_1",
+      "port": "CLK",
+      "old": [
+        3119
+      ]
+    },
+    {
+      "cell": "$auto$ff.cc:337:slice$30397.genblk2.genblk1.genblk1.genblk1.genblk1.genblk1.fpga_srl_2",
+      "port": "CLK",
+      "old": [
+        3119
+      ]
+    },
+    {
+      "cell": "$auto$ff.cc:337:slice$30397.genblk2.genblk1.genblk1.genblk1.genblk1.genblk1.fpga_srl_3",
+      "port": "CLK",
+      "old": [
+        3119
+      ]
+    },
+    {
+      "cell": "$auto$ff.cc:337:slice$30517",
+      "port": "C",
+      "old": [
+        3119
+      ]
+    },
+    {
+      "cell": "$auto$ff.cc:337:slice$30518",
+      "port": "CLK",
+      "old": [
+        3119
+      ]
+    },
+    {
+      "cell": "$auto$ff.cc:337:slice$30525.genblk2.genblk1.genblk1.genblk1.genblk1.fpga_srl_0",
+      "port": "CLK",
+      "old": [
+        3119
+      ]
+    },
+    {
+      "cell": "$auto$ff.cc:337:slice$30525.genblk2.genblk1.genblk1.genblk1.genblk1.fpga_srl_1",
+      "port": "CLK",
+      "old": [
+        3119
+      ]
+    },
+    {
+      "cell": "$auto$ff.cc:337:slice$30525.genblk2.genblk1.genblk1.genblk1.genblk1.fpga_srl_2",
+      "port": "CLK",
+      "old": [
+        3119
+      ]
+    }
+  ],
+  "native_refclk1_and_oob50_lanes": 4,
+  "logical_lane_to_gtx_site": {
+    "0": "GTXE2_CHANNEL_X0Y3",
+    "1": "GTXE2_CHANNEL_X0Y2",
+    "2": "GTXE2_CHANNEL_X0Y1",
+    "3": "GTXE2_CHANNEL_X0Y0"
+  },
+  "clocking": "Integer10/8,125MHz active MMCM outputs; independent50MHz startup/OOB/loss detector",
+  "bar0_disabled_after_generation": true,
+  "observer_native_input_preservation": true,
+  "legacy_observer_boundary_bindings": [
+    {
+      "old_bit": 784,
+      "new_bit": 5538,
+      "binding": "lane0 GTX.CLKRSVD"
+    },
+    {
+      "old_bit": 801,
+      "new_bit": 2908,
+      "binding": "lane0 GTX.CPLLLOCK"
+    },
+    {
+      "old_bit": 1022,
+      "new_bit": 3132,
+      "binding": "lane0 GTX.CPLLPD"
+    },
+    {
+      "old_bit": 578,
+      "new_bit": 1741,
+      "binding": "lane0 GTX.CPLLRESET"
+    },
+    {
+      "old_bit": 1005,
+      "new_bit": 2817,
+      "binding": "lane0 GTX.GTRXRESET"
+    },
+    {
+      "old_bit": 545,
+      "new_bit": 1708,
+      "binding": "lane0 GTX.PHYSTATUS"
+    },
+    {
+      "old_bit": 252,
+      "new_bit": 983,
+      "binding": "lane0 GTX.RXELECIDLE"
+    },
+    {
+      "old_bit": 2305,
+      "new_bit": 3296,
+      "binding": "lane0 GTX.RXPD"
+    },
+    {
+      "old_bit": 2306,
+      "new_bit": 3297,
+      "binding": "lane0 GTX.RXPD"
+    },
+    {
+      "old_bit": 967,
+      "new_bit": 3029,
+      "binding": "lane0 GTX.RXRESETDONE"
+    },
+    {
+      "old_bit": 282,
+      "new_bit": 990,
+      "binding": "lane0 GTX.RXSTATUS"
+    },
+    {
+      "old_bit": 280,
+      "new_bit": 988,
+      "binding": "lane0 GTX.RXSTATUS"
+    },
+    {
+      "old_bit": 593,
+      "new_bit": 1939,
+      "binding": "lane0 GTX.RXSTATUS"
+    },
+    {
+      "old_bit": 1004,
+      "new_bit": 2816,
+      "binding": "lane0 GTX.RXUSERRDY"
+    },
+    {
+      "old_bit": 785,
+      "new_bit": 2529,
+      "binding": "lane0 GTX.RXUSRCLK"
+    },
+    {
+      "old_bit": 256,
+      "new_bit": 981,
+      "binding": "lane0 GTX.RXVALID"
+    },
+    {
+      "old_bit": 2482,
+      "new_bit": 3320,
+      "binding": "lane0 GTX.TXDETECTRX"
+    },
+    {
+      "old_bit": 991,
+      "new_bit": 3030,
+      "binding": "lane0 GTX.TXELECIDLE"
+    },
+    {
+      "old_bit": 968,
+      "new_bit": 3028,
+      "binding": "lane0 GTX.TXRESETDONE"
+    },
+    {
+      "old_bit": 33364,
+      "new_bit": 5539,
+      "binding": "lane0 GTX.CPLLREFCLKLOST"
+    },
+    {
+      "old_bit": 33365,
+      "new_bit": 5540,
+      "binding": "lane0 GTX.CPLLFBCLKLOST"
+    },
+    {
+      "old_bit": 1027,
+      "new_bit": 3137,
+      "binding": "hard PCIe.PLLTSSMSTATE"
+    },
+    {
+      "old_bit": 1028,
+      "new_bit": 3138,
+      "binding": "hard PCIe.PLLTSSMSTATE"
+    },
+    {
+      "old_bit": 1029,
+      "new_bit": 3139,
+      "binding": "hard PCIe.PLLTSSMSTATE"
+    },
+    {
+      "old_bit": 1030,
+      "new_bit": 3140,
+      "binding": "hard PCIe.PLLTSSMSTATE"
+    },
+    {
+      "old_bit": 1031,
+      "new_bit": 3141,
+      "binding": "hard PCIe.PLLTSSMSTATE"
+    },
+    {
+      "old_bit": 1032,
+      "new_bit": 3142,
+      "binding": "hard PCIe.PLLTSSMSTATE"
+    },
+    {
+      "old_bit": 1067,
+      "new_bit": 3176,
+      "binding": "MMCM.CLKIN1"
+    },
+    {
+      "old_bit": 601,
+      "new_bit": 2023,
+      "binding": "MMCM.LOCKED"
+    },
+    {
+      "old_bit": 1079,
+      "new_bit": 3188,
+      "binding": "MMCM.RST"
+    },
+    {
+      "old_bit": 33363,
+      "new_bit": 5541,
+      "binding": "reference buffer.ODIV2"
+    },
+    {
+      "old_bit": 290,
+      "new_bit": 1194,
+      "binding": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].gt_wrapper_i.GT_CPLLRESET"
+    },
+    {
+      "old_bit": 381,
+      "new_bit": 1586,
+      "binding": "pcie_s7.inst.inst.bridge_reset_d"
+    },
+    {
+      "old_bit": 382,
+      "new_bit": 1716,
+      "binding": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.PIPE_RESET_N"
+    },
+    {
+      "old_bit": 542,
+      "new_bit": 1704,
+      "binding": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].pipe_user_i.pclk_sel_reg2"
+    },
+    {
+      "old_bit": 971,
+      "new_bit": 1587,
+      "binding": "pcie_s7.inst.inst.pcie_top_i.axi_basic_top.trn_lnk_up"
+    }
+  ],
+  "bscan_chains": [
+    2,
+    3,
+    4,
+    1
+  ],
+  "simulation_only_bram_prints_removed": [
+    {
+      "cell": "$flatten\\pcie_s7.$690",
+      "format": "[{0:> 20t}] \\pcie_s7 ROWS_TX {32:=0d-s} COLS_TX {32:=0d-s}\n"
+    },
+    {
+      "cell": "$flatten\\pcie_s7.$691",
+      "format": "[{0:> 20t}] \\pcie_s7 ROWS_RX {32:=0d-s} COLS_RX {32:=0d-s}\n"
+    }
+  ],
+  "copied_observer_cells": 8208,
+  "cell_count": 12047
+}

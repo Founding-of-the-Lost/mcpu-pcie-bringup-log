@@ -1,0 +1,1 @@
+Rejected packing/placement: unconstrained new diagnostic BUFG collided with fixed original BUFG_5 atBUFGCTRL_X0Y16. No bitstream produced or hardware load. Pin control-only diagnostic buffer to the free site already used by qualified actualv13.

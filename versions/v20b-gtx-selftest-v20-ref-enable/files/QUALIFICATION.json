@@ -1,0 +1,29 @@
+{
+  "pass": true,
+  "scope": "Controlled two-static-bit experiment; functional requirement/meaning is a hardware hypothesis, not a confirmed fix or production recommendation",
+  "candidate_sha256": "81d150306d21040fb244d6a9e3effb3435708579c974be48b9bbe11116625d17",
+  "parent_sha256": "c01bdf8c193a07df945d5950fbd7bb18a62cd5a1aabdf131ae70ff57e305425d",
+  "non_ecc_bit_changes": [
+    [
+      11422,
+      79,
+      10
+    ],
+    [
+      11423,
+      79,
+      9
+    ]
+  ],
+  "ecc_bit_changes": 0,
+  "features_added": [
+    "GTX_CHANNEL_3_X219Y202.GTXE2_CHANNEL.GTREFCLK0_USED",
+    "GTX_CHANNEL_3_X219Y202.GTXE2_CHANNEL.GTREFCLK1_USED"
+  ],
+  "all_other_non_ecc_frame_bits_identical": true,
+  "frame_roundtrip_pass": true,
+  "external_tx_inhibition_unchanged": true,
+  "packet_version_retained": 20,
+  "hardware_tested": false,
+  "flash_written": false
+}

@@ -1,0 +1,37 @@
+{
+  "scope": "Packed flip-flop clock coverage only, not full timing closure or analog clock validation",
+  "flip_flops": 23203,
+  "domains": [
+    {
+      "net": "from179_clk",
+      "flip_flops": 21453,
+      "mhz": 50
+    },
+    {
+      "net": "from558_clk",
+      "flip_flops": 530,
+      "mhz": 250
+    },
+    {
+      "net": "s7pciephy_clkin_signal",
+      "flip_flops": 8,
+      "mhz": 100
+    },
+    {
+      "net": "pclk_clk",
+      "flip_flops": 822,
+      "mhz": 250
+    },
+    {
+      "net": "clk125_clk",
+      "flip_flops": 389,
+      "mhz": 125
+    },
+    {
+      "net": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.gt_cpllpdrefclk",
+      "flip_flops": 1,
+      "mhz": 100
+    }
+  ],
+  "all_flip_flop_domains_have_explicit_frequency": true
+}

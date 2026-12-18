@@ -1,0 +1,99 @@
+{
+  "scope": "Hypothesis correction for physical IBUFDS_GTE2_X0Y1 versus logical GTREFCLK0 mismatch; not proven root cause or hardware acceptance",
+  "source_sha256": "1da091373d93549debd9d8f524dd9a6b59fa9c2eb2bc036248aec0110f5cad15",
+  "output_sha256": "3d5b536d7dc0c2ac94866c2ac15d3717d3928398031616d16f3b640a9feebe90",
+  "changes": [
+    {
+      "cell": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].gt_wrapper_i.gtx_channel.gtxe2_channel_i",
+      "category": "connections",
+      "key": "GTREFCLK0",
+      "before": [
+        89248
+      ],
+      "after": [
+        "0"
+      ]
+    },
+    {
+      "cell": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].gt_wrapper_i.gtx_channel.gtxe2_channel_i",
+      "category": "connections",
+      "key": "GTREFCLK1",
+      "before": [
+        "0"
+      ],
+      "after": [
+        89248
+      ]
+    },
+    {
+      "cell": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].gt_wrapper_i.gtx_channel.gtxe2_channel_i",
+      "category": "connections",
+      "key": "CPLLREFCLKSEL",
+      "before": [
+        "1",
+        "0",
+        "0"
+      ],
+      "after": [
+        "0",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "cell": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].gt_wrapper_i.gtx_channel.gtxe2_channel_i",
+      "category": "parameters",
+      "key": "SIM_CPLLREFCLK_SEL",
+      "before": "001",
+      "after": "010"
+    },
+    {
+      "cell": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].pipe_quad.gt_common_enabled.gt_common_int.gt_common_i.qpll_wrapper_i.gtx_common.gtxe2_common_i",
+      "category": "connections",
+      "key": "GTREFCLK0",
+      "before": [
+        89248
+      ],
+      "after": [
+        "0"
+      ]
+    },
+    {
+      "cell": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].pipe_quad.gt_common_enabled.gt_common_int.gt_common_i.qpll_wrapper_i.gtx_common.gtxe2_common_i",
+      "category": "connections",
+      "key": "GTREFCLK1",
+      "before": [
+        "0"
+      ],
+      "after": [
+        89248
+      ]
+    },
+    {
+      "cell": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].pipe_quad.gt_common_enabled.gt_common_int.gt_common_i.qpll_wrapper_i.gtx_common.gtxe2_common_i",
+      "category": "connections",
+      "key": "QPLLREFCLKSEL",
+      "before": [
+        "1",
+        "0",
+        "0"
+      ],
+      "after": [
+        "0",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "cell": "pcie_s7.inst.inst.gt_top_i.pipe_wrapper_i.pipe_lane[0].pipe_quad.gt_common_enabled.gt_common_int.gt_common_i.qpll_wrapper_i.gtx_common.gtxe2_common_i",
+      "category": "parameters",
+      "key": "SIM_QPLLREFCLK_SEL",
+      "before": "001",
+      "after": "010"
+    }
+  ],
+  "inverse_restores_original": true,
+  "reference_source_and_all_other_logic_unchanged": true,
+  "physical_buffer_from_deployed_routed_netlist": "IBUFDS_GTE2_X0Y1",
+  "expected_new_native_input_index": 1
+}

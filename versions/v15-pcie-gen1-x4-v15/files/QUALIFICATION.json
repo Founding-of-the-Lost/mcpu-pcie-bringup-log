@@ -1,0 +1,92 @@
+{
+  "pass": true,
+  "scope": "Source/routed/setup/frame/database-relative serialization qualification only; not full hold/CDC or physical PCIe success",
+  "seed": 8,
+  "candidate_sha256": "c5a7145dcafee872c7f913fcbc69019c45f96cf5a9dcfd049ef39f9a2ad49ad0",
+  "frame_words_checked": 2812850,
+  "ecc_low13bits_excluded_from_roundtrip": true,
+  "all_four_gtx_receiver_fields": [
+    {
+      "logical_lane": 0,
+      "site": "GTXE2_CHANNEL_X0Y3",
+      "tile": "GTX_CHANNEL_3_X219Y202",
+      "serialized_fields": {
+        "PCS_RSVD_ATTR": "0x1cf",
+        "RXOOB_CFG": "0x6",
+        "RX_BIAS_CFG": "0x4",
+        "RX_CM_SEL": "0x3",
+        "RX_CM_TRIM": "0x2",
+        "RXCDR_CFG": "0x3000023ff10200020",
+        "RX_CLK25_DIV": "0x3",
+        "TX_RXDETECT_CFG": "0x64",
+        "TX_RXDETECT_REF": "0x3",
+        "RXOUT_DIV": "0x1"
+      },
+      "oob_power_enabled": true,
+      "negative_oob_bit_flip_rejected": true
+    },
+    {
+      "logical_lane": 1,
+      "site": "GTXE2_CHANNEL_X0Y2",
+      "tile": "GTX_CHANNEL_2_X219Y191",
+      "serialized_fields": {
+        "PCS_RSVD_ATTR": "0x1cf",
+        "RXOOB_CFG": "0x6",
+        "RX_BIAS_CFG": "0x4",
+        "RX_CM_SEL": "0x3",
+        "RX_CM_TRIM": "0x2",
+        "RXCDR_CFG": "0x3000023ff10200020",
+        "RX_CLK25_DIV": "0x3",
+        "TX_RXDETECT_CFG": "0x64",
+        "TX_RXDETECT_REF": "0x3",
+        "RXOUT_DIV": "0x1"
+      },
+      "oob_power_enabled": true,
+      "negative_oob_bit_flip_rejected": true
+    },
+    {
+      "logical_lane": 2,
+      "site": "GTXE2_CHANNEL_X0Y1",
+      "tile": "GTX_CHANNEL_1_X219Y173",
+      "serialized_fields": {
+        "PCS_RSVD_ATTR": "0x1cf",
+        "RXOOB_CFG": "0x6",
+        "RX_BIAS_CFG": "0x4",
+        "RX_CM_SEL": "0x3",
+        "RX_CM_TRIM": "0x2",
+        "RXCDR_CFG": "0x3000023ff10200020",
+        "RX_CLK25_DIV": "0x3",
+        "TX_RXDETECT_CFG": "0x64",
+        "TX_RXDETECT_REF": "0x3",
+        "RXOUT_DIV": "0x1"
+      },
+      "oob_power_enabled": true,
+      "negative_oob_bit_flip_rejected": true
+    },
+    {
+      "logical_lane": 3,
+      "site": "GTXE2_CHANNEL_X0Y0",
+      "tile": "GTX_CHANNEL_0_X219Y162",
+      "serialized_fields": {
+        "PCS_RSVD_ATTR": "0x1cf",
+        "RXOOB_CFG": "0x6",
+        "RX_BIAS_CFG": "0x4",
+        "RX_CM_SEL": "0x3",
+        "RX_CM_TRIM": "0x2",
+        "RXCDR_CFG": "0x3000023ff10200020",
+        "RX_CLK25_DIV": "0x3",
+        "TX_RXDETECT_CFG": "0x64",
+        "TX_RXDETECT_REF": "0x3",
+        "RXOUT_DIV": "0x1"
+      },
+      "oob_power_enabled": true,
+      "negative_oob_bit_flip_rejected": true
+    }
+  ],
+  "serialized_pcie_fields": {
+    "LINK_CAP_MAX_LINK_WIDTH": 4,
+    "LINK_CAP_MAX_LINK_SPEED": 1,
+    "BAR0": 0
+  },
+  "all_required_setup_targets_pass": true
+}

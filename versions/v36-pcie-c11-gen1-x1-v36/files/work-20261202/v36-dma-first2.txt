@@ -1,0 +1,41 @@
+Microsoft PnP Utility
+
+Adding driver package:  mcpubar.inf
+Driver package added successfully.
+Published Name:         oem224.inf
+Driver package installed on device: PCI\VEN_10EE&DEV_7021&SUBSYS_000710EE&REV_00\4&3715e212&0&00E1
+Driver package installed on device: PCI\VEN_10EE&DEV_7021&SUBSYS_000710EE&REV_00\4&3ac7e12e&0&00E4
+
+Total driver packages:  1
+Added driver packages:  1
+
+pnputil exit code: 0
+
+Status FriendlyName           InstanceId                                                    
+------ ------------           ----------                                                    
+OK     MCPU FPGA PCIe mailbox PCI\VEN_10EE&DEV_7021&SUBSYS_000710EE&REV_00\4&3AC7E12E&0&00E4
+
+
+Done. Tell Claude the result.
+
+
+DriverVersion : 1.2.1.0
+
+
+
+--- dma test
+mcpu-scan-v36.exe : DMA_INFO: armed true, buffer 0x6fdb9000/0x45000, card status 0x6 (bit2 = bus master on), setup 
+0x0, PCI interface query 0xc00000bb
+At line:1 char:433
++ ... irst2.txt'; & .\mcpu-scan-v36.exe --dma test *>> 'C:\Users\<user>\MCPU ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (DMA_INFO: armed...uery 0xc00000bb:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+DMA armed: buffer bus 0x6fdb9000, 0x45000 bytes, card ops 0, dropped bursts 0
+ok   1 zero + full readback (lines 0)
+ok   2 frame k=1 mask=0xffffffff -> MCPU sync (lines 1)
+ok   3 frame k=1 mask=0xffffffff -> full scan (lines 1)
+thread 'main' panicked at src\bin\mcpu-scan.rs:145:17:
+DMA sequence 4 never arrived (raw 0x3000000); card status 0xffffffff
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

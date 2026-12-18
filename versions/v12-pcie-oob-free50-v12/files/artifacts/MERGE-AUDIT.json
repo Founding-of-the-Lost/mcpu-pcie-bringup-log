@@ -1,0 +1,24 @@
+{
+  "pass": true,
+  "scope": "Inherited observer origin; currentbindings updated for intended nativeOOB override; useFINAL-INVERSE-AUDIT for exactrestore",
+  "added_cells": 1335,
+  "bindings": {
+    "sys_clk": [
+      784
+    ],
+    "source_clk": [
+      784
+    ],
+    "jtag_clk": [
+      31502
+    ],
+    "flags": [
+      290,
+      542
+    ]
+  },
+  "tap_chain": 3,
+  "tap_ir": 34,
+  "raw_source_is_native_CLKRSVD0": true,
+  "remove_probe_AND_revert_native_clock_restores_v10_exactly": true
+}

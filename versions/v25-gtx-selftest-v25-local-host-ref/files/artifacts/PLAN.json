@@ -1,0 +1,16 @@
+{
+  "parent": "/opt/mcpu-gtx-selftest-v23",
+  "version": 25,
+  "expected_selector": 2,
+  "reference_pins": [
+    "K6",
+    "K5"
+  ],
+  "cpll_fbdiv": 5,
+  "cpll_fbdiv45": 5,
+  "outdiv": 2,
+  "line_rate_nominal_bps": 2500000000,
+  "external_tx_inhibit": true,
+  "requires_host_startup_clock_for_physical_test": true,
+  "scope": "Build first; no reboot authorized"
+}

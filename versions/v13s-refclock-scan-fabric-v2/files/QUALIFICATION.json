@@ -1,0 +1,89 @@
+{
+  "scope": "Offline scanner qualification only. No hardware programming, JTAG, reset, host change or flash write. Logical-route timing inherited; not complete physical CDC/analog signoff.",
+  "stages": {
+    "fasm2frames": {
+      "returncode": 0,
+      "seconds": 7.792850224999995
+    },
+    "frames2bit": {
+      "returncode": 0,
+      "seconds": 0.3660271170000442
+    },
+    "bitread": {
+      "returncode": 0,
+      "seconds": 0.11485200900000336
+    }
+  },
+  "pass": true,
+  "source_baseline_bit_sha256": "b07c2c026eaa17ba0179f3cd6adc72b6de1097ed14f3f57d3b6be7b3217dc440",
+  "candidate_bit_sha256": "d4da745e2528d2f748c123a6fab02101e3af06280ff8c078d3950799d8aa3bbb",
+  "exact_non_ecc_removed_bits": [
+    {
+      "far": "0x2c9f",
+      "word": 46,
+      "bit": 8
+    },
+    {
+      "far": "0x2c9f",
+      "word": 46,
+      "bit": 9
+    },
+    {
+      "far": "0x22c9f",
+      "word": 46,
+      "bit": 8
+    },
+    {
+      "far": "0x22c9f",
+      "word": 46,
+      "bit": 9
+    }
+  ],
+  "other_non_ecc_changes": [],
+  "ecc_changed_bits": 0,
+  "frame_words_compared": 2812850,
+  "roundtrip_frames": 27850,
+  "roundtrip_words_compared": 2812850,
+  "unrelated_bit_mutation_rejected": true,
+  "all_9_normal_pads_input": true,
+  "pad_scope": {
+    "ref_n[3]": "F5",
+    "ref_p[3]": "F6",
+    "ref_n[2]": "D5",
+    "ref_p[2]": "D6",
+    "ref_n[1]": "K5",
+    "ref_p[1]": "K6",
+    "ref_p[0]": "H6",
+    "clk50": "G22",
+    "ref_n[0]": "H5"
+  },
+  "no_gtx_channels_or_pcie_transmitters": true,
+  "inherited_fmax": {
+    "logic_core.tck_clk": {
+      "achieved": 418.06,
+      "constraint": 50.0
+    },
+    "ref_clk[0]": {
+      "achieved": 284.33,
+      "constraint": 200.0
+    },
+    "ref_clk[1]": {
+      "achieved": 283.29,
+      "constraint": 200.0
+    },
+    "ref_clk[2]": {
+      "achieved": 281.85,
+      "constraint": 200.0
+    },
+    "ref_clk[3]": {
+      "achieved": 277.7,
+      "constraint": 200.0
+    },
+    "sys_clk": {
+      "achieved": 286.7,
+      "constraint": 50.0
+    }
+  },
+  "inherited_four_ODIV2_to_BUFG_paths_verified": true,
+  "logical_rtl_routing_unchanged": true
+}

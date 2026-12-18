@@ -1,0 +1,26 @@
+{
+  "pass": true,
+  "scope": "Packing integration: preserve selector constants, not physical clock selection proof",
+  "patterns": [
+    {
+      "requested": 1,
+      "packed": 1,
+      "all_three_controls_driven": true
+    },
+    {
+      "requested": 2,
+      "packed": 2,
+      "all_three_controls_driven": true
+    },
+    {
+      "requested": 5,
+      "packed": 5,
+      "all_three_controls_driven": true
+    },
+    {
+      "requested": 7,
+      "packed": 7,
+      "all_three_controls_driven": true
+    }
+  ]
+}

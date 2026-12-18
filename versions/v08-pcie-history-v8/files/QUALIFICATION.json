@@ -1,0 +1,8 @@
+{
+  "scope": "Offline qualification only; never programs hardware",
+  "audit-isolation.py": 0,
+  "check-timing.py": 0,
+  "assemble.py": 0,
+  "pass": true,
+  "candidate_sha256": "3ee04263dbe2e87d482b5fc9afe0a000a182c1b3f0de1ce4286f3e218c7baad3"
+}

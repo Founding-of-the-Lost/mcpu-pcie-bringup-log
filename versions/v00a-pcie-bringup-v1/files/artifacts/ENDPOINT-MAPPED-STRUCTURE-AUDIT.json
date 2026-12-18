@@ -1,0 +1,101 @@
+{
+  "scope": "Full endpoint mapped structure audit, not equivalence/timing/hardware acceptance",
+  "verified": true,
+  "counts": {
+    "LUT2": 18644,
+    "LUT3": 6327,
+    "LUT4": 2783,
+    "LUT5": 4463,
+    "MUXF7": 1943,
+    "MUXF8": 601,
+    "LUT6": 19661,
+    "LUT1": 285,
+    "INV": 1166,
+    "CARRY4": 1361,
+    "BUFG": 7,
+    "FDRE": 22525,
+    "FDSE": 646,
+    "FDPE": 15,
+    "FDCE": 17,
+    "SRLC32E": 7,
+    "SRL16E": 1,
+    "DSP48E1": 1,
+    "$print": 2,
+    "IBUF": 10,
+    "OBUF": 8,
+    "BUFGCTRL": 1,
+    "IBUFDS_GTE2": 1,
+    "MMCME2_ADV": 1,
+    "$scopeinfo": 4,
+    "RAMB36E1": 40,
+    "RAM32M": 126,
+    "GTXE2_CHANNEL": 4,
+    "GTXE2_COMMON": 1,
+    "PCIE_2_1": 1
+  },
+  "config": {
+    "BAR0": 4294963200,
+    "LINK_CAP_MAX_LINK_SPEED": 2,
+    "LINK_CAP_MAX_LINK_WIDTH": 4,
+    "LINK_CTRL2_TARGET_LINK_SPEED": 2
+  },
+  "physical_port_bits": 20,
+  "no_undriven_consumed_bits": true,
+  "unset_loc_values": [],
+  "diagnostic_metadata_cells_removed": [
+    {
+      "cell": "$flatten\\pcie_s7.$690",
+      "type": "$print",
+      "parameters": {
+        "ARGS_WIDTH": "00000000000000000000000001000000",
+        "FORMAT": "[{0:> 20t}] \\pcie_s7 ROWS_TX {32:=0d-s} COLS_TX {32:=0d-s}\n",
+        "PRIORITY": "11111111111111111111111111111111",
+        "TRG_ENABLE": "00000000000000000000000000000001",
+        "TRG_POLARITY": "",
+        "TRG_WIDTH": "00000000000000000000000000000000"
+      }
+    },
+    {
+      "cell": "$flatten\\pcie_s7.$691",
+      "type": "$print",
+      "parameters": {
+        "ARGS_WIDTH": "00000000000000000000000001000000",
+        "FORMAT": "[{0:> 20t}] \\pcie_s7 ROWS_RX {32:=0d-s} COLS_RX {32:=0d-s}\n",
+        "PRIORITY": "11111111111111111111111111111110",
+        "TRG_ENABLE": "00000000000000000000000000000001",
+        "TRG_POLARITY": "",
+        "TRG_WIDTH": "00000000000000000000000000000000"
+      }
+    },
+    {
+      "cell": "fabric_engine",
+      "type": "$scopeinfo",
+      "parameters": {
+        "TYPE": "module"
+      }
+    },
+    {
+      "cell": "mcpu_axil_mailbox",
+      "type": "$scopeinfo",
+      "parameters": {
+        "TYPE": "module"
+      }
+    },
+    {
+      "cell": "mcpu_reset_sync",
+      "type": "$scopeinfo",
+      "parameters": {
+        "TYPE": "module"
+      }
+    },
+    {
+      "cell": "pcie_s7",
+      "type": "$scopeinfo",
+      "parameters": {
+        "TYPE": "module"
+      }
+    }
+  ],
+  "input_sha256": "c999c64b4cd4bb61de81f2e56791f8e2684978ea4678a57a377326c9edf34129",
+  "pack_input_sha256": "5b57cbc03fd7831c9ddb2ec8ab0237bfa2f670b98a756012f364b81c833a3fa1"
+}

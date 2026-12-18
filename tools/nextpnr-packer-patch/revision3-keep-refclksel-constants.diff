@@ -1,0 +1,25 @@
+diff --git a/himbaechel/uarch/xilinx/pack_io.cc b/himbaechel/uarch/xilinx/pack_io.cc
+index 4e2fdc0..ea4658d 100644
+--- a/himbaechel/uarch/xilinx/pack_io.cc
++++ b/himbaechel/uarch/xilinx/pack_io.cc
+@@ -1780,8 +1780,19 @@ void XC7Packer::pack_gt()
+                         boost::contains(port_name, "REFCLK") || boost::starts_with(port_name, "QPLL");
+                 bool is_clock_status_port =
+                         boost::contains(port_name, "CLKMONITOR") || boost::contains(port_name, "CLKLOST");
++                // REFCLKSEL is a control bus, not a dedicated clock wire.
++                // Keep its constant bits routed to the native selector pins.
++                bool is_refclk_selector_control = boost::contains(port_name, "REFCLKSEL");
++                // UG476: GTGREFCLK is a fabric-generated internal-test input,
++                // not a dedicated reference that should be disconnected here.
++                CellInfo *test_refclk_driver = net != nullptr ? net->driver.cell : nullptr;
++                bool is_fabric_test_refclk = !is_gtp && port_name == "GTGREFCLK" &&
++                        test_refclk_driver != nullptr && test_refclk_driver->type.in(id_BUFG, id_BUFGCTRL);
++                if (is_fabric_test_refclk)
++                    ci->params[ctx->id("_GTGREFCLK_USED")] = Property(1, 1);
+                 bool is_hardwired_clock_input =
+-                        net != nullptr && (is_pll_clock_port || is_refclk_or_qpll_port) && !is_clock_status_port;
++                        net != nullptr && (is_pll_clock_port || is_refclk_or_qpll_port) && !is_clock_status_port &&
++                        !is_refclk_selector_control && !is_fabric_test_refclk;
+                 if (is_hardwired_clock_input) {
+                     bool tied_to_constant_net =
+                             net->name == ctx->id("$PACKER_GND_NET") || net->name == ctx->id("$PACKER_VCC_NET");

@@ -1,0 +1,37 @@
+{
+  "pass": true,
+  "scope": "Offline setup/routing/frame/selected serialization checks, not physical PRBS proof, full hold/CDC or PCIe link",
+  "candidate_sha256": "806915a9b39c8d3ea56961f979074b43fa211dd356cfd6e7f015c7725a1bc0b4",
+  "frame_words_checked": 2812850,
+  "ecc_low13bits_excluded": true,
+  "gt_site": "GTXE2_CHANNEL_X0Y3",
+  "reference_site": "IBUFDS_GTE2_X0Y2",
+  "input_only_pads": [
+    "D5",
+    "D6",
+    "G22"
+  ],
+  "external_tx_inhibit_source": true,
+  "fmax": {
+    "sys": {
+      "achieved": 356.5062255859375,
+      "constraint": 50
+    },
+    "tck": {
+      "achieved": 551.2678833007812,
+      "constraint": 125
+    },
+    "user_clk": {
+      "achieved": 372.71710205078125,
+      "constraint": 125
+    }
+  },
+  "reference_assumption": "Previously measured D6/D5 onboard156.25MHz; no new analog frequency verification",
+  "line_rate_nominal_bps": 2500000000,
+  "loopback": "Near-end PCS001",
+  "positive_control": "Deliberately forced PRBS errors must be observed between clean windows",
+  "hardware_tested": false,
+  "native_selector_value": 5,
+  "native_selector_controls_driven": true,
+  "router_binary_sha256": "0568e606fc8643f6478f3c52480fdba66300b405963ed1f31307d7140efba884"
+}
